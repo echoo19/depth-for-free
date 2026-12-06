@@ -1,0 +1,54 @@
+{
+ "perplexity": 2.70902416281252,
+ "tokens_per_sec": 5.27705477002578,
+ "peak_vram_mb": 1823.21435546875,
+ "added_params": 6596098,
+ "layer_passes": 38,
+ "details": {
+  "speed_exact_256": true,
+  "speed_seconds_per_prompt": [
+   48.31289150001248,
+   48.17968200001633,
+   48.939962700009346,
+   48.97030149999773,
+   48.855569200008176,
+   49.052776299999095,
+   48.893751800002065,
+   48.57976290001534,
+   48.96945319999941,
+   49.14078299998073,
+   48.21497030003229,
+   48.1238580000354,
+   48.37149559997488,
+   47.73955820000265,
+   47.99667210003827,
+   47.873969900014345,
+   48.22074489999795,
+   48.295593500020914,
+   48.330339100037236,
+   49.17604130000109
+  ],
+  "perplexity_n_seq": 64,
+  "perplexity_seq_len": 1024,
+  "peak_vram_mb_perplexity": 3594.08056640625,
+  "peak_vram_definition": "torch.cuda.max_memory_allocated during the batch-1 speed run"
+ },
+ "quant_backend": "bnb",
+ "quant_bits": 8,
+ "simulated_memory": false,
+ "quant_info": {
+  "requested_backend": "auto",
+  "fallback": false,
+  "bnb_message": "ok (relative output error 0.0084)",
+  "n_modules": 196,
+  "n_params": 1310195712,
+  "scope": "base nn.Linear weights in all transformer layers; embeddings, lm_head, norms, biases, LoRA and new modules untouched",
+  "group_size": null,
+  "self_test": {
+   "message": "ok",
+   "logit_max_abs_diff": 2.241943359375,
+   "top1_agreement": 0.9166666865348816,
+   "n_positions": 12
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "perplexity": 2.7524346540173754,
+ "tokens_per_sec": 33.04469026577177,
+ "peak_vram_mb": 2973.35400390625,
+ "added_params": 1538,
+ "layer_passes": 38,
+ "details": {
+  "speed_exact_256": true,
+  "speed_seconds_per_prompt": [
+   8.062396099965554,
+   7.282893199997488,
+   7.263733899977524,
+   8.01373910001712,
+   7.854659400007222,
+   7.233628900023177,
+   7.721086100034881,
+   8.284307099995203,
+   7.572187400015537,
+   7.44350699998904,
+   7.870645000017248,
+   8.391422900022008,
+   7.384868099994492,
+   7.52842079999391,
+   8.199315100035165,
+   8.102925900020637,
+   7.319130400021095,
+   7.545993899984751,
+   8.13806540000951,
+   7.728759600024205
+  ],
+  "perplexity_n_seq": 64,
+  "perplexity_seq_len": 1024,
+  "peak_vram_mb_perplexity": 4744.39599609375,
+  "peak_vram_definition": "torch.cuda.max_memory_allocated during the batch-1 speed run"
+ },
+ "extras": {
+  "experiment": "gate_only",
+  "config_id": "C_gate_only",
+  "seed": 0,
+  "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+  "tokens_per_run": 51200000,
+  "what": "loop model C with no LoRA modules: only the damp gate (w, b, alpha) is trained; functionally identical to C with LoRA frozen at its zero init",
+  "lr_scale": 1.0
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92"
+}

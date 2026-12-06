@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.26666666666666666,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    char_count = {}\n    for char in str1:\n        if char in char_count:\n            return char\n        else:\n            char_count[char] = 1\n    return None<|fim_middle|>\n"
+   ],
+   "error": "File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return None<|fim_middle|>\n                ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n < 1:\n        return []\n    elif n == 1:\n        return [1]\n    else:\n        lucid = [1, 2, 3, 5, 7]\n        for i in range(8, n + 1):\n            if i % 2 == 0:\n                lucid.append(i)\n            else:\n                lucid.append(i // 2)\n        return lucid<|fim_middle|>\n"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    return lucid<|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/604": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return \" \".join(s.split(\" \")[::-1])<|fim_middle|>\n    assert reverse_words(\"python program\")==(\"program python\")"
+   ],
+   "error": "eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return \" \".join(s.split(\" \")[::-1])<|fim_middle|>\n                                        ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/605": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if num<2:\n        return False\n    for i in range(2,int(num**0.5)+1):\n        if num%i==0:\n            return False\n    return True\n"
+   ],
+   "error": ""
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|><|fim_middle|><|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 14)"
+  },
+  "MBPP/607": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    start = 0\n    end = 0\n    for i in range(len(text)):\n        if text[i] == pattern[0]:\n            for j in range(len(pattern)):\n                if i + j >= len(text):\n                    break\n                if text[i + j] != pattern[j]:\n                    break\n                else:\n                    if j == len(pattern) - 1:\n                        start = i\n                        end = i + len(pattern)\n                        return (pattern, start, end)\n    return None"
+   ],
+   "error": ""
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    bell = [[0 for i in range(n+1)] for j in range(n+1)]\n    bell[0][0] = 1\n    for i in range(1, n+1):\n        bell[i][0] = bell[i-1][i-1]\n        for j in range(1, i+1):\n            bell[i][j] = bell[i-1][j-1] + bell[i][j-1]\n    return bell[n][0]<|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "ee\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return bell[n][0]<|fim_middle|><|fim_middle|><|fim_middle|>\n                      ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list1[:L-1] + list1[L:]<|fim_middle|>\n    assert remove_kth_element([1,1,2,3,4,4,5,1],3)==[1, 1, 3, 4, 4, 5, 1]\n"
+   ],
+   "error": "-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return list1[:L-1] + list1[L:]<|fim_middle|>\n                                   ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/611": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    max = test_list[0][N]\n    for i in range(len(test_list)):\n        if test_list[i][N] > max:\n            max = test_list[i][N]\n    return max<|fim_middle|>\n    assert max_of_nth([[5, 6, 7], [1, 3, 5], [8, 9, 19]], 2) == 19"
+   ],
+   "error": "  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return max<|fim_middle|>\n               ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/612": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [list(x) for x in zip(*lst)]\n"
+   ],
+   "error": ""
+  },
+  "MBPP/614": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    total = 0\n\n    for i in test_list:\n        total += sum(i)\n\n    return total<|fim_middle|>\n    assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return total<|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/615": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(x) / len(x) for x in zip(*nums)]\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/616": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = ()\n\n    for i in range(len(test_tup1)):\n        result += (test_tup1[i] % test_tup2[i],)\n\n    return result<|fim_middle|>\n"
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return result<|fim_middle|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if d in steps:\n        return 1\n    else:\n        return min_Jumps(steps, d-steps[-1]) + 1<|fim_middle|>\n"
+   ],
+   "error": "ox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    return min_Jumps(steps, d-steps[-1]) + 1<|fim_middle|>\n                                             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/618": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x / y for x, y in zip(nums1, nums2)]<|fim_middle|>\n    assert div_list([4,5,6],[1, 2, 3])==[4.0,2.5,2.0]\n"
+   ],
+   "error": "strap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return [x / y for x, y in zip(nums1, nums2)]<|fim_middle|>\n                                                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = \"\"\n    for char in test_str:\n        if char.isdigit():\n            result += char\n        else:\n            result += char\n    return result\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 17, in <module>\n    assert move_num('I1love143you55three3000thousand') == 'Iloveyouthreethousand1143553000'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(a) == 0:\n        return 0\n    if len(a) == 1:\n        return 1\n    if len(a) == 2:\n        return 2 if a[0] % a[1] == 0 else 1\n    if len(a) == 3:\n        return 3 if a[0] % a[1] == 0 and a[1] % a[2] == 0 else 2 if a[0] % a[2] == 0 else 1\n    if len(a) == 4:\n        return 4 if a[0] % a[1] == 0 and a[1] % a[2] == 0 and a[2] % a[3] == 0 else 3 if a[0] % a[1] == 0 and a[1] % a[3] == 0 else 2 if a[0] % a[2] == 0 and a[2] % a[3] == 0 else 1\n    if len(a) == 5:\n        return 5 if a[0] % a[1] == 0 and a[1] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 4 if a[0] % a[1] == 0 and a[1] % a[3] == 0 and a[3] % a[4] == 0 else 3 if a[0] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 2 if"
+   ],
+   "error": "] == 0 and a[1] % a[3] == 0 and a[3] % a[4] == 0 else 3 if a[0] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 2 if\n                                                                                                                                                                                                                                                   ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n % 2 == 0:\n        return (arr1[n//2 - 1] + arr2[n//2 - 1]) / 2\n    else:\n        return (arr1[n//2] + arr2[n//2]) / 2<|fim_middle|>\n    assert get_median([1, 12, 15, 26, 38], [2, 13, 17, 30, 45], 5) == 16.0"
+   ],
+   "error": "l\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    return (arr1[n//2] + arr2[n//2]) / 2<|fim_middle|>\n                                         ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/623": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [num ** n for num in nums]\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/624": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.upper()<|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 14)"
+  },
+  "MBPP/625": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [newList[-1]] + newList[1:-1] + [newList[0]]<|fim_middle|>\n    assert swap_List([1,2,3]) == [3,2,1]\n"
+   ],
+   "error": "e 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return [newList[-1]] + newList[1:-1] + [newList[0]]<|fim_middle|>\n                                                        ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/626": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if r < 0:\n        return None\n\n    return r * r<|fim_middle|>\n    return None"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    return r * r<|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/627": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if end is None:\n        end = len(array) - 1\n\n    if start > end:\n        return end + 1\n\n    mid = (start + end) // 2\n\n    if array[mid] > mid:\n        return find_First_Missing(array, start, mid - 1)\n\n    return find_First_Missing(array, mid + 1, end)\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/628": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty string to store the modified string\n    modified_string = \"\"\n\n    # Iterate over each character in the input string\n    for char in string:\n        # Check if the character is a space\n        if char == ' ':\n            # Replace the space with '%20'\n            modified_string += '%20'\n        else:\n            # Add the character to the modified string\n            modified_string += char\n\n    return modified_string"
+   ],
+   "error": ""
+  },
+  "MBPP/629": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    even = []\n    for i in list:\n        if i % 2 == 0:\n            even.append(i)\n    return even\n"
+   ],
+   "error": ""
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i in range(-1, 2):\n        for j in range(-1, 2):\n            if i == 0 and j == 0:\n                continue\n            result.append((test_tup[0] + i, test_tup[1] + j))\n    return result<|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 20)"
+  },
+  "MBPP/631": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = \"\"\n    for char in text:\n        if char.isspace():\n            result += \"_\"\n        else:\n            result += char\n    return result<|fim_middle|>\n   "
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return result<|fim_middle|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    for i in range(len(num_list)):\n        if num_list[i] == 0:\n            num_list.append(num_list.pop(i))\n    return num_list<|fim_middle|>\n    assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n"
+   ],
+   "error": "\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return num_list<|fim_middle|>\n                    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/633": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    xor_sum = 0\n    \n    for i in range(n):\n        for j in range(i+1, n):\n            xor_sum += (arr[i] ^ arr[j])\n    \n    return xor_sum<|fim_middle|>\n   "
+   ],
+   "error": "lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return xor_sum<|fim_middle|>\n                   ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass<|fim_middle|>\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+   ],
+   "error": "t call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    pass<|fim_middle|>\n        ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if actual_cost > sale_amount:\n        return False\n    elif actual_cost < sale_amount:\n        return True\n    else:\n        return False<|fim_middle|>\n    assert noprofit_noloss(1500,1200)==False"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return False<|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/638": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return round(13.12 + 0.6215 * t - 11.37 * v ** 0.16 + 0.3965 * t * v ** 0.16)<|fim_middle|>\n    assert wind_chill(120,35)==40"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return round(13.12 + 0.6215 * t - 11.37 * v ** 0.16 + 0.3965 * t * v ** 0.16)<|fim_middle|>\n                                                                                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/639": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = 0\n    for name in sample_names:\n        if name[0].islower():\n            continue\n        n += len(name)\n    return n<|fim_middle|>\n   "
+   ],
+   "error": "t):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return n<|fim_middle|>\n             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Remove the parenthesis and what is inbetween them from the string\n    return \" \".join([item.split(\"(\")[0] for item in items if \"(\" in item])\n\n\n# Test the function"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert remove_parenthesis([\"python (chrome)\"])==(\"python\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/641": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return n * (7 * n - 5) // 2\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/643": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(text) < 3:\n        return False\n\n    if text[0] == 'z' and text[-1] == 'z':\n        return False\n\n    if text[0] == 'z' or text[-1] == 'z':\n        return False\n\n    return True<|fim_middle|>\n    assert text_match_wordz_middle(\"pythonzabc.\")==True"
+   ],
+   "error": "File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    return True<|fim_middle|>\n                ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return input[:k][::-1] + input[k:]\n\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],4) == [4, 3, 2, 1, 5, 6]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],3) == [3, 2, 1, 4, 5, 6]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],5) == [5, 4, 3, 2, 1, 6]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],6) == [6, 5, 4, 3, 2, 1]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],0) == [6, 5, 4, 3, 2, 1]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],1) == [1, 2, 3, 4, 5, 6]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],2) == [2, 1, 3, 4, 5, 6]\nassert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],7) == [1, 2, 3, 4, 5, 6]\nassert reverse_Array_Upto_K([1, 2"
+   ],
+   "error": "pth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    assert reverse_Array_Upto_K([1, 2\n                                ^\nSyntaxError: '[' was never closed"
+  },
+  "MBPP/720": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return test_tup + (test_dict,)\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = len(cost)\n    dp = [[0] * n for _ in range(n)]\n    dp[0][0] = cost[0][0]\n\n    for i in range(1, n):\n        dp[i][0] = dp[i-1][0] + cost[i][0]\n        dp[0][i] = dp[0][i-1] + cost[0][i]\n\n    for i in range(1, n):\n        for j in range(1, n):\n            dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + cost[i][j]\n\n    return max(dp[-1][-1], sum(cost[0]) / n, sum(cost[-1]) / n)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 22, in <module>\n    assert maxAverageOfPath([[1, 2, 3], [6, 5, 4], [7, 3, 9]]) == 5.2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    filtered_students = {}\n    for student, (height, weight) in students.items():\n        if height > h and weight > w:\n            filtered_students[student] = (height, weight)\n    return filtered_students\n\n# Test the function\nstudents = {'<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>"
+   ],
+   "error": "<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\n                ^\nSyntaxError: unterminated string literal (detected at line 14)"
+  },
+  "MBPP/723": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n\n    for i in range(len(nums1)):\n        if nums1[i] == nums2[i]:\n            count += 1\n\n    return count\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/724": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    return sum(int(digit) for digit in str(base**power))\n\n# Test<|fim_middle|>\n    assert power_base_sum(2,100)==115"
+   ],
+   "error": ""
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    quotation = re.findall(r'\"(.*?)\"', text1)\n    return quotation<|fim_middle|>\n    return"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return quotation<|fim_middle|>\n                     ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    product = 1\n    result = ()\n    for i in range(len(test_tup) - 1):\n        product *= test_tup[i]\n        result += (product,)\n\n    return result<|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 21)"
+  },
+  "MBPP/728": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x + y for x, y in zip(lst1, lst2)]"
+   ],
+   "error": ""
+  },
+  "MBPP/730": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i in range(len(nums)):\n        if i == 0 or nums[i] != nums[i-1]:\n            result.append(nums[i])\n    return result\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert lateralsurface_cone(5,12)==204.20352248333654\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/732": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = \"\"\n    for char in text:\n        if char in \" ,.\":\n            result += \":\"\n        else:\n            result += char\n    return result<|fim_middle|>\n   "
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return result<|fim_middle|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/733": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    low, high = 0, len(A) - 1\n\n    while low <= high:\n        mid = (low + high) // 2\n\n        if A[mid] < x:\n            low = mid + 1\n        elif A[mid] > x:\n            high = mid - 1\n        else:\n            if mid == 0 or A[mid - 1] != x:\n                return mid\n            else:\n                high = mid - 1\n\n    return -1"
+   ],
+   "error": ""
+  },
+  "MBPP/734": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass<|fim_middle|>\n    assert sum_Of_Subarray_Prod([1,2,3]) == 20"
+   ],
+   "error": "t call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    pass<|fim_middle|>\n        ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    return n<|fim_middle|>\n    assert toggle_middle_bits(9) == 15"
+   ],
+   "error": "st):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return n<|fim_middle|>\n             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/736": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    i = 0\n\n    while i < len(a) and x > a[i]:\n        i += 1\n\n    return i<|fim_middle|>\n    assert left_insertion([1,2,4,5],6)==4"
+   ],
+   "error": "t):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return i<|fim_middle|>\n             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pattern = r\"^[aeiou]\"\n    if re.match(pattern, string, re.IGNORECASE):\n        return True\n    else:\n        return False<|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "pth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return False<|fim_middle|><|fim_middle|><|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/738": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    else:\n        return 1 / (2 ** n) + geometric_sum(n - 1)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert geometric_sum(7) == 1.9921875\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    triangular_number = 0\n\n    for i in range(1, n+1):\n        triangular_number += i\n\n    return triangular_number<|fim_middle|>\n    assert find_Index(2) == 4"
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return triangular_number<|fim_middle|>\n                             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/740": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = {}\n    for i in range(0, len(test_tup), 2):\n        result[test_tup[i]] = test_tup[i+1]\n    return result<|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 17)"
+  },
+  "MBPP/741": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return all(c == s[0] for c in s)<|fim_middle|>\n    assert all_Characters_Same(\"python\") == False"
+   ],
+   "error": "e\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return all(c == s[0] for c in s)<|fim_middle|>\n                                     ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 4 * (side ** 2) * (3 ** (1/2)) / 2<|fim_middle|>\n    \"\"\"\n"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 14)"
+  },
+  "MBPP/743": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list[-m:]+list[:-m]\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/744": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return None in test_tup<|fim_middle|>\n    assert check_none((10, 4, 5, 6, None)) == True"
+   ],
+   "error": "ects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return None in test_tup<|fim_middle|>\n                            ^\nSyntaxError: invalid syntax"
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 31.46063494682312,
+ "timing": {
+  "generate_s": 30.929630517959595,
+  "sandbox_s": 0.5310044288635254,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 25,
+  "length": 2,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

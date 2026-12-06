@@ -1,0 +1,7 @@
+{
+ "identity_at_init_max_logit_diff": 0.0,
+ "time": "2026-12-04T19:38:59",
+ "trainable": [
+  "gate"
+ ]
+}

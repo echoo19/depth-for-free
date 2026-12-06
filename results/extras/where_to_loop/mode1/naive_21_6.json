@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.23333333333333334,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n#\u00a0\u00a0print(first_repeated_char(\"abcabc\"))<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 68, in <module>\n    assert first_repeated_char(\"abcabc\") == \"a\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n < 1:\n        return []\n    elif n == 1:\n        return [1]\n\n    lucid_numbers = [1, 2, 3, 5, 7]\n    for i in range(8, n + 1):\n\n        if is_ludic_number(i, lucid_numbers):\n<|fim_middle|>def is_ludic_number(n, lucid_numbers):\n    \"\"\"\n    Helper function to check if a number is a lucid number.\n    \"\"\"\n    for i in range(1, n // 2 + 1):\n        if i not in lucid_numbers:\n            return False\n    return True"
+   ],
+   "error": "ox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    <|fim_middle|>def is_ludic_number(n, lucid_numbers):\nIndentationError: expected an indented block after 'if' statement on line 15"
+  },
+  "MBPP/604": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return \" \".join(reversed(s.split(\" \")))\n"
+   ],
+   "error": ""
+  },
+  "MBPP/605": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 12, in <module>\n    assert prime_num(13)==True\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": " = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/607": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    start_index = 0\n    end_index = 0\n    for i in range(len(text)):\n        if re.match(pattern, text[i:]):\n            start_index = i\n            end_index = i + len(pattern) - 1\n            break\n    return (text[start_index:end_index+1], start_index, end_index)"
+   ],
+   "error": " (most recent call last):\n  File \"prog.py\", line 17, in <module>\n    assert find_literals('The quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in find_literals\n    if re.match(pattern, text[i:]):\n       ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    else:\n        return sum([bell_Number(i) for i in range(n+1)])\n\n"
+   ],
+   "error": "r(i) for i in range(n+1)])\n                ^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in bell_Number\n    return sum([bell_Number(i) for i in range(n+1)])\n                ^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in bell_Number\n    return sum([bell_Number(i) for i in range(n+1)])\n                ^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/611": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return max([i[N] for i in test_list])\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/612": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/614": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n    result = 0\n\n    for sub_list in test_list:\n        for element in sub_list:\n<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "al\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\nIndentationError: expected an indented block after 'for' statement on line 11"
+  },
+  "MBPP/615": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(sublist)/len(sublist) for<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": ", \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return [sum(sublist)/len(sublist) for<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                                         ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/616": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = ()\nfor i in range(len(test_tup1)):\n\n        result += (test_tup1[i] % test_tup2[i],)\n\n    return result"
+   ],
+   "error": "th-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return result\n                 ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if d == 0:\n        return 0\n    if d < 0:\n        return float('inf')\n    return min([1 + min_Jumps((x, y), d - x) for x, y in steps])\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert min_Jumps((3,4),11)==3.5\n           ^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in min_Jumps\n    return min([1 + min_Jumps((x, y), d - x) for x, y in steps])\n                                                 ^^^^\nTypeError: cannot unpack non-iterable int object"
+  },
+  "MBPP/618": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x / y for x, y in zip(nums1, nums2)]<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "strap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return [x / y for x, y in zip(nums1, nums2)]<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                                                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n    # Your code here<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n<|fim_middle|>"
+   ],
+   "error": "st recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    <|fim_middle|>\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(a) == 0:\n        return 0\n    if len(a) == 1:\n        return 1\n    if len(a) == 2:\n        return 2 if a[0] % a[1] == 0 else 1\n    if len(a) == 3:\n        return 3 if a[0] % a[1] == 0 and a[1] % a[2] == 0 else 2 if a[0] % a[2] == 0 else 1\n    if len(a) == 4:\n        return 4 if a[0] % a[1] == 0 and a[1] % a[2] == 0 and a[2] % a[3] == 0 else 3 if a[0] % a[1] == 0 and a[1] % a[3] == 0 else 2 if a[0] % a[2] == 0 and a[2] % a[3] == 0 else 1\n    if len(a) == 5:\n        return 5 if a[0] % a[1] == 0 and a[1] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 4 if a[0] % a[1] == 0 and a[1] % a[3] == 0 and a[3] % a[4] == 0 else 3 if a[0] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 2 if"
+   ],
+   "error": "] == 0 and a[1] % a[3] == 0 and a[3] % a[4] == 0 else 3 if a[0] % a[2] == 0 and a[2] % a[3] == 0 and a[3] % a[4] == 0 else 2 if\n                                                                                                                                                                                                                                                   ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n % 2 == 0:\n        return (max(arr1[0], arr2[0]) + min(arr1[-1], arr2[-1])) / 2\n    else:\n        return max(arr1[0], arr2[0])\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert get_median([1, 12, 15, 26, 38], [2, 13, 17, 30, 45], 5) == 16.0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/623": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [num ** n for num in nums]\n"
+   ],
+   "error": ""
+  },
+  "MBPP/624": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.upper()<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return string.upper()<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/625": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    firstElement = newList[0]\n    lastElement = newList[-1]\n<|fim_middle|>def swap_List(newList):\n    \"\"\"\n    Write a python function to interchange the first and last element in a given list.\n    Example:\n    assert swap_List([1,2,3]) == [3,2,1]\n    \"\"\"\n    firstElement = newList[0]\n    lastElement = newList[-1]\n   "
+   ],
+   "error": " File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    <|fim_middle|>def swap_List(newList):\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/626": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n    if r < 0:\n        return None\n\n    return (1/2) * (r ** 2) * math.pi<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "ode = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return (1/2) * (r ** 2) * math.pi<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                                      ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/627": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if end is None:\n        end = len(array) - 1\n    mid = (start + end) // 2\n    if start > end:\n        return 0\n    if array[mid] != mid:\n        return find_first_missing(array, start, mid - 1)\n    else:\n        return find_first_missing(array, mid + 1, end)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 18, in <module>\n    assert find_First_Missing([0,1,2,3]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in find_First_Missing\n    return find_first_missing(array, mid + 1, end)\n           ^^^^^^^^^^^^^^^^^^\nNameError: name 'find_first_missing' is not defined. Did you mean: 'find_First_Missing'?"
+  },
+  "MBPP/628": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty string to store the modified string\n    modified_string = \"\"\n\n    # Iterate over each character in the input string\n    for char in string:\n        if char == ' ':\n            modified_string += '%20'\n        else:\n            modified_string += char\n\n    return modified_string"
+   ],
+   "error": ""
+  },
+  "MBPP/629": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    even_list = []\n<|fim_middle|>def even_numbers<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n   "
+   ],
+   "error": "rojects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    <|fim_middle|>def even_numbers<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Get the x and y coordinates\n    x, y = test_tup\n\n    # Initialize an empty list to store the adjacent coordinates\n    adjacent_coords = []\n\n    # Iterate over the adjacent coordinates\n    for i in range(-1, 2):\n        for j in range(-1, 2):\n            if i != 0 or j != 0:\n                adjacent_coords.append((x + i, y + j))\n\n    return adjacent_coords"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 22, in <module>\n    assert get_coordinates((3, 4)) == [[2, 3], [2, 4], [2, 5], [3, 3], [3, 4], [3, 5], [4, 3], [4, 4], [4, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/631": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Replace all spaces with underscores\n    replaced = text.replace(' ', '_')\n\n    # Replace all underscores with spaces\n    replaced = replaced.replace('_', ' ')\n\n    return replaced<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "ne 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return replaced<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count_zero = 0\n\n    for i in range(len(num_list)):\n        if num_list[i] == 0:\n            count_zero += 1\n\n    for i in range(len(num_list)):\n        if num_list[i] != 0:\n            num_list[i - count_zero] = num_list[i]\n        else:\n            continue\n\n    for i in range(len(num_list) - count_zero, len(num_list)):\n        num_list[i] = 0\n\n    return num_list\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 26, in <module>\n    assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/633": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    xor_sum = 0\n\n    for i in range(n):\n        for j in range(i+1, n):\n            xor_sum += (arr[i] ^ arr[j])\n\n    return xor_sum"
+   ],
+   "error": ""
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   \u00a0\u00a0# Your code here"
+   ],
+   "error": "ee\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    \u00a0\u00a0# Your code here\n                      ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if actual_cost < sale_amount:\n        return True\n    else:\n        return False<|fim_middle|><|fim_middle|><|fim_middle|>\n   "
+   ],
+   "error": "pth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    return False<|fim_middle|><|fim_middle|><|fim_middle|>\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/638": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return round(13.12 + 0.6215 * t - 11.31 * (v ** 0.16) + 0.3965 * t * (v ** 0.16))"
+   ],
+   "error": ""
+  },
+  "MBPP/639": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = 0\n    for name in sample_names:\n        if name[0].islower():\n            continue\n        else:\n            n += len(name)\n    return n"
+   ],
+   "error": ""
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = \"\"\n    for i in range(len(items)):\n        if \"(\" not in items[i]:\n            result += items[i]\n    return result<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n   "
+   ],
+   "error": "\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return result<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/641": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\u00a0<|fim_middle|>    return n<|fim_middle|>    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": "xec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    \u00a0<|fim_middle|>    return n<|fim_middle|>    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n    ^\nSyntaxError: invalid non-printable character U+00A0"
+  },
+  "MBPP/643": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pattern = r'\\b\\w*z\\w*\\b'\n    match = re.search(pattern, text)\n\n    if match:\n        return True\n    else:\n        return False\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 16, in <module>\n    assert text_match_wordz_middle(\"pythonzabc.\")==True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8, in text_match_wordz_middle\n    match = re.search(pattern, text)\n            ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return input[:k][::-1] + input[k:]<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "th-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return input[:k][::-1] + input[k:]<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                                       ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/720": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return test_tup + (test_dict,)\n\n# Check<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": ""
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    n = len(cost)\n    dp = [[0 for i in range(n+1)] for j in range(n+1)]\n\n    for i in range(1, n+1):\n        for j in range(1, n+1):\n\n            if i == 1 and j == 1:\n                dp[i][j] = cost[i-1][j-1]\n            elif i == 1:\n                dp[i][j] = max(dp[i][j-1], cost[i-1][j-1])\n            elif j == 1:\n                dp[i][j] = max(dp[i-1][j], cost[i-1][j-1])\n            else:\n                dp[i][j] = max(min(dp[i-1][j], dp[i][j-1]), cost[i-1][j-1])\n\n    return sum(cost[i][j] for i in range(1, n+1) for j in range(1, n+1)) / (n**2)"
+   ],
+   "error": "^^^^^^^^^^^^^^\n  File \"prog.py\", line 23, in maxAverageOfPath\n    return sum(cost[i][j] for i in range(1, n+1) for j in range(1, n+1)) / (n**2)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 23, in <genexpr>\n    return sum(cost[i][j] for i in range(1, n+1) for j in range(1, n+1)) / (n**2)\n               ~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    filtered_students = {}\n\n    for student, (height, weight) in students.items():\n        if height > h and weight > w:\n            filtered_students[student] = (height, weight)\n\n    return filtered_students\n\n# Check the function with the provided data points"
+   ],
+   "error": "all last):\n  File \"prog.py\", line 18, in <module>\n    assert filter_data({'Cierra Vega': (6.2, 70), 'Alden Cantrell': (5.9, 65), 'Kierra Gentry': (6.0, 68), 'Pierre Cox': (5.8, 66)},6.0,70)=={'Cierra Vega': (6.2, 70)}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/723": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for i in range(len(nums1)):\n        if nums1[i] == nums2[i]:\n            count += 1\n    return count\n"
+   ],
+   "error": ""
+  },
+  "MBPP/724": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = 0\n\n    for i in range(1, power + 1):\n        result += int(str(base) * i)\n\n    return result\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 16, in <module>\n    assert power_base_sum(2,100)==115\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    quotation<|fim_suffix|><|fim_middle|>\u00a0= [word for word in text1.split() if '\"' in word]\n\n    return [word.strip('\"') for word in quotation if len(word) > 1]"
+   ],
+   "error": "  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    quotation<|fim_suffix|><|fim_middle|>\u00a0= [word for word in text1.split() if '\"' in word]\n                                         ^\nSyntaxError: invalid non-printable character U+00A0"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    product = 1\n    result = ()\n\n    for i in range(len(test_tup) - 1):\n        product *= test_tup[i]\n<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/728": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x + y for x, y in zip(lst1, lst2)]"
+   ],
+   "error": ""
+  },
+  "MBPP/730": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n    if not<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": ", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    if not<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|>    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n   "
+   ],
+   "error": "rog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return<|fim_middle|>    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/732": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = \"\"\n    for char in text:\n        if char in [' ', ',', '.']:\n            result += ':'\n        else:\n            result += char\n    return result<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return result<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/733": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    low, high = 0, len(A) - 1\n\n    while low <= high:\n        mid = (low + high) // 2\n\n        if A[mid] < x:\n            low = mid + 1\n        elif A[mid] > x:\n            high = mid - 1\n        else:\n            if mid == 0 or A[mid - 1] != x:\n                return mid\n            else:\n                high = mid - 1\n\n    return -1"
+   ],
+   "error": ""
+  },
+  "MBPP/734": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    prod = 1\n    for i in range(len(arr)):\n        for j in range(i+1, len(arr)):\n            prod *= (arr[i] * arr[j])\n    return prod"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert sum_Of_Subarray_Prod([1,2,3]) == 20\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return n<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": "ine 7\n    return n<|fim_middle|>   <|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/736": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(len(a)):\n        if a[i] >= x:\n            return i\n    return len(a)\n"
+   ],
+   "error": ""
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pattern = r\"^[aeiouAEIOU]\"\n    if re.match(pattern, string):\n        return True\n    else:\n        return False<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>import re"
+   ],
+   "error": "e>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return False<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>import re\n                 ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/738": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    else:\n        return 1 / (2 ** (n - 1)) + geometric_sum(n - 1)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert geometric_sum(7) == 1.9921875\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    triangular_number = 0\n    for i in range(1, n+1):\n        triangular_number += i\n\n\n    return triangular_number<|fim_middle|>\n   "
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    return triangular_number<|fim_middle|>\n                             ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/740": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = {}\n\n    for i in range(0, len(test_tup), 2):\n        if i + 1 < len(test_tup):\n            result[test_tup[i]] = test_tup[i + 1]\n\n    return result"
+   ],
+   "error": ""
+  },
+  "MBPP/741": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return all(i == s[0] for i in s)<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "  code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return all(i == s[0] for i in s)<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                                     ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n"
+   ],
+   "error": "  _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/743": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list[-m:] + list[:-m]\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/744": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "\n    return None in test_tup<|fim_middle|>    return None<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>"
+   ],
+   "error": "  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return None in test_tup<|fim_middle|>    return None<|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|><|fim_middle|>\n                            ^\nSyntaxError: invalid syntax"
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 25.791213512420654,
+ "timing": {
+  "generate_s": 25.202025413513184,
+  "sandbox_s": 0.5886883735656738,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 21,
+  "length": 6,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

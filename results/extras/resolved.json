@@ -1,0 +1,48 @@
+{
+ "rule": "pooled Mode 2 solve rate over HumanEval + MBPP test, mean over the available main seeds (0, 1); exact ties to the earlier letter (same rule as scripts/phase5_jobs.py)",
+ "resolved_at": "2026-12-04T06:59:00",
+ "scores": {
+  "C": {
+   "mean": 0.5712589073634204,
+   "per_seed": {
+    "0": 0.5700712589073634,
+    "1": 0.5724465558194775
+   },
+   "n_tasks": 421
+  },
+  "D": {
+   "mean": 0.5593824228028503,
+   "per_seed": {
+    "0": 0.5534441805225653,
+    "1": 0.5653206650831354
+   },
+   "n_tasks": 421
+  },
+  "E": {
+   "mean": 0.5700712589073634,
+   "per_seed": {
+    "0": 0.5629453681710214,
+    "1": 0.5771971496437055
+   },
+   "n_tasks": 421
+  }
+ },
+ "ranking": [
+  "C",
+  "E",
+  "D"
+ ],
+ "winner": "C",
+ "top_two": [
+  "C",
+  "E"
+ ],
+ "provisional": false,
+ "selected_post_hoc_on_test_results": true,
+ "aggregate_winner": "C",
+ "aggregate_winner_scores": {
+  "C": 0.5712589073634204,
+  "D": 0.5593824228028503,
+  "E": 0.5700712589073634
+ }
+}

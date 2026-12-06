@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.2833333333333333,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    char_set = set()\n    for char in str1:\n        if char in char_set:\n            return char\n        char_set.add(char)\n    return None"
+   ],
+   "error": ""
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ludic_numbers = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            ludic_numbers.append(i)\n    return ludic_numbers"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert get_ludic(10) == [1, 2, 3, 5, 7]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/604": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here.\n    s = s.split()\n    s = s[::-1]\n    return \" \".join(s)"
+   ],
+   "error": ""
+  },
+  "MBPP/605": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(2, num):\n        if num % i == 0:\n            return False\n    return True"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert prime_num(-1010)==False\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return degree * (180 / 3.141592653589793238462643383279502884197169399375106124234159080175000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "79502884197169399375106124234159080175000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\n                    ^\nSyntaxError: '(' was never closed"
+  },
+  "MBPP/607": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    return None"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert find_literals('The quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    if n == 1:\n        return 1\n    if n == 2:\n        return 2\n    if n == 3:\n        return 6\n    if n == 4:\n        return 24\n    if n == 5:\n        return 120\n    if n == 6:\n        return 720\n    if n == 7:\n        return 5040\n    if n == 8:\n        return 40320\n    if n == 9:\n        return 362880\n    if n == 10:\n        return 3628800\n    if n == 11:\n        return 39916800\n    if n == 12:\n        return 479001900\n    if n == 13:\n        return 6227020800\n    if n == 14:\n        return 87178291200\n    if n == 15:\n        return 1103493344000\n    if n == 16:\n        return 14540134105600\n    if n == 17:\n        return 193205358979328000\n    if n == 18:\n        return 24469679158966752000\n    if n == 19:\n        return 324623118641870368"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 50, in <module>\n    assert bell_Number(3) == 5\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    list1.remove(L)\n    return list1"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert remove_kth_element([1,1,2,3,4,4,5,1],3)==[1, 1, 3, 4, 4, 5, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/611": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return max(test_list[N])"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert max_of_nth([[6, 7, 8], [2, 4, 6], [9, 10, 20]], 1) == 10\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/612": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i in range(len(lst)):\n        result.append([lst[i][0], lst[i][1]])\n    return result"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/614": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    sum = 0\n    for i in test_list:\n        for j in i:\n            sum += j\n    return sum"
+   ],
+   "error": ""
+  },
+  "MBPP/615": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(nums[i]) / len(nums[i]) for i in range(len(nums))]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert average_tuple(((10, 10, 10, 12), (30, 45, 56, 45), (81, 80, 39, 32), (1, 2, 3, 4)))==[30.5, 34.25, 27.0, 23.25]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/616": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i in range(len(test_tup1)):\n        result.append(test_tup1[i] % test_tup2[i])\n    return result"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here.\n    # return 0 if d is 0\n    if d == 0:\n        return 0\n    # if d is 0\n    if d == 0:\n        return 0\n    # if d is 1\n    if d == 1:\n        return 1\n    # if d is 2\n    if d == 2:\n        return 2\n    # if d is 3\n    if d == 3:\n        return 3\n    # if d is 4\n    if d == 4:\n        return 4\n    # if d is 5\n    if d == 5:\n        return 5\n    # if d is 6\n    if d == 6:\n        return 6\n    # if d is 7\n    if d == 7:\n        return 7\n    # if d is 8\n    if d == 8:\n        return 8\n    # if d is 9\n    if d == 9:\n        return 9\n    # if d is 10\n    if d == 10:\n        return 10\n    # if d is 11\n    if d == 11:\n        return 11\n    # if d is 12\n    if d == 12:\n        return 12\n    # if d is 13\n    if d == 13:\n        return 13\n    # if d is 14\n    if d == 14:\n        return 14\n    # if d is 15\n    if d == 15:\n        return 15\n    # if d is 16\n    if d == 16"
+   ],
+   "error": "cent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 60\n    if d == 16\n              ^\nSyntaxError: expected ':'"
+  },
+  "MBPP/618": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [nums1[i] / nums2[i] for i in range(len(nums1))]"
+   ],
+   "error": ""
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    num = ''\n    for i in test_str:\n        if i.isdigit():\n            num += i\n    return num"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert move_num('I1love143you55three3000thousand') == 'Iloveyouthreethousand1143553000'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Write your code here\n    pass"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    arr1 = sorted(arr1)\n    arr2 = sorted(arr2)\n    arr1 = arr1 + arr2\n    arr1.sort()\n    return arr1[n // 2]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert get_median([1, 12, 15, 26, 38], [2, 13, 17, 30, 45], 5) == 16.0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/623": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [num ** n for num in nums]"
+   ],
+   "error": ""
+  },
+  "MBPP/624": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.upper()"
+   ],
+   "error": ""
+  },
+  "MBPP/625": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    newList[0], newList[-1] = newList[-1], newList[0]\n    return newList"
+   ],
+   "error": ""
+  },
+  "MBPP/626": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if r < 0:\n        return None\n    else:\n        return 0.5 * r * r"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert triangle_area(2) == 4\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/627": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if end is None:\n        end = len(array) - 1\n    if start == end:\n        return array[start] + 1\n    else:\n        mid = (start + end) // 2\n        if array[mid] == mid:\n            return find_First_Missing(array, mid + 1, end)\n        else:\n            return find_First_Missing(array, start, mid)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 20, in <module>\n    assert find_First_Missing([0,1,2,6,9]) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/628": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement the function\n    pass"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert replace_spaces(\"My Name is Dawood\") == 'My%20Name%20is%20Dawood'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/629": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list[1::2]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert Split([4,5,6,7,8,0,1]) == [4,6,8,0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Extract the adjacent coordinates of the given coordinate tuple\n    adjacent_coordinates = []\n    for i in range(len(test_tup)):\n        adjacent_coordinates.append(test_tup[i] + 1)\n    return adjacent_coordinates"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert get_coordinates((3, 4)) == [[2, 3], [2, 4], [2, 5], [3, 3], [3, 4], [3, 5], [4, 3], [4, 4], [4, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/631": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement the function\n    pass"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert replace_spaces('Jumanji The Jungle') == 'Jumanji_The_Jungle'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(len(num_list)):\n        if num_list[i] == 0:\n            num_list.append(num_list[i])"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 12, in <module>\n    assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/633": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    xor_sum = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            xor_sum += arr[i] ^ arr[j]\n    return xor_sum"
+   ],
+   "error": ""
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    def heapify(iterable):\n        for i in range(len(iterable)):\n            if i > 0:\n                if iterable[i] > iterable[i - 1]:\n                    iterable[i], iterable[i - 1] = iterable[i - 1], iterable[i]\n                    heapify(iterable)\n        return iterable\n    return heapify(iterable)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 18, in <module>\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if actual_cost > sale_amount:\n        return False\n    else:\n        return True"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert noprofit_noloss(2000,5000)==False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/638": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return round((13.12 + 0.6215 * t - 11.3 * (v ** 0.16) + 0.3965 * t * (v ** 0.16)))"
+   ],
+   "error": ""
+  },
+  "MBPP/639": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    names = [name for name in sample_names if name[0].isupper()]\n    return sum(len(name) for name in names)"
+   ],
+   "error": ""
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return items[0]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert remove_parenthesis([\"python (chrome)\"])==(\"python\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/641": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return n * (n + 1) * (n + 2) * (n + 3) * (n + 4) * (n + 5) * (n + 6) * (n + 7) * (n + 8) * (n + 9) * (n + 10)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert is_nonagonal(10) == 325\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/643": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return text[1:-1]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert text_match_wordz_middle(\"pythonzabc.\")==True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Please implement this function.\n    return input[:k] + input[k:]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],4) == [4, 3, 2, 1, 5, 6]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/720": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = test_tup\n    for key, value in test_dict.items():\n        result.append(value)\n    return result"
+   ],
+   "error": "nt call last):\n  File \"prog.py\", line 13, in <module>\n    assert add_dict_to_tuple((4, 5, 6), {\"MSAM\" : 1, \"is\" : 2, \"best\" : 3} ) == (4, 5, 6, {'MSAM': 1, 'is': 2, 'best': 3})\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9, in add_dict_to_tuple\n    result.append(value)\n    ^^^^^^^^^^^^^\nAttributeError: 'tuple' object has no attribute 'append'"
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = len(cost)\n    dp = [[0] * n for _ in range(n)]\n    for i in range(n):\n        dp[i][0] = cost[i][0]\n        for j in range(1, n):\n            dp[i][j] = max(dp[i][j - 1], dp[i][j - 1] + cost[i][j])\n    return dp[n - 1][n - 1] / n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 16, in <module>\n    assert maxAverageOfPath([[1, 2, 3], [6, 5, 4], [7, 3, 9]]) == 5.2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    filtered_students = {}\n    for student, data in students.items():\n        if data[0] > h and data[1] > w:\n            filtered_students[student] = data\n    return filtered_students"
+   ],
+   "error": "all last):\n  File \"prog.py\", line 14, in <module>\n    assert filter_data({'Cierra Vega': (6.2, 70), 'Alden Cantrell': (5.9, 65), 'Kierra Gentry': (6.0, 68), 'Pierre Cox': (5.8, 66)},6.0,70)=={'Cierra Vega': (6.2, 70)}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/723": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for i in range(len(nums1)):\n        if nums1[i] == nums2[i]:\n            count += 1\n    return count"
+   ],
+   "error": ""
+  },
+  "MBPP/724": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    pass"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert power_base_sum(2,100)==115\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement the function\n    return []"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert extract_quotation('Cortex \"A53\" Based \"multi\" tasking \"Processor\"') == ['A53', 'multi', 'Processor']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize the result tuple\n    result = []\n\n    # Iterate over the tuple elements\n    for i in range(len(test_tup)):\n        # Multiply the current element with the next element\n        result.append(test_tup[i] * test_tup[i+1])\n\n    return result"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 18, in <module>\n    assert multiply_elements((1, 5, 7, 8, 10)) == (5, 35, 56, 80)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13, in multiply_elements\n    result.append(test_tup[i] * test_tup[i+1])\n                                ~~~~~~~~^^^^^\nIndexError: tuple index out of range"
+  },
+  "MBPP/728": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    return [a + b for a, b in zip(lst1, lst2)]"
+   ],
+   "error": ""
+  },
+  "MBPP/730": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Write your code here\n    return []"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert consecutive_duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4 ])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 4]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    lateral_surface_area = (r**2 + h**2) / 2\n    return lateral_surface_area"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert lateralsurface_cone(5,12)==204.20352248333654\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/732": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    text = text.replace(\" \", \":\")\n    text = text.replace(\",\", \":\")\n    text = text.replace(\".\", \":\")\n    return text"
+   ],
+   "error": ""
+  },
+  "MBPP/733": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Write your code here\n    # return -1\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n    # pass\n   "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 104, in <module>\n    assert find_first_occurrence([2, 5, 5, 5, 6, 6, 8, 9, 9, 9], 5) == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/734": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = len(arr)\n    sum = 0\n    for i in range(n):\n        for j in range(i, n):\n            prod = 1\n            for k in range(i, j+1):\n                prod *= arr[k]\n            sum += prod\n    return sum"
+   ],
+   "error": ""
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    n = n & ~(1 << 1)\n    return n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 12, in <module>\n    assert toggle_middle_bits(9) == 15\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/736": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(len(a)):\n        if a[i] == x:\n            return i\n        else:\n            return i"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert left_insertion([1,2,4,5],6)==4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pattern = r'^[aeiou]'\n\n    if re.match(pattern, string):\n        return True\n    else:\n        return False"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert check_str(\"annie\")\n           ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9, in check_str\n    if re.match(pattern, string):\n       ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/738": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    else:\n        return 1 / n + geometric_sum(n - 1)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert geometric_sum(7) == 1.9921875\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = 2\n    while True:\n        if n == 2:\n            return 4"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 14, in <module>\n    assert find_Index(3) == 14\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/740": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    dict = {}\n    for i in range(len(test_tup)):\n        if i % 2 == 0:\n            dict[test_tup[i]] = test_tup[i+1]\n    return dict"
+   ],
+   "error": ""
+  },
+  "MBPP/741": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return all(s[i] == s[0] for i in range(1, len(s)))"
+   ],
+   "error": ""
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 4 * (side ** 2)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert area_tetrahedron(3)==15.588457268119894\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/743": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    return list[m:] + list[:m]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert rotate_right([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],3)==[8, 9, 10, 1, 2, 3, 4, 5, 6, 7]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/744": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in test_tup:\n        if i is None:\n            return True\n    return False"
+   ],
+   "error": ""
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 44.26821327209473,
+ "timing": {
+  "generate_s": 43.709616899490356,
+  "sandbox_s": 0.5580973625183105,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 10,
+  "length": 10,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

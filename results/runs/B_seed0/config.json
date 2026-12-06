@@ -1,0 +1,51 @@
+{
+ "config_id": "B",
+ "seed": 0,
+ "tokens_per_run": 51200000,
+ "total_steps": 3125,
+ "tokens_used": 51200000,
+ "accum_steps": 16,
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+ "autocast": "bf16",
+ "objective": "next-token cross-entropy",
+ "optimizer": "AdamW",
+ "seq_len": 1024,
+ "eff_batch": 16,
+ "micro_batch": 1,
+ "grad_ckpt": false,
+ "lr_lora": 0.0001,
+ "lr_new": 0.001,
+ "lr_scale": 1.0,
+ "warmup_steps": 200,
+ "min_lr_frac": 0.1,
+ "betas": [
+  0.9,
+  0.95
+ ],
+ "weight_decay": 0.0,
+ "adam_eps": 1e-08,
+ "grad_clip": 1.0,
+ "ckpt_minutes": 30.0,
+ "ckpt_every_steps": null,
+ "log_every": 1,
+ "print_every": 10,
+ "divergence_window": 50,
+ "divergence_ref_step": 200,
+ "divergence_factor": 2.0,
+ "device": "cuda",
+ "data_dir": null,
+ "stop_after_steps": null,
+ "custom_model_factory": false,
+ "fixed_sequences": null,
+ "torch": "2.14.1+cu126",
+ "forward_kwargs": {
+  "return_logits": false
+ },
+ "trainable_params": 6594560,
+ "trainable_dtypes": [
+  "torch.float32"
+ ],
+ "param_group_sizes": {
+  "lora": 6594560
+ }
+}

@@ -1,0 +1,385 @@
+jobs:
+- id: eval_A_seed0
+  cmd: [-m, lab.eval.run_eval, --config, A, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 675.2
+  started_at: '2026-12-02T00:36:52'
+  runner_pid: 27344
+  finished_at: '2026-12-02T00:48:08'
+  exit_code: 0
+- id: train_B_seed0
+  cmd: [scripts/run_train.py, --config, B, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 8563.9
+  started_at: '2026-12-02T04:00:14'
+  runner_pid: 35600
+  note: recovered from interrupted run at 2026-12-02T04:00:14
+  finished_at: '2026-12-02T05:41:28'
+  exit_code: 0
+- id: eval_B_seed0
+  cmd: [-m, lab.eval.run_eval, --config, B, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 682.6
+  started_at: '2026-12-02T05:41:28'
+  runner_pid: 35600
+  finished_at: '2026-12-02T05:52:51'
+  exit_code: 0
+- id: train_C_seed0
+  cmd: [scripts/run_train.py, --config, C, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 10690.1
+  started_at: '2026-12-02T05:52:51'
+  runner_pid: 35600
+  finished_at: '2026-12-02T08:51:20'
+  exit_code: 0
+- id: eval_C_seed0
+  cmd: [-m, lab.eval.run_eval, --config, C, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 972.2
+  started_at: '2026-12-02T09:30:13'
+  runner_pid: 44764
+  note: recovered from interrupted run at 2026-12-02T09:30:13
+  finished_at: '2026-12-02T09:46:26'
+  exit_code: 0
+- id: train_D_seed0
+  cmd: [scripts/run_train.py, --config, D, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 8279.7
+  started_at: '2026-12-02T09:46:26'
+  runner_pid: 44764
+  finished_at: '2026-12-02T12:04:41'
+  exit_code: 0
+- id: eval_D_seed0
+  cmd: [-m, lab.eval.run_eval, --config, D, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 829.5
+  started_at: '2026-12-02T12:04:41'
+  runner_pid: 44764
+  finished_at: '2026-12-02T12:18:32'
+  exit_code: 0
+- id: train_E_seed0
+  cmd: [scripts/run_train.py, --config, E, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 13913.5
+  started_at: '2026-12-02T12:18:32'
+  runner_pid: 44764
+  finished_at: '2026-12-02T16:10:44'
+  exit_code: 0
+- id: eval_E_seed0
+  cmd: [-m, lab.eval.run_eval, --config, E, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 1151.6
+  started_at: '2026-12-02T16:10:44'
+  runner_pid: 44764
+  finished_at: '2026-12-02T16:29:57'
+  exit_code: 0
+- id: eval_A_naive_loop_seed0
+  cmd: [-m, lab.eval.run_eval, --config, A_naive_loop, --seed, '0', --suites, 'humaneval,mbpp_test', --modes, single, --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 339.7
+  started_at: '2026-12-02T16:29:57'
+  runner_pid: 44764
+  finished_at: '2026-12-02T16:35:37'
+  exit_code: 0
+- id: train_B_seed1
+  cmd: [scripts/run_train.py, --config, B, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 7982.2
+  started_at: '2026-12-02T16:35:37'
+  runner_pid: 44764
+  finished_at: '2026-12-02T18:48:49'
+  exit_code: 0
+- id: eval_B_seed1
+  cmd: [-m, lab.eval.run_eval, --config, B, --seed, '1', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 727.1
+  started_at: '2026-12-02T18:48:49'
+  runner_pid: 44764
+  finished_at: '2026-12-02T19:00:56'
+  exit_code: 0
+- id: train_C_seed1
+  cmd: [scripts/run_train.py, --config, C, --seed, '1']
+  status: done
+  attempts: 1
+  gpu_seconds: 12093.6
+  started_at: '2026-12-02T21:53:26'
+  runner_pid: 39080
+  note: recovered from interrupted run at 2026-12-02T21:47:29
+  exit_code: 0
+  finished_at: '2026-12-02T22:29:12'
+- id: eval_C_seed1
+  cmd: [-m, lab.eval.run_eval, --config, C, --seed, '1', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 1102.7
+  started_at: '2026-12-02T22:29:12'
+  runner_pid: 39080
+  finished_at: '2026-12-02T22:47:36'
+  exit_code: 0
+- id: train_D_seed1
+  cmd: [scripts/run_train.py, --config, D, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 8728.8
+  started_at: '2026-12-02T22:47:36'
+  runner_pid: 39080
+  finished_at: '2026-12-03T01:13:15'
+  exit_code: 0
+- id: eval_D_seed1
+  cmd: [-m, lab.eval.run_eval, --config, D, --seed, '1', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 1024.1
+  started_at: '2026-12-03T01:13:15'
+  runner_pid: 39080
+  finished_at: '2026-12-03T01:30:20'
+  exit_code: 0
+- id: train_E_seed1
+  cmd: [scripts/run_train.py, --config, E, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 12264.2
+  started_at: '2026-12-03T01:30:20'
+  runner_pid: 39080
+  finished_at: '2026-12-03T04:54:52'
+  exit_code: 0
+- id: eval_E_seed1
+  cmd: [-m, lab.eval.run_eval, --config, E, --seed, '1', --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 1115.4
+  started_at: '2026-12-03T04:54:52'
+  runner_pid: 39080
+  finished_at: '2026-12-03T05:13:27'
+  exit_code: 0
+- id: train_B_lr0.5_seed0
+  cmd: [scripts/run_train_lr_control.py, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 7818.5
+  started_at: '2026-12-03T05:13:27'
+  runner_pid: 39080
+  finished_at: '2026-12-03T07:23:55'
+  exit_code: 0
+- id: eval_B_lr0.5_seed0
+  cmd: [-m, lab.eval.run_eval, --config, B, --seed, '0', --run-dir, results/runs/B_lr0.5_seed0, --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 717.7
+  started_at: '2026-12-03T07:23:55'
+  runner_pid: 39080
+  finished_at: '2026-12-03T07:35:53'
+  exit_code: 0
+- id: train_B_lr0.5_seed1
+  cmd: [scripts/run_train_lr_control.py, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 7824.4
+  started_at: '2026-12-03T07:35:53'
+  runner_pid: 39080
+  finished_at: '2026-12-03T09:46:26'
+  exit_code: 0
+- id: eval_B_lr0.5_seed1
+  cmd: [-m, lab.eval.run_eval, --config, B, --seed, '1', --run-dir, results/runs/B_lr0.5_seed1, --suites, 'humaneval,mbpp_test', --modes, 'single,agent', --metrics]
+  status: done
+  attempts: 0
+  gpu_seconds: 647.3
+  started_at: '2026-12-03T09:46:26'
+  runner_pid: 39080
+  finished_at: '2026-12-03T09:57:13'
+  exit_code: 0
+- id: phase5_auto
+  cmd: [scripts/phase5_auto.py]
+  status: done
+  attempts: 0
+  gpu_seconds: 17596.9
+  started_at: '2026-12-03T09:57:13'
+  runner_pid: 39080
+  finished_at: '2026-12-03T14:50:31'
+  exit_code: 0
+- id: x_pass_sweep_C_seed0
+  cmd: [scripts/extras/pass_sweep.py, --config, C, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 3189.3
+  started_at: '2026-12-03T14:50:31'
+  runner_pid: 39080
+  finished_at: '2026-12-03T15:43:42'
+  exit_code: 0
+- id: x_pass_sweep_C_seed1
+  cmd: [scripts/extras/pass_sweep.py, --config, C, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 3220.9
+  started_at: '2026-12-03T15:43:42'
+  runner_pid: 39080
+  finished_at: '2026-12-03T16:37:24'
+  exit_code: 0
+- id: x_pass_sweep_E_seed0
+  cmd: [scripts/extras/pass_sweep.py, --config, E, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 8527.8
+  started_at: '2026-12-03T16:37:24'
+  runner_pid: 39080
+  finished_at: '2026-12-03T18:59:31'
+  exit_code: 0
+- id: x_pass_sweep_E_seed1
+  cmd: [scripts/extras/pass_sweep.py, --config, E, --seed, '1']
+  status: done
+  attempts: 0
+  gpu_seconds: 9071.4
+  started_at: '2026-12-03T21:13:37'
+  runner_pid: 43856
+  note: recovered from interrupted run at 2026-12-03T21:13:37
+  finished_at: '2026-12-03T22:19:08'
+  exit_code: 0
+- id: x_where_to_loop
+  cmd: [scripts/extras/where_to_loop.py]
+  status: done
+  attempts: 0
+  gpu_seconds: 8669.9
+  started_at: '2026-12-03T22:19:08'
+  runner_pid: 43856
+  finished_at: '2026-12-04T00:43:39'
+  exit_code: 0
+- id: x_quant_all_8bit
+  cmd: [scripts/extras/quant_all.py, --bits, '8']
+  status: done
+  attempts: 0
+  gpu_seconds: 11593.5
+  started_at: '2026-12-04T00:43:39'
+  runner_pid: 43856
+  finished_at: '2026-12-04T03:56:54'
+  exit_code: 0
+- id: x_quant_all_4bit
+  cmd: [scripts/extras/quant_all.py, --bits, '4']
+  status: done
+  attempts: 0
+  gpu_seconds: 3654.1
+  started_at: '2026-12-04T03:56:54'
+  runner_pid: 43856
+  finished_at: '2026-12-04T04:57:50'
+  exit_code: 0
+- id: x_early_exit_C_seed0
+  cmd: [scripts/extras/early_exit.py, --config, C, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 3422.9
+  started_at: '2026-12-04T04:57:51'
+  runner_pid: 43856
+  finished_at: '2026-12-04T05:54:54'
+  exit_code: 0
+- id: x_early_exit_E_seed0
+  cmd: [scripts/extras/early_exit.py, --config, E, --seed, '0']
+  status: done
+  attempts: 0
+  gpu_seconds: 3840.8
+  started_at: '2026-12-04T05:54:54'
+  runner_pid: 43856
+  finished_at: '2026-12-04T06:58:56'
+  exit_code: 0
+- id: x_seed2_control
+  cmd: [scripts/extras/seed2.py, --slot, control]
+  status: done
+  attempts: 0
+  gpu_seconds: 8330.2
+  started_at: '2026-12-04T06:58:56'
+  runner_pid: 43856
+  finished_at: '2026-12-04T09:17:59'
+  exit_code: 0
+- id: x_seed2_top1
+  cmd: [scripts/extras/seed2.py, --slot, top1]
+  status: done
+  attempts: 0
+  gpu_seconds: 11400.8
+  started_at: '2026-12-04T09:17:59'
+  runner_pid: 43856
+  finished_at: '2026-12-04T12:28:14'
+  exit_code: 0
+- id: x_seed2_top2
+  cmd: [scripts/extras/seed2.py, --slot, top2]
+  status: done
+  attempts: 0
+  gpu_seconds: 13193.7
+  started_at: '2026-12-04T12:28:14'
+  runner_pid: 43856
+  finished_at: '2026-12-04T16:08:07'
+  exit_code: 0
+- id: x_size_0p5b_A
+  cmd: [scripts/extras/size_0p5b.py, --which, A]
+  status: done
+  attempts: 0
+  gpu_seconds: 615.3
+  started_at: '2026-12-04T16:08:07'
+  runner_pid: 43856
+  finished_at: '2026-12-04T16:18:23'
+  exit_code: 0
+- id: x_size_0p5b_control
+  cmd: [scripts/extras/size_0p5b.py, --which, control]
+  status: done
+  attempts: 0
+  gpu_seconds: 4941.8
+  started_at: '2026-12-04T16:18:23'
+  runner_pid: 43856
+  finished_at: '2026-12-04T17:40:46'
+  exit_code: 0
+- id: x_size_0p5b_winner
+  cmd: [scripts/extras/size_0p5b.py, --which, winner]
+  status: done
+  attempts: 0
+  gpu_seconds: 7078.4
+  started_at: '2026-12-04T17:40:46'
+  runner_pid: 43856
+  finished_at: '2026-12-04T19:38:43'
+  exit_code: 0
+- id: x_gate_only
+  cmd: [scripts/extras/new_arch.py, --experiment, gate_only]
+  status: done
+  attempts: 0
+  gpu_seconds: 7939.6
+  started_at: '2026-12-04T19:38:43'
+  runner_pid: 43856
+  finished_at: '2026-12-04T21:51:00'
+  exit_code: 0
+- id: x_double_budget_control
+  cmd: [scripts/extras/double_budget.py, --which, control]
+  status: skipped
+  attempts: 0
+  gpu_seconds: 0
+- id: x_double_budget_winner
+  cmd: [scripts/extras/double_budget.py, --which, winner]
+  status: skipped
+  attempts: 0
+  gpu_seconds: 0
+- id: x_dca_qkv
+  cmd: [scripts/extras/new_arch.py, --experiment, dca_qkv]
+  status: skipped
+  attempts: 0
+  gpu_seconds: 0
+- id: x_two_gate
+  cmd: [scripts/extras/new_arch.py, --experiment, two_gate]
+  status: skipped
+  attempts: 0
+  gpu_seconds: 0
+- id: x_release_smoke
+  cmd: [scripts/release_smoke.py]
+  status: done
+  attempts: 0
+  gpu_seconds: 810.5
+  started_at: '2026-12-04T22:31:57'
+  runner_pid: 12932
+  exit_code: 0
+  finished_at: '2026-12-04T22:32:14'

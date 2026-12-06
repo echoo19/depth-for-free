@@ -1,0 +1,141 @@
+{
+ "config": "E",
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+ "seq_len": 1024,
+ "eff_batch": 16,
+ "steps_per_setting": 40,
+ "vram_cap_gb": 10.0,
+ "gpu": "NVIDIA GeForce RTX 4070 Ti",
+ "gpu_total_mb": 12282,
+ "gpu_free_at_start_mb": 11056,
+ "results": [
+  {
+   "config": "E",
+   "micro_batch": 1,
+   "grad_ckpt": false,
+   "accum_steps": 16,
+   "steps": 40,
+   "fits": true,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "seconds": 161.24,
+   "sec_per_step": 4.031,
+   "tokens_per_sec": 4064.4,
+   "mean_loss": 0.9576,
+   "peak_allocated_mb": 6442,
+   "peak_reserved_mb": 6952,
+   "safe": true
+  },
+  {
+   "config": "E",
+   "micro_batch": 2,
+   "grad_ckpt": false,
+   "accum_steps": 8,
+   "steps": 40,
+   "fits": true,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "seconds": 164.37,
+   "sec_per_step": 4.109,
+   "tokens_per_sec": 3987.1,
+   "mean_loss": 0.9558,
+   "peak_allocated_mb": 9807,
+   "peak_reserved_mb": 10190,
+   "safe": false
+  },
+  {
+   "config": "E",
+   "micro_batch": 4,
+   "grad_ckpt": false,
+   "accum_steps": 4,
+   "steps": 0,
+   "fits": false,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "error": "out of memory under the VRAM cap: CUDA out of memory. Tried to allocate 70.00 MiB. GPU 0 has a total capacity of 11.99 GiB of which 0 bytes is free. Process 2228 has 17179869184.00 GiB memory in",
+   "peak_allocated_mb": 9883,
+   "peak_reserved_mb": 10212,
+   "safe": false
+  },
+  {
+   "config": "E",
+   "micro_batch": 1,
+   "grad_ckpt": true,
+   "accum_steps": 16,
+   "steps": 40,
+   "fits": true,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "seconds": 210.53,
+   "sec_per_step": 5.263,
+   "tokens_per_sec": 3112.9,
+   "mean_loss": 0.9542,
+   "peak_allocated_mb": 3626,
+   "peak_reserved_mb": 4136,
+   "safe": true
+  },
+  {
+   "config": "E",
+   "micro_batch": 2,
+   "grad_ckpt": true,
+   "accum_steps": 8,
+   "steps": 40,
+   "fits": true,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "seconds": 197.37,
+   "sec_per_step": 4.934,
+   "tokens_per_sec": 3320.5,
+   "mean_loss": 0.9525,
+   "peak_allocated_mb": 4182,
+   "peak_reserved_mb": 5002,
+   "safe": true
+  },
+  {
+   "config": "E",
+   "micro_batch": 4,
+   "grad_ckpt": true,
+   "accum_steps": 4,
+   "steps": 40,
+   "fits": true,
+   "forward_kwargs": {
+    "return_logits": false
+   },
+   "seconds": 212.74,
+   "sec_per_step": 5.318,
+   "tokens_per_sec": 3080.6,
+   "mean_loss": 0.9509,
+   "peak_allocated_mb": 5299,
+   "peak_reserved_mb": 6766,
+   "safe": true
+  }
+ ],
+ "best": {
+  "config": "E",
+  "micro_batch": 1,
+  "grad_ckpt": false,
+  "accum_steps": 16,
+  "steps": 40,
+  "fits": true,
+  "forward_kwargs": {
+   "return_logits": false
+  },
+  "seconds": 161.24,
+  "sec_per_step": 4.031,
+  "tokens_per_sec": 4064.4,
+  "mean_loss": 0.9576,
+  "peak_allocated_mb": 6442,
+  "peak_reserved_mb": 6952,
+  "safe": true
+ },
+ "tokens_in_target_hours": {
+  "hours": 3.5,
+  "tokens": 51200000,
+  "note": "throughput of the best fitting setting x target hours, rounded down to whole optimizer steps; excludes model load and checkpoint time"
+ }
+}

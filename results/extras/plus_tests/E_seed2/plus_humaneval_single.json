@@ -1,0 +1,1005 @@
+{
+ "experiment": "plus_tests",
+ "run": "E_seed2",
+ "source_file": "results/runs/E_seed2/eval_humaneval_single.json",
+ "config_id": "E",
+ "seed": 2,
+ "suite": "humaneval",
+ "mode": "single",
+ "plus_dataset": "evalplus/humanevalplus",
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "n_tasks_base": 164,
+ "n_tasks_plus": 163,
+ "base_score_all": 0.39634146341463417,
+ "base_score_common": 0.3987730061349693,
+ "plus_score": 0.3312883435582822,
+ "n_plus_pass_base_fail": 0,
+ "n_timeouts": 4,
+ "timeout_s": 60.0,
+ "numpy": "stdlib shim for np.allclose / np.ndarray (lab/extras/plus_tests.py)",
+ "validation_fingerprint": "95a82691d5e323df",
+ "wall_seconds": 181.8,
+ "per_task": {
+  "HumanEval/0": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/1": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 106, in <module>\n    check(separate_paren_groups)\n  File \"prog.py\", line 103, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 96, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/2": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/3": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/4": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/5": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(intersperse)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/6": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(parse_nested_parens)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 85, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/7": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/8": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 97, in <module>\n    check(sum_product)\n  File \"prog.py\", line 94, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14, in sum_product\n    return sum(numbers), reduce(lambda x, y: x * y, numbers)\n                         ^^^^^^\nNameError: name 'reduce' is not defined"
+  },
+  "HumanEval/9": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(rolling_max)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in rolling_max\n    max_so_far = numbers[0]\n                 ~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  "HumanEval/10": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/11": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/12": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/13": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18, in greatest_common_divisor\n    return greatest_common_divisor(a, b - a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18, in greatest_common_divisor\n    return greatest_common_divisor(a, b - a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 985 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "HumanEval/14": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/15": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/16": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/17": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/18": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(how_many_times)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/19": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(sort_numbers)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/20": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/21": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/22": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(filter_integers)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/23": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/24": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/25": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": true,
+   "error": "timeout: TimeoutError: execution exceeded 60 seconds"
+  },
+  "HumanEval/26": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(remove_duplicates)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/27": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/28": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/29": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/30": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/31": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 110, in <module>\n    check(is_prime)\n  File \"prog.py\", line 107, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 100, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/33": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(sort_third)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/34": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/35": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/36": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(fizz_buzz)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/37": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 94, in <module>\n    check(sort_even)\n  File \"prog.py\", line 91, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/38": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 105, in <module>\n    check(decode_cyclic)\n  File \"prog.py\", line 102, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 95, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/39": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 111, in <module>\n    check(prime_fib)\n  File \"prog.py\", line 108, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 27, in prime_fib\n    if is_prime(fib2):\n       ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/40": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 103, in <module>\n    check(triples_sum_to_zero)\n  File \"prog.py\", line 100, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 93, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/41": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/42": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/43": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(pairs_sum_to_zero)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/44": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(change_base)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/45": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/46": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": true,
+   "error": "timeout: TimeoutError: execution exceeded 60 seconds"
+  },
+  "HumanEval/47": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/48": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/49": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 103, in <module>\n    check(modp)\n  File \"prog.py\", line 100, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 93, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/50": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/51": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/52": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/53": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/54": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(same_chars)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/55": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": true,
+   "error": "timeout: TimeoutError: execution exceeded 60 seconds"
+  },
+  "HumanEval/56": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/57": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/58": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/59": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(largest_prime_factor)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in largest_prime_factor\n    assert not is_prime(n)\n               ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/60": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/61": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/62": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/63": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": true,
+   "error": "timeout: TimeoutError: execution exceeded 60 seconds"
+  },
+  "HumanEval/64": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 102, in <module>\n    check(vowels_count)\n  File \"prog.py\", line 99, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 92, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/65": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/66": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/67": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(fruit_distribution)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/68": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/69": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(search)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/70": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(strange_sort_list)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/71": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "back (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(triangle_area)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16, in triangle_area\n    return round(math.sqrt(s * (s - a) * (s - b) * (s - c)), 2)\n                 ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "HumanEval/72": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/73": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 96, in <module>\n    check(smallest_change)\n  File \"prog.py\", line 93, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 86, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/74": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(total_match)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/75": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 111, in <module>\n    check(is_multiply_prime)\n  File \"prog.py\", line 108, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 101, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/76": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(is_simple_power)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14, in is_simple_power\n    return n**int(math.log(x, n)) == x\n                  ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "HumanEval/77": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 129, in <module>\n    check(iscube)\n  File \"prog.py\", line 126, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in iscube\n    return a == int(round(a**(1./3.)))\n                    ^^^^^^^^^^^^^^^^^\nTypeError: type complex doesn't define __round__ method"
+  },
+  "HumanEval/78": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/79": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/80": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(is_happy)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/81": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 112, in <module>\n    check(numerical_letter_grade)\n  File \"prog.py\", line 109, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 102, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/82": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 93, in <module>\n    check(prime_length)\n  File \"prog.py\", line 90, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in prime_length\n    return is_prime(len(string))\n           ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/83": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(starts_one_ends)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), ref_func(*inp), 0)\n  File \"prog.py\", line 78, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/84": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(solve)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/85": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 93, in <module>\n    check(add)\n  File \"prog.py\", line 90, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/86": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 102, in <module>\n    check(anti_shuffle)\n  File \"prog.py\", line 99, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 92, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/87": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 104, in <module>\n    check(get_row)\n  File \"prog.py\", line 101, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 94, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/88": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": ", in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 64, in allclose\n    sa, sb = _PlusNP._shape(a), _PlusNP._shape(b)\n             ^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 45, in _shape\n    raise TypeError(\"allclose: unsupported type \" + type(x).__name__)\nTypeError: allclose: unsupported type NoneType"
+  },
+  "HumanEval/89": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(encrypt)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/90": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 97, in <module>\n    check(next_smallest)\n  File \"prog.py\", line 94, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 87, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/91": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 96, in <module>\n    check(is_bored)\n  File \"prog.py\", line 93, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 86, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/92": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 104, in <module>\n    check(any_int)\n  File \"prog.py\", line 101, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 94, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/93": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 106, in <module>\n    check(encode)\n  File \"prog.py\", line 103, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 96, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/94": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(skjkasdkd)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/95": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/96": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 103, in <module>\n    check(count_up_to)\n  File \"prog.py\", line 100, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17, in count_up_to\n    if is_prime(i):\n       ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/97": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(multiply)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/98": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/99": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "ll last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 66\n    if value[-1\n            ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/100": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/101": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 93, in <module>\n    check(words_string)\n  File \"prog.py\", line 90, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/102": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 105, in <module>\n    check(choose_num)\n  File \"prog.py\", line 102, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 95, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/103": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(rounded_avg)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/104": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 103, in <module>\n    check(unique_digits)\n  File \"prog.py\", line 100, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 93, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/105": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 28, in <module>\n    q1.check()\n    ^^\nNameError: name 'q1' is not defined"
+  },
+  "HumanEval/106": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 96, in <module>\n    check(f)\n  File \"prog.py\", line 93, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 86, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/107": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 111, in <module>\n    check(even_odd_palindrome)\n  File \"prog.py\", line 108, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 101, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/108": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 110, in <module>\n    check(count_nums)\n  File \"prog.py\", line 107, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 100, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/109": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 118, in <module>\n    check(move_one_ball)\n  File \"prog.py\", line 115, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 108, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/110": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(exchange)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/111": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(histogram)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/112": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(reverse_delete)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/113": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(odd_count)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/114": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/115": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "in()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 54\n    assert all([isinstance(row, list) for row in grid]), '\n                                                         ^\nSyntaxError: unterminated string literal (detected at line 54)"
+  },
+  "HumanEval/116": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/117": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(select_words)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/118": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 104, in <module>\n    check(get_closest_vowel)\n  File \"prog.py\", line 101, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 94, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/119": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 103, in <module>\n    check(match_parens)\n  File \"prog.py\", line 100, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 93, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/120": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 110, in <module>\n    check(maximum)\n  File \"prog.py\", line 107, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 100, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/121": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(solution)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 85, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/122": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 102, in <module>\n    check(add_elements)\n  File \"prog.py\", line 99, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 92, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/123": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 108, in <module>\n    check(get_odd_collatz)\n  File \"prog.py\", line 105, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 98, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/124": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 115, in <module>\n    check(valid_date)\n  File \"prog.py\", line 112, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 105, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/125": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(split_words)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/126": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 20, in <module>\n    @problem(10)\n     ^^^^^^^\nNameError: name 'problem' is not defined"
+  },
+  "HumanEval/127": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 106, in <module>\n    check(intersection)\n  File \"prog.py\", line 103, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 96, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/128": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(prod_signs)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18, in prod_signs\n    sign *= math.copysign(1, num)\n            ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "HumanEval/129": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 116, in <module>\n    check(minPath)\n  File \"prog.py\", line 113, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 106, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/130": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "space\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 42\n    return [1, 3, 2, 8, 19, 47, 113, 286,\n           ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/131": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(digits)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12, in digits\n    from fractions import gcd\nImportError: cannot import name 'gcd' from 'fractions' (C:\\Users\\user\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\fractions.py)"
+  },
+  "HumanEval/132": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 116, in <module>\n    check(is_nested)\n  File \"prog.py\", line 113, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 106, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/133": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(sum_squares)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16, in sum_squares\n    return sum([int(math.ceil(x)**2) for x in lst])\n                    ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "HumanEval/134": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 99, in <module>\n    check(check_if_last_char_is_a_letter)\n  File \"prog.py\", line 96, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/135": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 97, in <module>\n    check(can_arrange)\n  File \"prog.py\", line 94, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 87, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/136": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/137": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 107, in <module>\n    check(compare_one)\n  File \"prog.py\", line 104, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 97, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/138": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 91, in <module>\n    check(is_equal_to_sum_even)\n  File \"prog.py\", line 88, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 81, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/139": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 107, in <module>\n    check(special_factorial)\n  File \"prog.py\", line 104, in check\n    assertion(candidate(*inp), ref_func(*inp), 0)\n  File \"prog.py\", line 87, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/140": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 97, in <module>\n    check(fix_spaces)\n  File \"prog.py\", line 94, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 87, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/141": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 108, in <module>\n    check(file_name_check)\n  File \"prog.py\", line 105, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 98, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/142": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 104, in <module>\n    check(sum_squares)\n  File \"prog.py\", line 101, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 94, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/143": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 106, in <module>\n    check(words_in_sentence)\n  File \"prog.py\", line 103, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 96, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/144": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 107, in <module>\n    check(simplify)\n  File \"prog.py\", line 104, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 97, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/145": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(order_by_points)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 85, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/146": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 98, in <module>\n    check(specialFilter)\n  File \"prog.py\", line 95, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 88, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/147": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 100, in <module>\n    check(get_max_triples)\n  File \"prog.py\", line 97, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/148": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 111, in <module>\n    check(bf)\n  File \"prog.py\", line 108, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 101, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/149": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 115, in <module>\n    check(sorted_list_sum)\n  File \"prog.py\", line 112, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 105, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/150": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 96, in <module>\n    check(x_or_y)\n  File \"prog.py\", line 93, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in x_or_y\n    if is_prime(n):\n       ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/151": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(double_the_difference)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/152": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/153": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/154": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 101, in <module>\n    check(cycpattern_check)\n  File \"prog.py\", line 98, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/155": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(even_odd_count)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 85, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/156": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/157": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/158": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "HumanEval/159": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 113, in <module>\n    check(eat)\n  File \"prog.py\", line 110, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 103, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/160": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 113, in <module>\n    check(do_algebra)\n  File \"prog.py\", line 110, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 103, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/161": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 17, in <module>\n    check(solve)\n    ^^^^^\nNameError: name 'check' is not defined"
+  },
+  "HumanEval/162": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 93, in <module>\n    check(string_to_md5)\n  File \"prog.py\", line 90, in check\n    assertion(candidate(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in string_to_md5\n    return hashlib.md5(text.encode('utf-8')).hexdigest()\n           ^^^^^^^\nNameError: name 'hashlib' is not defined. Did you forget to import 'hashlib'"
+  },
+  "HumanEval/163": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    check(generate_integers)\n  File \"prog.py\", line 92, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"prog.py\", line 85, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError"
+  }
+ },
+ "excluded": {
+  "HumanEval/32": "canonical solution fails its own plus test in this harness: Traceback (most recent call last):\n  File \"prog.py\", line 60, in <module>\n    check(find_zero)\n  File \"prog.py\", line 57, in check\n    assert _poly(*candidate(*inp), inp) <= 0.0001\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: Value after * must be an iterable, not float"
+ }
+}

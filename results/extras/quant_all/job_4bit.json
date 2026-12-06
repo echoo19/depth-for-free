@@ -1,0 +1,32 @@
+{
+ "experiment": "quant_all",
+ "bits": 4,
+ "seed": 0,
+ "backend_forced": "bnb",
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "jobs": {
+  "B": {
+   "status": "done",
+   "returncode": 0,
+   "quant_backend": "bnb"
+  },
+  "C": {
+   "status": "done",
+   "returncode": 0,
+   "quant_backend": "bnb"
+  },
+  "D": {
+   "status": "done",
+   "returncode": 0,
+   "quant_backend": "bnb"
+  },
+  "E": {
+   "status": "done",
+   "returncode": 0,
+   "quant_backend": "bnb"
+  }
+ },
+ "time": "2026-12-04T03:56:56",
+ "note": "outputs are in results/quant/<config>_seed<k>_<bits>bit (standard layout)",
+ "backends_consistent": true
+}

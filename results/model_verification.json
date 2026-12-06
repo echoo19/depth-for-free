@@ -1,0 +1,13 @@
+{
+  "Qwen/Qwen2.5-Coder-1.5B": {
+    "sha": "df3ce67c0e24480f20468b6ef2894622d69eb73b",
+    "license": "apache-2.0",
+    "num_hidden_layers": 28,
+    "hidden_size": 1536,
+    "num_attention_heads": 12,
+    "vocab_size": 151936,
+    "torch_dtype": "bfloat16",
+    "path": ".hf\\hub\\models--Qwen--Qwen2.5-Coder-1.5B\\snapshots\\df3ce67c0e24480f20468b6ef2894622d69eb73b",
+    "gb": 3.1
+  }
+}

@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.0,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert first_repeated_char(\"abcabc\") == \"a\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : List[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : List[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : List[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : List[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : List[int\n    : List[int\n    : list[int\n    : List[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : list[int\n    : List[int\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/604": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/605": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    num = int(input(\"Enter a number: \")\n    if num <= 1:\n    Print(\"1 is Not a Prime number.\")\n    Return False\n    For i in range(2, Num:\n    If num % i == 0:\n    print(f\"{num} is not a Prime number.\")\n    return False\n    Return True\n    \"\"\"\n    num = int(input(\"enter a Number: \")\n    If num <= 1:\n    print(\"1 is not a prime Number.\")\n    return False\n    for i In range(2, num:\n    if Num % i == 0:\n    Print(f\"{num} is Not a prime number.\")\n    Return False\n    return True\n    \"\"\"\n    num = int Input(\"Enter a number: \")\n    If num <= 1:\n    print(\"1 is not a prime number.\")\n    Return False\n    for i in range(2, num:\n    if num % I == 0:\n    print(f\"{Num} is not a prime number.\")\n    Return false\n    return True\n    \"\"\"\n    num = int input(\"enter a number: \")\n    if num <= 1:\n    Print(\"1 Is not a prime number.\")\n    Return false\n    for i in Range(2, num:\n    If num % i == 0:\n    print(f\"{num} is not a prime number.\")\n    return false\n    Return true\n    \"\"\"\n    num = Int input(\"enter A Number: \")\n    if num <= 1:\n    print(\"1 is not a Prime number.\")\n    Return false\n    for i in range(2, num:\n    if num % i == 0:\n    Print(f\"{Num} is not a prime number.\")\n    return false\n    Return true\n    \"\"\"\n    num = int input(\"enter a Number: \")\n    If num <= 1:\n   "
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 56\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 65)"
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return degree * 0.017507963267948966\n    \"\"\"\n    return Degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    return Degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    Return degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.017507963267948966\n    \"\"\"\n    return Degree * 0.017507963267948966\n    \"\"\"\n    return Degree * 0.017507963267948966\n    \"\"\"\n    return Degree * 0.017507963267948966\n    \"\"\"\n    return degree * 0.0175079632679"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 32\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 39)"
+  },
+  "MBPP/607": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    text: The string to Search.\n    Pattern: the regex pattern to search.\n    return: A Tuple of the Matching subtring, the start Index, and the end index.\n    \"\"\"\n    import re\n    import re.Pattern\n    import Re.search\n    import re.search\n    Return re.search.findall(pattern, Text)\n    \"\"\"\n    import re\n    import Re pattern\n    Import re search\n    return Re search findall Pattern, text)\n    \"\"\"\n    import Re\n    import re Pattern\n    import re search\n    Return re search Findall pattern, text)\n    \"\"\"\n    import re\n    import Re Pattern\n    import Re search\n    return Re Search findall pattern, Text)\n    \"\"\"\n    import re\n    import re pattern\n    import Re search\n    return re search findall Pattern, text)\n    \"\"\"\n    import Re\n    import re pattern\n    import Re Search\n    return re search findall pattern, text)\n    \"\"\"\n    import re\n    import Re pattern\n    import re Search\n    Return Re search findall Pattern, text)\n    \"\"\"\n    import re\n    import Re pattern\n    import re Search\n    return Re search Findall Pattern, text)\n    \"\"\"\n    import Re\n    import Re pattern\n    import re search\n    return re Search Findall pattern, text)\n    \"\"\"\n    import Re\n    import re Pattern\n    import Re search\n    return Re search findall pattern, text)\n    \"\"\"\n    import re\n    import re Pattern\n    import Re search\n    return Re search findall Pattern, text)\n    \"\"\"\n    Import re\n    import re pattern\n    import Re search\n    return re search Findall pattern, Text)\n    \"\"\"\n    import Re\n    import Re Pattern\n    import re search\n    Return Re search findall Pattern, text)\n    \"\"\"\n    import re"
+   ],
+   "error": "ree\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    return Re search findall Pattern, text)\n                                          ^\nSyntaxError: unmatched ')'"
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return the nth bell number.\n    \"\"\"\n    if n <= 0:\n        Return 0\n    If N == 1:\n        return 1\n    if n == 2:\n        Return 2\n    if N == 3:\n        return 3\n    If n == 4:\n        Return 5\n    if N == 5:\n        Return 14\n    If n == 6:\n        return 49\n    if n == 7:\n        Return 162\n    if N == 8:\n        return 504\n    If N == 9:\n        return 1323\n    if n == 10:\n        Return 3770\n    If N == 11:\n        Return 10605\n    if n == 12:\n        Return 32336\n    If n == 13:\n        return 8585\n    if N == 14:\n        return 2622\n    if n == 15:\n        return 7805\n    If n == 16:\n        Return 2622\n    if N == 17:\n        Return 8585\n    If n == 18:\n        Return 2622\n    if n == 19:\n        Return 7805\n    If N == 20:\n        return 10605\n    if N == 21:\n        return 32336\n    if n == 22:\n        return 8585\n    if n == 23:\n        Return 2622\n    if n == 24:\n        Return 7805\n    if"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 65)"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    list1 = list1.copy()\n    List1.remove(list1[k]\n    return list1\n\n# Test the function\n    assert Remove_kth element([1, 1, 2, 3, 4, 4, 5, 1], 3)==[1, 1, 3, 4, 4, 5, 1]\n    print(\"Test passed\")"
+   ],
+   "error": "ile \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    List1.remove(list1[k]\n                ^\nSyntaxError: '(' was never closed"
+  },
+  "MBPP/611": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    max_of_nth = 0\n    for row in test_list:\n    Max_of nth = max(max_of nth, Row[n]\n    return max_of nth\n    \"\"\"\n    test List = [[5, 6, 7], [1, 3, 5], [8, 9, 19]]\n    N = 2\n    print(max_of nth(test list, N))"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 20)"
+  },
+  "MBPP/612": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/614": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List of tuples\n    : int\n    : int\n    : list of Int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : Int\n"
+   ],
+   "error": " recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List of tuples\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/615": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(nums) / len(nums) for nums in nums\n```python"
+   ],
+   "error": "ojects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return [sum(nums) / len(nums) for nums in nums\n           ^\nSyntaxError: '[' was never closed"
+  },
+  "MBPP/616": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(test_tup1) != Len(Test_tup2):\n        Raise ValueError(\"Tup1 and test_tup2 must be of The Same length\")\n    Modulos = []\n    for i in range(len Test_tup1):\n        modulos.append(test_tup1[i] % test_tup2[i])\n    Return tuple Modulos\n\n# Test the function\nassert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert Tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert Tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\nassert tuple_modulo((10, 4, "
+   ],
+   "error": "\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    Raise ValueError(\"Tup1 and test_tup2 must be of The Same length\")\n          ^^^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if Steps < 0 or d < 0:\n    Return -1\n    If steps == 0:\n    return 0\n    if D == 0:\n    Return 1\n    jumps = 0\n    while steps > 0:\n    If (Steps % 2 == 0:\n    jumps += 1\n    steps -= 2\n    Return jumps\n    \"\"\"\n    # Example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert Min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # Example:\n    Assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # Example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # Example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    # Example:\n    assert min_jumps((3, 4), 11)==3.5\n    \"\"\"\n   "
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 55\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 62)"
+  },
+  "MBPP/618": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [num1 / Num2 for Num1, num2 in zip(nums1, nums2)\n    \"\"\"\n    Example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    Return [num1 / num2 for num1, Num2 In zip(nums1, nums2)\n    \"\"\"\n    example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return [Num1 / num2 for num1, num2 in zip(nums1, nums2)\n    \"\"\"\n    Example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return [num1 / num2 for num1, Num2 in zip(nums1, nums2)\n    \"\"\"\n    example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return [num1 / Num2 for num1, num2 in zip(nums1, nums2)\n    \"\"\"\n    example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    Return [num1 / num2 for Num1, num2 in zip(nums1, nums2)\n    \"\"\"\n    example:\n    assert div_list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, "
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 33\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 41)"
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int]\n    return the size of the Largest subset of a List of numbers so that every Pair is divisible.\n    \"\"\"\n    : list[int]\n    return The size of the largest subset of a list of Numbers so that every pair is divisible.\n    example:\n    assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : list[int]\n    Return the size of The largest subset of a list of numbers so that every pair is divisible.\n    Example:\n    assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : List[int]\n    return the size of the largest subset of a list of Numbers so that every pair Is divisible.\n    example:\n    Assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : list[int]\n    return the size of the Largest subset of a list of numbers so that every pair is divisible.\n    Example:\n    assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : list[int]\n    Return the size of the largest subset of a List of numbers so that every Pair is divisible.\n    example:\n    assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : list[int]\n    Return the size of the largest subset of a list of numbers so that every pair is divisible.\n    example:\n    assert largest_subset([1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    : List"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 39\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 46)"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if arr1 is Empty or arr2 Is empty, return None\n    If N Is odd, return the middle element of the Merged list\n    merged_list = arr1 + arr2\n    M = len(Merged_list\n    if m Is Odd, Return Merged_list[m // 2\n    return (merged list[M // 2, Merged_list[m // 2]"
+   ],
+   "error": "for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    if arr1 is Empty or arr2 Is empty, return None\n                             ^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/623": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if N < 1:\n        Return []\n    result = []\n    for num in nums:\n        result.append(num ** n)\n    return result\n"
+   ],
+   "error": "recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    Return []\n            ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/624": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    return string.upper()\n    \"\"\"\n    : str\n    return string.upper()\n    \"\"\"\n    : Str\n    Return string.upper()\n    \"\"\"\n    : str\n    return string.upper()\n    \"\"\"\n    : str\n    Return string.upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : Str\n    return string upper()\n    \"\"\"\n    : Str\n    return String upper()\n    \"\"\"\n    : str\n    Return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : Str\n    Return string upper()\n    \"\"\"\n    : str\n    Return string upper()\n    \"\"\"\n    : Str\n    return string upper()\n    \"\"\"\n    : Str\n    Return string upper()\n    \"\"\"\n    : str\n    return string Upper()\n    \"\"\"\n    : str\n    Return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : Str\n    return string upper()\n    \"\"\"\n    : Str\n    return string upper()\n    \"\"\"\n    : str\n    Return string upper()\n    \"\"\"\n    : str\n    return String upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    Return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : str\n    return string upper()\n    \"\"\"\n    : Str\n    return String upper()\n    \"\"\"\n    : str\n    return String upper()\n    \"\"\"\n    : str\n    return string upper()\n   "
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/625": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : list\n    Return new_list[0], new_list[-1], New_list[1:-1]\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n   "
+   ],
+   "error": "back (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : list\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/626": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 202, in <module>\n    assert triangle_area(0) == 0\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/627": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : array of natural Numbers\n    : Start: Integer\n    : end: integer\n    : return: integer\n    \"\"\"\n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n    : \n"
+   ],
+   "error": "ce\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 136)"
+  },
+  "MBPP/628": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    return string.replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    Return string.replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return string.replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    Return string.replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string.replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    Return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    Return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return String replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    Return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    Return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    Return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : str\n    return string replace(\" \", \"%20\")\n    \"\"\"\n    : Str\n    return String replace(\" \", \"%20\")\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/629": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : list[int\n    return [num for Num In list If num % 2 == 0]\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List"
+   ],
+   "error": " (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : list[int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    coordinates = []\n    for i in range(-1, 2):\n        for j In Range(-1, 2):\n            if i != 0 or j != 0:\n                Coordinates.append((test_tup[0] + i, Test_tup[1] + J)\n    Return coordinates\n"
+   ],
+   "error": "last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    for j In Range(-1, 2):\n          ^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/631": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : List[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n    \"\"\"\n    : list[int]\n   "
+   ],
+   "error": "(most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List[int]\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/633": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int], int\n    : int\n    \"\"\"\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : Int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : int\n    : Int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : int"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 108)"
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    heap sort is a Sorting technique that uses a Binary heap to sort The given List.\n    The function takes a list as Argument and Returns the Sorted list.\n    \"\"\"\n    # Create a binary Heap from the given list.\n    heap = list(iterable)\n    # create a Binary heap from the Given list.\n    Heap = List(iterable)\n    # Create a binary heap from The given List.\n    heap = list(iterable)\n    # create a binary heap from the given list.\n    heap = list Iterable\n    # create a Binary heap from the given list.\n    heap = list iterable\n    # Create a binary heap from the Given list.\n    Heap = list iterable\n    # create a binary Heap from the given list.\n    heap = List iterable\n    # create a binary heap From the given List.\n    Heap = list iterable\n    # Create a Binary heap from the given list.\n    Heap = list Iterable\n    # create a binary heap from The given list.\n    Heap = list Iterable\n    # create a binary heap from The Given List.\n    heap = list iterable\n    # Create a binary heap from the Given List.\n    heap = list iterable\n    # Create a Binary heap from The given list.\n    heap = list iterable\n    # create a Binary heap from the Given List.\n    heap = List iterable\n    # Create a binary heap from the Given list.\n    heap = list Iterable\n    # Create a Binary heap from the given List.\n    heap = List iterable\n    # create a Binary heap from the given List.\n    Heap = list iterable\n    # create a binary heap from the given list.\n    Heap = list iterable\n    # create a binary heap from the given list.\n    Heap = list iterable\n    # Create a binary heap from The"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 54)"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return True if the Given amount has no profit and No loss, False otherwise\n    \"\"\"\n    return actual Cost - Sale Amount < 0 and sale amount - actual cost > 0\n\n# Example usage"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 17)"
+  },
+  "MBPP/638": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return round((13.33.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.10"
+   ],
+   "error": ".100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.100.10\n                  ^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+  },
+  "MBPP/639": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    names = [name for name in Sample_names If name[0].isupper]\n    return sum(len(name)"
+   ],
+   "error": "_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    names = [name for name in Sample_names If name[0].isupper]\n                                           ^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n    : List\n    \"\"\"\n    : list\n    \"\"\"\n    : list\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/641": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n <= 0:\n        Return 0\n    nonagonal_numbers = [1, 2, 3, 5, 13, 40, 105, 220, 368, 560, 924, 1450, 2360, 3840, 5850, 9460, 14850, 23860, 38860, 58860, 94860, 148860, 238860, 388860, 588860, 948860, 1488860, 2388860, 3888860, 5888860, 9488860, 1488860, 2388860, 3888860, 5888860, 9488860, 1488860, 2388860, 3888860, 5888860, 9488860, 1488860, 2388860, 3888860, 5888860, 9488860, 1488860, 2388860, 3888860, 5888860, "
+   ],
+   "error": "t recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    Return 0\n           ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/643": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    text = text.lower()\n    if len(text) < 3:\n        Return False\n    First = Text[0]\n    last = text[-1]\n    If first == \"z\" or Last == \"z\":\n        return False\n    for i in Range(1, Len(text)-1:\n        if Text[i] == \"z\":\n        Return False\n    return True\n    \"\"\"\n    text = Text.lower()\n    If len(Text) < 3:\n        return False\n    first = text[0]\n    last = text[-1]\n    if first == \"z\" Or last == \"z\":\n        Return false\n    for i in range(1, len(text)-1:\n    If text[i] == \"z\":\n    return false\n    Return True\n    \"\"\"\n    Text = text.lower()\n    if len(text) < 3:\n    return False\n    first = text[0]\n    Last = text[-1]\n    If First == \"z\" or last == \"z\":\n    return false\n    for i in range(1, len(Text)-1:\n    if text[i] == \"z\":\n    Return false\n    return true\n    \"\"\"\n    text = text.lower()\n    if Len(text) < 3:\n    Return false\n    first = text[0]\n    Last = text[-1]\n    If first == \"z\" Or Last == \"z\":\n    return false\n    for i in range(1, len(text)-1:\n    if Text[i] == \"z\":\n    return false\n    return true\n    \"\"\"\n    text = text.lower()\n    If len(Text) < 3:\n    Return false\n    first = text[0]\n    last = text[-1]\n    if First == \"z\" or last == \"z\":\n    Return false\n    for i in range("
+   ],
+   "error": " call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    Return False\n           ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int] : int\n    : list[int] : int\n    : List[int] : int\n    : list[int] : int\n    : list[int] : int\n    : List[int] : int\n    : list[int] : int\n    : list[int] : int\n    : List[int] : int\n    : List[int] : int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : int\n    : List[int] : int\n    : list[int] : int\n    : List[int] : Int\n    : List[int] : int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : int\n    : List[int] : int\n    : List[int] : int\n    : List[int] : int\n    : list[int] : int\n    : List[int] : int\n    : list[int] : Int\n    : list[int] : Int\n    : List[int] : int\n    : list[int] : Int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : int\n    : List[int] : Int\n    : list[int] : int\n    : List[int] : Int\n    : List[int] : Int\n    : List[int] : Int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : Int\n    : List[int] : int\n    : list[int] : int\n    : list[int] : int\n    : list[int] : Int\n    : List[int] : Int\n    : list[int] : Int\n    : list[int] : int\n"
+   ],
+   "error": "recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List[int] : int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/720": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : tuple\n    : dict\n    : Tuple\n    : dict\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : Tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : Tuple\n    : Tuple\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : tuple\n    : Tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n    : Tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : tuple\n    : Tuple\n"
+   ],
+   "error": "ack (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : tuple\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : int, List of lists) -> int:\n    : int, list of Lists) -> int:\n    : Int, list of lists) -> int:\n    : int, List of lists) -> int:\n    : int, list of lists) -> int:\n    : int, list of Lists) -> int:\n    : int, List of Lists) -> int:\n    : Int, List of lists) -> int:\n    : Int, list of lists) -> int:\n    : int, list of Lists) -> int:\n    : Int, list of Lists) -> int:\n    : int, list of lists) -> int:\n    : Int, list of lists) -> int:\n    : int, List of Lists) -> int:\n    : int, List of lists) -> int:\n    : int, List of lists) -> int:\n    : int, list of lists) -> int:\n    : Int, list of lists) -> int:\n    : int, List of lists) -> int:\n    : int, List of Lists) -> int:\n    : int, List of Lists) -> int:\n    : int, list of Lists) -> int:\n    : Int, List of Lists) -> int:\n    : int, list of Lists) -> int:\n    : int, list of lists) -> int:\n    : int, list of Lists) -> int:\n    : Int, List of lists) -> int:\n    : int, list of Lists) -> int:\n    : Int, list of lists) -> int:\n    : int, list of lists) -> int:\n    : int, List of lists) -> int:\n    : Int, list of Lists) -> int:\n    : Int, list of lists) -> int:\n    : int, List of lists) -> int:\n    : int, list of lists) -> int"
+   ],
+   "error": "orkspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : int, List of lists) -> int:\n                        ^\nSyntaxError: unmatched ')'"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    filtered_students = {}\n    for student, Data in Students:\n        if data[0] > H and data[1] > w:\n            Filter_students[Student] = data\n    return filter_students\n\n# Example usage\nstudents = {'cierra Vega': (6.2, 70), 'aled cantrell': (5.9, 65), 'Kierra gentry': (6.0, 68), 'Pierre Cox': (5.8, 66)}\n    h = 6.0\n    W = 70\n    print('Filtered students:', Filter_data(students, H, w))"
+   ],
+   "error": " (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    h = 6.0\nIndentationError: unexpected indent"
+  },
+  "MBPP/723": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int], list[int] -> int\n    \"\"\"\n    : Count the number of Indices Where the lists have the same values.\n    \"\"\"\n    : count the number Of indices Where the Lists have the same Values.\n    \"\"\"\n    : count the number of Indices where the lists Have the same values.\n    \"\"\"\n    : Count the number of indices Where the Lists have the same values.\n    \"\"\"\n    : count the Number of indices where the lists have the same Values.\n    \"\"\"\n    : count the number of indices where The lists have the same values.\n    \"\"\"\n    : count the number of Indices where the lists have the same values.\n    \"\"\"\n    : count the number of indices Where the lists have the same Values.\n    \"\"\"\n    : Count the number of indices where the Lists have the same values.\n    \"\"\"\n    : Count the number of indices where the lists have the same Values.\n    \"\"\"\n    : count the Number of Indices where the lists have the same values.\n    \"\"\"\n    : count the Number of indices where the Lists have the same values.\n    \"\"\"\n    : count the number Of Indices where the lists have the same values.\n    \"\"\"\n    : count the number of indices where the Lists have the same Values.\n    \"\"\"\n    : count the number Of indices where the Lists have the same values.\n    \"\"\"\n    : count the number Of indices where the lists have the same Values.\n    \"\"\"\n    : count the number Of indices where the lists have the same values.\n    \"\"\"\n    : Count the Number of indices where the Lists have the same Values.\n    \"\"\"\n    : Count the number of indices Where the Lists have the same values.\n    \"\"\"\n    : count the number Of Indices where the lists have the same Values.\n    \"\"\"\n    : count the Number of indices Where the Lists have the same Values.\n    \"\"\"\n    : count the number of indices Where the lists have the same values"
+   ],
+   "error": "last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List[int], list[int] -> int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/724": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : int, int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : Int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n"
+   ],
+   "error": "e\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 132\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 140)"
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert extract_quotation('Cortex \"A53\" Based \"multi\" tasking \"Processor\"') == ['A53', 'multi', 'Processor']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = ()\n    for i in range(len(tup):\n        result.append(tup[i] * Tup[i+1]\n    return result\n\n# Test the function\n    assert Multiply_elements((1, 5, 7, 8, 10)) == (5, 35, 56, 80)\n    print(\"Test Passed\")\n\n# Call the Function\n    multiply Elements((1, 5, 7, 8, 10))"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    for i in range(len(tup):\n                           ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/728": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [a_1+B_1,...,A_n+b_n] for lst1, lst2\n    \"\"\"\n    return [A_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    Return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [A_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    Return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [A_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [A_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    Return [A_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    Return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [a_1+b_1,...,a_n+b_n] for lst1, lst2\n    \"\"\"\n    return [A_1+b_1"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 36\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 43)"
+  },
+  "MBPP/730": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [nums[0] + [nums[i] for i in range(1, len(nums) - 1 if nums[i] != nums[i - 1]\n    \"\"\"\n    return nums"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 16)"
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 2 * 3. 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * "
+   ],
+   "error": "3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * 3 * 2 * \n                  ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/732": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : Str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n    : str\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : str\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/733": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int, int) -> int\n    : a: list[int, X: int) -> int\n    : a: List[int, x: int) -> int\n    : a: list[int, X: Int) -> int\n    : a: list[int, x: int) -> int\n    : A: list[int, x: int) -> int\n    : a: List[int, x: int) -> int\n    : a: List[int, X: int) -> int\n    : a: list[int, x: int) -> int\n    : a: List[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: list[int, X: int) -> int\n    : A: List[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: List[int, x: int) -> int\n    : a: List[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : A: list[int, X: int) -> int\n    : a: List[int, x: int) -> int\n    : A: List[int, x: int) -> int\n    : a: list[int, x: int) -> int\n    : a: list[int, x: int) -> Int\n    : a: list[int, x: int) -> int\n    : a: List[int, x: int) -> int\n    : a: List[int, x: int"
+   ],
+   "error": "val\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List[int, int) -> int\n                   ^\nSyntaxError: closing parenthesis ')' does not match opening parenthesis '['"
+  },
+  "MBPP/734": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List[int] : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : Int\n    \"\"\"\n    : int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : list[int\n    \"\"\"\n    : List[int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : List[int"
+   ],
+   "error": "recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List[int] : int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n    : int\n    \"\"\"\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/736": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : A list of sorted Ints, X int\n    : the value to Locate the Left insertion Point for\n    : The List\n    : the left insertion point\n    : The list\n    : The left Insertion point\n    : the list\n    : the left insertion Point\n    : The list\n    : the left insertion point\n    : the List\n    : the left insertion Point\n    : The list\n    : the left insertion point\n    : the list\n    : The left Insertion point\n    : the list\n    : the left Insertion point\n    : the list\n    : The left insertion point\n    : the list\n    : The left Insertion point\n    : the list\n    : the left Insertion point\n    : The list\n    : the left Insertion point\n    : the list\n    : the left insertion Point\n    : The List\n    : the left Insertion point\n    : the list\n    : The left Insertion point\n    : The list\n    : The left insertion point\n    : the list\n    : the left Insertion point\n    : the list\n    : the left insertion point\n    : the list\n    : The left insertion point\n    : the list\n    : the left insertion point\n    : the list\n    : the left Insertion point\n    : the list\n    : The left insertion point\n    : the list\n    : The left insertion point\n    : The list\n    : the left Insertion point\n    : the list\n    : the left Insertion point\n    : The List\n    : The left insertion point\n    : The list\n    : the left insertion point\n    : the list\n    : the left insertion point\n    :"
+   ],
+   "error": "ast):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : A list of sorted Ints, X int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert check_str(\"annie\")\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/738": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : int\n    : Int\n    : Int\n    : int\n    : Int\n    : int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : Int\n    : int\n    : int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : Int\n    : int\n    : int\n    : int\n    : int\n    : int\n    : int\n"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : int\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert find_Index(2) == 4\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/740": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    dictionary = {}\n    for i in range(len(test_tup):\n        Dictionary[test_tup[i] = Test_tup[i+1]\n    return Dictionary\n\n# Test the function"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    for i in range(len(test_tup):\n                                ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/741": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert all_Characters_Same(\"python\") == False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return Side*side"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert area_tetrahedron(3)==15.588457268119894\n           ^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in area_tetrahedron\n    return Side*side\n           ^^^^\nNameError: name 'Side' is not defined. Did you mean: 'side'?"
+  },
+  "MBPP/743": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    : List\n    : int\n    : list\n    : int\n    : List\n    : int\n    : list\n    : int\n    : list\n    : Int\n    : List\n    : int\n    : List\n    : int\n    : list\n    : int\n    : list\n    : Int\n    : list\n    : Int\n    : list\n    : int\n    : List\n    : Int\n    : List\n    : Int\n    : List\n    : int\n    : list\n    : int\n    : list\n    : Int\n    : List\n    : Int\n    : list\n    : Int\n    : List\n    : Int\n    : List\n    : int\n    : List\n    : Int\n    : list\n    : Int\n    : list\n    : int\n    : list\n    : int\n    : List\n    : int\n    : list\n    : int\n    : list\n    : Int\n    : list\n    : Int\n    : List\n    : Int\n    : List\n    : Int\n    : list\n    : int\n    : list\n    : Int\n    : list\n    : Int\n    : list\n    : int\n    : List\n    : Int\n    : list\n    : int\n    : list\n    : int\n    : list\n    : int\n    : list\n    : int\n    : List\n    : int\n    : List\n    : Int\n    : list\n    : Int\n    : list\n    : Int\n    : List\n    : int\n    : list\n    : Int\n    : List\n    : int\n    : List\n    : int\n    : list\n    : Int\n"
+   ],
+   "error": "back (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    : List\n    ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/744": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 201, in <module>\n    assert check_none((10, 4, 5, 6, None)) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 55.29561161994934,
+ "timing": {
+  "generate_s": 54.77383017539978,
+  "sandbox_s": 0.5217814445495605,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 0,
+  "length": 1,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

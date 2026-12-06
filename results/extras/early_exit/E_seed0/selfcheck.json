@@ -1,0 +1,14 @@
+{
+ "threshold_minus_inf_reproduces_main_run": {
+  "suite": "humaneval",
+  "n": 16,
+  "identical": 16,
+  "seconds": 31.0,
+  "mismatched_tasks": []
+ },
+ "threshold_plus_inf_equals_one_pass": {
+  "n": 8,
+  "identical": 8
+ },
+ "time": "2026-12-04T05:55:54"
+}

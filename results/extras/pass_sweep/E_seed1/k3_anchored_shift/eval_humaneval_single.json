@@ -1,0 +1,1521 @@
+{
+ "suite": "humaneval",
+ "mode": "single",
+ "config_id": "E",
+ "seed": 1,
+ "n_tasks": 164,
+ "score": 0.024390243902439025,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "HumanEval/0": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ::."
+   ],
+   "error": "ceback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    ::.\n    ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/1": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO fewer lines\n    1 + 1\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 37, in <module>\n    check(separate_paren_groups)\n  File \"prog.py\", line 26, in check\n    assert candidate('(()()) ((())) () ((())()())') == [\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/2": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: implement this function\n\n    # HINT: use the % operator\n    b\u00e2timent =PALETTE[\"red\"]\n    return 0\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(truncate_number)\n  File \"prog.py\", line 28, in check\n    assert candidate(3.5) == 0.5\n           ^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in truncate_number\n    b\u00e2timent =PALETTE[\"red\"]\n              ^^^^^^^\nNameError: name 'PALETTE' is not defined"
+  },
+  "HumanEval/3": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    balance =elan\n    forahir\n    for i<|fim_pad|>Assignable) = 0\n    for i in range(len(text)):\n        if text[i] ==.hexadecimal given by<|fim_middle|>\n"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    for i<|fim_pad|>Assignable) = 0\n                              ^\nSyntaxError: unmatched ')'"
+  },
+  "HumanEval/4": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    alars =  1.<|fim_pad|>Transformer) = 1000000000000000000000000000000000000000000000000000.0\n    # 100000000000000000000000000000000000000000000000000.0\n    # k = 1000000.0, 1000000000000.sul, 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000 - 100000000000000000000000000000 superf.\n\n    # URESULTS:\n    # internacional, 10000000000000000000000000000000000000000000000000000000000000000anke:\n    # 10.00000000000000000000"
+   ],
+   "error": "in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    alars =  1.<|fim_pad|>Transformer) = 1000000000000000000000000000000000000000000000000000.0\n                                     ^\nSyntaxError: unmatched ')'"
+  },
+  "HumanEval/5": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [ims for im in intersperse_helper(numbers, delimeter, istique `the first element of happening first\n    and the last element is the last element\ufffding last\n a list text to a list of words\n    \"\"\"\n    return [word] if word else []\n\n    def _get_words(text):\n        return text.split })();\n# 3.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1 1 and 3.1.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3.3. andruh\n    return _get_wordspremium\n    # 3.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1 3.1.1.1.1.1. always return\n    # a string/str object, and the only way that can happen is if the string is\n        # 3.1.1.1\n       <|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>_Panel\n        # 3.4.4.4.4.4.4.4.4.4.4.4.4.4atile\n        # 3.4.4.4.4. \"3.4.4.4.4.4.4.4.4.4.4.4.4.4.4.4.4.4"
+   ],
+   "error": "ap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    and the last element is the last element\ufffding last\n                                            ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)"
+  },
+  "HumanEval/6": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    resultield = []\n    for group in 0, 1, 2, 3:\n        for i in range(len(group)):\n            if group[i] == '(':\n                0\n            elif group[i] == ')':\n                0\n    return yield\n\n\nif+offset=1\n    if offset > 0:\n        offset -= 1\n    else:\n        offset = 0\n    return offset\n"
+   ],
+   "error": "call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    return yield\n           ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/7": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [s (i) for i, i, i in enumerate(strings) if substring in strings[i]]\n\n"
+   ],
+   "error": "ert candidate(['xxx', 'asd', 'xxy', 'john doe', 'xxxAAA', 'xxx'], 'xxx') == ['xxx', 'xxxAAA', 'xxx']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in filter_by_substring\n    return [s (i) for i, i, i in enumerate(strings) if substring in strings[i]]\n                      ^^^^^^^\nValueError: not enough values to unpack (expected 3, got 2)"
+  },
+  "HumanEval/8": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " ragazzo = 0\n    for inings in numbers:\n next\n    return (0, 1)\n\n\ndefteteses = sum_product([1, 2, 3, 4])"
+   ],
+   "error": "\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    ragazzo = 0\n               ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/9": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for_EP = []\n    for i in range(len(numbers)):\n, i + 1):\n        if numbers[i] > numbers[i - 1]:\n            result choiceurally = numbers[i]\n <|fim_suffix|><|fim_suffix|>  return result\n\n"
+   ],
+   "error": " recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    , i + 1):\n           ^\nSyntaxError: unmatched ')'"
+  },
+  "HumanEval/10": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if is bac:\n        return string\n    else\ufffd\n    palindromic_suffix = string[::-1otre, 0, -len(palindromicLETE\n   -L\u51fa\u4f1a\n    -palindromic<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> sum<|fim_pad|><|fim_pad|> sumi<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|> Releases<|fim_pad|>ALAR<|fim_pad|><|fim_pad|>loidakest<|fim_pad|><|fim_pad|>BUF _<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>trigger<|fim_pad|>BUF"
+   ],
+   "error": "ll last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 22\n    else\ufffd\n        ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)"
+  },
+  "HumanEval/11": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ModelState = [0] * len, [0] * len, [0] * len, [0] * len, [0] * len, [0] * len, [0] * len, [0] * len, [0] * len\n    for i in range(len):\n        if a[i] == ' brasileir\u00e3ob' and b[i] == ' brasileirab':\n            ModelStatesub Seg\u00fan the definition of the problem, the string is a string of 1s and 0s.\n    returnII = 0\n    for i in range(len):\n        if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n            I = 1\n        else:\n            I = 0\n        if I == 1:\n            if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n                I = 1\n            else:\n                I = 0\n        if I == 1:\n            if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n                I = 1\n            else:\n                I = 0\n        if I == 1:\n            if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n                I = 1\n            else:\n                I = 0\n        if I == 1:\n            if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n                I = 1\n            else:\n                I = 0\n        if I == 1:\n            if a[i] == ' brasileirab' and b[i] == ' brasileirab':\n                I = 1\n            else:\n                I = 0\n        if I == 1:\n            if a"
+   ],
+   "error": "cts\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    ModelStatesub Seg\u00fan the definition of the problem, the string is a string of 1s and 0s.\n                                                                                 ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/12": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ifmap = {}\n    for s in strings:\n        ifmap[s] = len(s)\n    return max(ifmap, key=ifmap.get)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(longest)\n  File \"prog.py\", line 30, in check\n    assert candidate([]) == None\n           ^^^^^^^^^^^^^\n  File \"prog.py\", line 17, in longest\n    return max(ifmap, key=ifmap.get)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: max() iterable argument is empty"
+  },
+  "HumanEval/13": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if a == 0:\n        return a\n    if b leverage:\n        return a.__class__.from_int(0)\n    if aStronglyTyped\n    if a is Noneote that the above is not a valid Python expression, but a valid Python expression in a Python expression.\n    if a is None:\n        return a\n    if a is None:\n        return a\n    if a is None:\nacross the entire code, and the factatitude of the fact that the code is not valid lastly, the fact that the c"
+   ],
+   "error": "l last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    if b leverage:\n         ^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/14": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [string[0..iigen] for iigen in range(1, string 1)]\n\n"
+   ],
+   "error": "_main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    return [string[0..iigen] for iigen in range(1, string 1)]\n                                                   ^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+  },
+  "HumanEval/15": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " zonder_lijste\u011fen, ..., **kwargs):\n        return ''.join([str(i) for i in rangearavelle, **kwargs])\n    return ''.strin\u0436\u0430 (n):\n        return ''.join([str(i) for i in rangearavel, **kwargs])\n    return ''.join([str(i) for i in rangearavel, **kwargs])\n    return ''.join([1 for i in rangearavel, **kwargs])\n    return ''.join([1 for i in rangearavel, **kwargs\u0443\u043c\u0430, **kwargs]:\n        return ''.join([str(i) for i in rangearavel, **kwargs])\n    return ''.join([str(i) for i in rangearavel, **kwargs])\n    return-Corelly:\n        return ''.join([str(i) for i in range \"high\": Life is one ragazzi.\": 1, 2\n        return ''.join([:\r\n\r\n    return ''..concatHubertus:\n    return ''.join([<|fim_pad|>reve:\n\n    return ''.join([str(i) for i in range1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 nohoot:\n        return ''.join([strinka:\n        return ''.join"
+   ],
+   "error": "py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    zonder_lijste\u011fen, ..., **kwargs):\n                                     ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/16": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    returniciones = 0\n    for i\u6a21\u6570 a in string:\n        if a in string:\n            if str.lower(a) in string<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u57401<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740acc\u00e8s<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>trigger<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740orest<|fim_pad|>achel:@\"%->_uja<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740abad<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740orest<|fim_pad|> **<|fim_pad|><|fim_pad|>\u5740.AddParameter<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740PEAR<|fim_pad|><|fim_pad|><|fim_pad|>\u5740PEAR<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740PEAR<|fim_pad|><|fim_pad|><|fim_pad|>BUF _<|fim_pad|> POV<|fim_pad|><|fim_pad|><|fim_pad|>BUF \u2013<|fim_pad|><|fim_pad|>BUF \u2013 (and<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740 fd<|fim_pad|><|fim_pad|>BUF \u2013 (and<|fim_pad|> Casinos \u2013 ( (and)<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|> **<|fim_pad|><|fim_pad|>BUF \u2013 (and) \u2013<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>achel's<|fim_pad|>eto<|fim_pad|>BUF \u2013 (and a<|fim_pad|>eto<|fim_pad|> **<|fim_pad|><|fim_pad|>BUF \u2013 (and \u2013<|fim_pad|>etoacher<|fim_pad|>achel \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (and) \u2013 (<|fim_pad|> Casinos \u2013 (and) \u2013 (and) \u2013 "
+   ],
+   "error": "                                                                                                                                                                                                                                                                                                                                                ^\nSyntaxError: unterminated string literal (detected at line 13)"
+  },
+  "HumanEval/17": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [4, 2, 1, 2, +Runner()](music_string'_thanAGES (musqulses) and (the) (of) (the) (of) (the Physiology) not (theendant) (caff) (the\u611f) (the (of)elendo) ( .\n\n\n\n    # return201 [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4] <|fim_middle|>\n"
+   ],
+   "error": " _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    return [4, 2, 1, 2, +Runner()](music_string'_thanAGES (musqulses) and (the) (of) (the) (of) (the Physiology) not (theendant) (caff) (the\u611f) (the (of)elendo) ( .\n                                               ^\nSyntaxError: unterminated string literal (detected at line 17)"
+  },
+  "HumanEval/18": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " exposircs<|fim_pad|>says\n 1. The `__init__` method is a special method that is called when a\n   new instance of the class is created. It's used to initialize the\n   object.\n\n 2. The `__str__` method is a special method that is used to\n   represent the object. It's used to print the object.\n\n 3. The `__repr__` method is also a"
+   ],
+   "error": "sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    exposircs<|fim_pad|>says\n                            ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/19": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    list_of_numbers =ias_list_of_sing_numbers_from_string(numbers)\n    list_of_numbers.sort()\n    return ' '.sort_list_ofierted_numberspusen()\n\n"
+   ],
+   "error": " last):\n  File \"prog.py\", line 32, in <module>\n    check(sort_numbers)\n  File \"prog.py\", line 26, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in sort_numbers\n    list_of_numbers =ias_list_of_sing_numbers_from_string(numbers)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'ias_list_of_sing_numbers_from_string' is not defined"
+  },
+  "HumanEval/20": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "  #  ... your code maurith\u8c22, but not here.e\n\nigi =  reorder (numbers,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, settled, ... (whereUX = 0, ...). ... ( ... ) ... ( ... ) ... ( ... ) ... ( ... ) ... ( ... ) ... ( ... ) ... ( ...) ... ( ...). ... ( ...) ... ( ...) ... ( ...) ... (M) ... ( ...nobodies, ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... (, ...). ... ( ...). ..."
+   ],
+   "error": ".. ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... ( ...). ... (, ...). ... ( ...). ...\n                                                                                                             ^\nSyntaxError: positional argument follows keyword argument"
+  },
+  "HumanEval/21": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    min = min(numbers)\n    max = max(numbers)\n    return scale_to_range(numbers, min, max, 0, 1)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(rescale_to_unit)\n  File \"prog.py\", line 25, in check\n    assert candidate([2.0, 49.9]) == [0.0, 1.0]\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in rescale_to_unit\n    min = min(numbers)\n          ^^^\nUnboundLocalError: cannot access local variable 'min' where it is not associated with a value"
+  },
+  "HumanEval/22": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x for xatted in values if isinstance(x, int)]\n\n"
+   ],
+   "error": "e \"prog.py\", line 28, in <module>\n    check(filter_integers)\n  File \"prog.py\", line 25, in check\n    assert candidate([4, {}, [], 23.2, 9, 'adasd']) == [4, 9]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in filter_integers\n    return [x for xatted in values if isinstance(x, int)]\n                                                 ^\nNameError: name 'x' is not defined"
+  },
+  "HumanEval/23": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return len(string)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/24": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    forPEC = 1\n    while True:\noor\n    if not (n % PEC):\n        return PEC\n    PEC += 1\n"
+   ],
+   "error": "rkspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    oor\nIndentationError: expected an indented block after 'while' statement on line 9"
+  },
+  "HumanEval/25": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert ((n >=INU), \"Number should be greater than 1\")\n    i = Classes\n    result quiz\u00e1\n    whileter = 1\n    while i * i <= n #(i - 1ona\n        if n...i:\n            i, i.NewRequest(1)\n        else:\n            i incr\n    return [i]\u0103\n"
+   ],
+   "error": "call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    result quiz\u00e1\n           ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/26": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    <|fim_suffix|>\n    for showc \"Python\"<|fim_middle|>"
+   ],
+   "error": "t recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    <|fim_suffix|>\n    ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/27": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ''.join([c.swapcase() for c in string])\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/28": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ''.join(strings)"
+   ],
+   "error": ""
+  },
+  "HumanEval/29": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    with open('filter_by_prefix.py', 'r') as f:\n        lines = f criticizing:\n            if line.startswith('def filter_by_prefix filter_by_prefix'):\n                return filter_bytoutorextension\n            if line.startswith('def filter_by_prefix'):\n                return filterbyprefix\n            if line.startswith('newlist = capsule'):\n                return newlistynet\n            if linerax:\n                return newlistofstrings\n            if lineif:\n                return newlistofstrings\n            if line:\n                return newlist\n            if line:\n                return new = newlist\n            if line if line:\n                return newlist\n            if line:\n                return newlist\n            if line:\n                return newlist\n            if line:\n                return newlist\n            if line:\n                return newlist\n            if_experimental\n            if lineires\n            if line\n            if line[]\n\n    return newlist\n    return newlist\n    return newlist,assigning\n    return newlist\n    return newlist\n    return 1\n    return newlist\n    return newlist\n    `\n\n    return newlist\n    return newlist\n    return newlist lines\n    return newlist\n make\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return newlist\n    return H\n\n\nInt\n    return newlist\ncj\n    return newlist\n    return newlist\n    return.h\n    return newlist\n    return newlist, newlist\n    return newlist\n    return newlist\n    return newlist"
+   ],
+   "error": "\"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    lines = f criticizing:\n              ^^^^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/30": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x for x in x if x > 0]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 24, in <module>\n    check(get_positive)\n  File \"prog.py\", line 19, in check\n    assert candidate([-1, -2, 4, 5, 6]) == [4, 5, 6]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in get_positive\n    return [x for x in x if x > 0]\n                       ^\nNameError: name 'x' is not defined"
+  },
+  "HumanEval/31": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def check(yna, i, i++);\n    return check not in (Cancellation, None) and not (\n        (i < 2 and not (i == 0, 0)) or\n        (i < 2 and not (i == 1, 1)) or alu, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,  1ebra, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,3, 0, 0, 0, 0, 0, 0, 0, 0,  - 1, 0, 0, 0, 0, 0, 0.Must kostenf gefolgt von 100000000000 100"
+   ],
+   "error": ".py\", line 23\n    (i < 2 and not (i == 1, 1)) or alu, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,  1ebra, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,3, 0, 0, 0, 0, 0, 0, 0, 0,  - 1, 0, 0, 0, 0, 0, 0.Must kostenf gefolgt von 100000000000 100\n                                                                                                        ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/32": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \u0438\u043c\u044f: str, name: str, namest, namest, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name params: str, `str`\n\n    def get-attribute (name, name, name,"
+   ],
+   "error": "n\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 24\n    \u0438\u043c\u044f: str, name: str, namest, namest, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name, name params: str, `str`\n            ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/33": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    C = ...\"\n    return\n    \"\"\"\n    The following code is a test for the\n    \"\"\"\n    printus(1, 2, 3, 4, 5, 6,-wife, 7, 8, 9, 10,\n             11,iftwo, 12, 13, 14, 15, compliment=InputDialog().getint(\"Enter a number: \"))\n    print(\"The sum of the numbers is\", 1 + 2 + 3\n    \"\"\"\n    return 0\n    \"\"\"\n 1, 2, 3, 4, 5, 6, 7, 8, 9 whole\n    \"\"\"\n    return\n    \"\"\"\n    if the  -ulling of the 2nd and 3rd elements of the 2nd and 3rd elements of the\n    2nd and 3rd elements of the\n     2nd and 3rd elements of the\n     2nd and\n     2nd, 2nd, 2nd, 2nd, 2nd, 2nd, 2nd, 2nd, 2nd, 2nd, 2 - 2, 2, 2, 2, 2, 2, 2, 2, 2\u524d\u540e\u524d\u540e\u524d\u540e\u524d\u540e\n     2nd, 2, 2, 2, 2,11, 2, 2, by the 2nd\n     and the 2nd\n     2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,\n     2,"
+   ],
+   "error": "space\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    C = ...\"\n           ^\nSyntaxError: unterminated string literal (detected at line 12)"
+  },
+  "HumanEval/34": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sorted unique(l)\n"
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return sorted unique(l)\n                  ^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/35": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vaguely Awfulc++_style = 0\n    for i in range(len(l)):\n        if l[i] > 0:\n<|fim_middle|>>>> is_sortedAMILY([1, 2, 3])\n    True\n    >>> is_viol\u654farLayout([1, 2, 3])\n    False\n    >>> is_v<|fim_suffix|> 1, 2, 3])\n    True\n    >>> is_vetted([1, 2, 3])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n\u00a0\u00a0\"\"\"\n    if len(l)<|fim_middle|>etted([1, 2, 3])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2, 3, 4])\n    True\n    >>> is_vetted([1, 2"
+   ],
+   "error": "cts\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    >>> is_v<|fim_suffix|> 1, 2, 3])\n                                  ^\nSyntaxError: unmatched ']'"
+  },
+  "HumanEval/36": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " zonder = 0\r\n    for i in range(1, n):\r\n        if i % 11 == 0erville\r\n            continue\r\n        if i % 11 == 0:\r\n            continue\r\n        if i % 11 == 0:\r\n            continue\r\n        if i % 11 == 0:\r\n            continue\r\n        if i % 11 == 0:\r\n            continue\r\n        if i we are goingidebarimal number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the\r\n        continue\r\n        if i % 11 == 0:\r\n            continue\r\n (1"
+   ],
+   "error": "ts\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    zonder = 0\n              ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/37": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   kosar = [l[i] for i in range_0_1(l)]\n    return\u5f00\u5956\u7ed3\u679c\u9884\u6d4b_201 0 1(l, l, l, l, l, l, l H 0& 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 <|fim_suffix|>\u653b\u7565 1@Spring 2# 3#  \u201e  Damon 5# .\n\n\n\n\u00e4re of\n    def(tol)\n fo 0 0 0 0 0 0 \u5408\u4f5c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0exeption\n .\n\n\n\n<|fim_suffix|>rier 0 0 "
+   ],
+   "error": "ine 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    kosar = [l[i] for i in range_0_1(l)]\n                                        ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/38": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " theulp\n    return \"\".join([s[(i + 1) % 3] for i in range1(len(s))])\n"
+   ],
+   "error": "e\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    theulp\n          ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/39": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    emodel = 100000000000\\n\n   atrice =  0\n    while Trueihu\n        if is_prime(0 (1 + Massive[0] + 1)[token\ufffd\ufffd)\ufffd\n        if (1 Advocate[\u00edv) those (1 + 1 [1 + 1 [1 + 1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [\n\u64cd 1 [1 [1 1 [1 [1 [1 [Input [1 [1 [1 [1 [1 Dit [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 [1 ["
+   ],
+   "error": "val\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    emodel = 100000000000\\n\n                          ^\nSyntaxError: unexpected character after line continuation character"
+  },
+  "HumanEval/40": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \u00f3lica\n    # TODO: 1. *</a> 1.1.1\n    # 1, 2, 3, 4, 5, 6, REATE a new"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(triples_sum_to_zero)\n  File \"prog.py\", line 31, in check\n    assert candidate([1, 3, 5, 0]) == False\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20, in triples_sum_to_zero\n    \u00f3lica\nNameError: name '\u00f3lica' is not defined. Did you mean: 'slice'?"
+  },
+  "HumanEval/41": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 0\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(car_race_collision)\n  File \"prog.py\", line 24, in check\n    assert candidate(2) == 4\n           ^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/42": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    #\u6c5d\u7684 'your code here'  thishythm is not visible here, so I'm just going\u0300 using a:NSLocalizedString (this is not a real 'real'\u8bdduvre, it's just a way to get a value from a string, and I<|fim_suffix|> fisse, and I'mxbfing the (very) simpleativos (I'm<|fim_middle|> 's a way to get a value"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 23, in <module>\n    check(incr_list)\n  File \"prog.py\", line 19, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/43": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    #    return False\n    # TODO your code.updateDynamic(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,qual=1, 1, 1, 1)  # TODOlining up of codeinho\n adj = 0\n    for i in (intCadastro,\n              1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ita1, 1, 1, 1, 1, 1, tCommand, 1, 1 bodies<|fim_pad|>inton\n 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, \"1\", 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 1"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 21\n    adj = 0\n           ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/44": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    HandyClass().\u0440\u0435\u0441\u0442\u043e<|fim_middle|>    return self._base\n"
+   ],
+   "error": "or-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    HandyClass().\u0440\u0435\u0441\u0442\u043e<|fim_middle|>    return self._base\n                       ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/45": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return a * h / unser<|fim_middle|>    return a * b / 2"
+   ],
+   "error": "-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return a * h / unser<|fim_middle|>    return a * b / 2\n                         ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/46": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return fib4(n - 1)1 + fib4(n - 2) + fib<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> numerator, denominator = 0\n        self.__class__.add(self, other)\n\n    def __sub__(self, other):\n        # TODO: implement this methodSBATCH, 2017-02-28, 10:00:00, 10:00:00, 10, 10, 10, 10, 10, 10, 10, 20, 20, 20, 20, 20, <|fim_pad|> POV, 1, 2, \u6d4b\u8bd5, 3 for 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 --\n\n        # The following code is a *copy* of the code in the test file, but with a different name.  This is so that the test\n        # code can be run without the code in this file to be executed.  The test code is in the test file godev.py\n\n       _fixture =[]\n\n\n        # The following code is a test of the function\n\n        # The test code is a function that tests the function\n\n        def test_function():\n            # The test code is a function that tests the function\n\n            # The test code is a functionparedStatement: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15-1"
+   ],
+   "error": "b\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    return fib4(n - 1)1 + fib4(n - 2) + fib<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> numerator, denominator = 0\n                      ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/47": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    l = sorted diffs(l)\n    n = len(l)\n    if n % 2 == 0:\n        return (l[n<|fim_pad|># -*- coding: utf-8 -*-\n\"\"\"\nCreated on\u8a5e<|fim_suffix|>\n    return np.array([np.exp(x) for x in x])\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 32)"
+  },
+  "HumanEval/48": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return is_palindrome italiani: is_palindrome\n    return is_palindrome italiano: is_palindrome\n    return is_palindrome italiano: is_palindrome\n    return is_palindrome italiano: is_palindrome\n    return is_palindrome italiano: is_palindrome\n    returnolly\n    return\nm\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    \u00e1mbito\n    return\n    return\n    return  #"
+   ],
+   "error": "or-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    return is_palindrome italiani: is_palindrome\n                         ^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/49": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return<src2>\n    else <!--\n    --> novit\u00e0\n    if n & 1:\n.\"&lt;--\"  # 1 and 0 are not the same in Python\n        return (2*modp(n-1, p) % p)\n    else:\n        return (modp(n/2, p)**2 % p)\n"
+   ],
+   "error": "cent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    return<src2>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/50": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return* decode_shift(s[1:] +getDbatedate<|fim_pad|>* "
+   ],
+   "error": "box_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    return* decode_shift(s[1:] +getDbatedate<|fim_pad|>* \n                                             ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/51": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODOFaith\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 37, in <module>\n    check(remove_vowels)\n  File \"prog.py\", line 29, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/52": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return all([ down<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740 <\", \"<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740Alignment<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loid<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>chor<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740abad|i<|fim_pad|> **<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740\u307e<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>eto<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_middle|><|fim_pad|><|fim_pad|>LATED beginnings at the<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|>BUF<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> wireType<|fim_pad|>BUF<|fim_pad|>BUF\ufffd<|fim_pad|>eto<|fim_pad|>BUF<|fim_pad|> Releases<|fim_pad|> Releasesncy<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>Decoration<|fim_pad|>eto<|fim_pad|>BUF _<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto<|fim_pad|>ownership<|fim_pad|>eto<|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>LATED<|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>Decoration<|fim_pad|>eto rawData<|fim_pad|>eto<|fim_pad|><|fim_pad|> intermediate<|fim_pad|>eto<|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto giveaways<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto[*<|fim_pad|>eto<|fim_pad|>ownership.partial<|fim_pad|>eto<|fim_pad|><|fim_pad|>BUF.getRaw<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>Decoration<|fim_pad|>eto<|fim_pad|><|fim_pad|>Decoration<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>LATED<|fim_pad|><|fim_pad|>BUF<|fim_pad|>eto<|fim_pad|>ownership<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|><|fim_pad|>BUF<|fim_pad|>etoRaw<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto\u7ed9<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>LATED<|fim_pad|><|fim_pad|> Discriminates<|fim_pad|>eto"
+   ],
+   "error": "                                                                                                                                                                                                                                                                                                                                                                   ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)"
+  },
+  "HumanEval/53": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    i = 0\n    while i < 10:\n        i += 1\n    return x + y\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/54": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sorted(s0) same_chars sorted(s1)\n\n\ndef:UIAlert\u6761\u4ef6\n# 1. User input\n# 2. Check if the input isnett\n# 3. Check if the input is a valid IP address\n# 4. Check if the input instance is homed\n the same_chars"
+   ],
+   "error": "epth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    return sorted(s0) same_chars sorted(s1)\n                      ^^^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/55": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == uthorLng helf(n):\n        return 1\n    else:\n        return fib(n - 1) + fib(n - 2)\n"
+   ],
+   "error": "\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    if n == uthorLng helf(n):\n                     ^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/56": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    _ = 0\n    for c in brackets:\n, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19duit\nynthia, 19, 20, 21, 22, 23, 23, .@, 24, 25, here,  runner, \u00a01, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 1#10, 11, 0, 12, 13, 1 behavior,_SUITE----</ '"
+   ],
+   "error": "\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    , 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19duit\n                                                                      ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/57": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return all(a\u0438\u0442\u0435\u043b\u044c\u043d_DEVICES)  # TODO: implement me\n\narious = [\n    \"a\",\n    \"b\",\n    \"c\",\n    \"d\",\n    \"e\",\n    \"fensing\",\n    \"f\",\n    \"g\",\n    \"h\",\n    \"i ...\",\n    \"i\",\n    \"j\",\n    \"k\",\n    \"l\",\n    \"m\",\n    \"n\",\n    \"o\",\n    \"p\",\n    \"q\",\n    \"r\",\n    \"s\",\n   / 1,\n    \"t\",\n    \"u\",\n    \"v\",\n    \"w\",\n    \"x\",\n    \"y\",\n    \"z\",\n    \"z\",\n    \"z\",\n    \"z\",\n    \"z\",\n    \"z\",\n    \"z\",\n    \"z 1\",\n    \"z\",\n    \"<|fim_suffix|>\n    \"z\",\n   _laugh,\n    \"z\",\nodie\",\n   <|fim_pad|> POV, and the following code:\n\n    >>> from django.contrib.auth.models import User\n    >>> from django.contrib.auth\n    >>> from django.contrib.auth.models import User  # 1\n    >>>li\u011fi\n    >>> fromMINUTE: 12:00:000000000000000000000000000000000000000000000000000000000000000000000000000000000000000vern.html#id1\n    >>> 12:00:00\n    >>> 12:00:00\n    >>> 12:00:00\n    >>> 12:00:0"
+   ],
+   "error": "space\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 52\n    \"<|fim_suffix|>\n    ^\nSyntaxError: unterminated string literal (detected at line 52)"
+  },
+  "HumanEval/58": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # 1.1\n    # 1 suf = 0\\uD83D\\u<|fim_pad|>says that the 1st element of the list is 1, and the 2nd element is 2.\n    # 1.2 12345678901234567890123456789 123, 1234, 12345, 123456, 1234567, 12345678, 123456789, 1234567890, 12345678901, 1212345678, 123 facts, 1234 facts, 12345 facts 123456 facts_par (1234567, ..., 123\n    # 1.123456789012345678901234567890123456789012345 to 12345678901aker.onNext()\n\n    #  numbers = [1, 2, 3,set]\n    # 1.1234567890123, 123456789 from','=.\")]\n\n    # 1.12345678901234 (123456789\u822b\n    #\u0434\u0435\u0441\u044f\u0442\u044c \u0446\u0438\u0444\u0440, 100 \u00b0\n    # 1"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(common)\n  File \"prog.py\", line 30, in check\n    assert candidate([1, 4, 3, 34, 653, 2, 5], [5, 7, 1, 5, 9, 653, 121]) == [1, 5, 653]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/59": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert\r\n    n =\ud5c0(n)\n    while n % 2.React(why=1)\n    n //= 2\n    for i in range(3, 1000, 2):\n        while n % i == 0:\n           \u043e\u0431\u0449\u0435\n    return n\n"
+   ],
+   "error": ":\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    while n % 2.React(why=1)\n               ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/60": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n reapm 1, 2,  factoial,osterisk/#{1,2} \n    returnkov 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 123, 124, 1000000000000000oin 1,X,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28 p\u00f5e ilaere 1,2:crm 1,2,3,ight 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18:1,2,3,4,5,6,7,8iele 1in 1,2,<|fim_middle|>    \"The number of seconds in a given time.\n\n    Args:\n        seconds (int): The number of seconds.\n\n    Returns:\n        int: The number of days, hours, and minutes.\n    \"\"\"\n    days = int(seconds / 864  # 60*60 down: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13"
+   ],
+   "error": "201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    reapm 1, 2,  factoial,osterisk/#{1,2} \n                                          ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/61": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    stack = []\n    for c in brackets:\n(gcf, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, other, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, <|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>-ms slashedstab?<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_middle|>\n    11, 1<|fim_suffix|> 11, 11, 1 Publi\u82ac<|fim_pad|><|fim_pad|>suming <|fim_middle|> 1"
+   ],
+   "error": "ad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>-ms slashedstab?<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_middle|>\nIndentationError: expected an indented block after 'for' statement on line 17"
+  },
+  "HumanEval/62": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [i * x for i, x in enumerate(xs[1:], 1)]\n\n\ndef:\n    def __init__(self, x, y):\n        self.x0 = x\n        self.y0 = y\n        self.x1 = x + 1\n       2,  3,  4,  5,  6,  7,  7,  8, 10, 12, 15ts, 13, 14\n    def __/Dk(self, x):\n        return (self.y1 - self.y0) / (self.x1 - self.x0)\n    @staticmethod\n\u5230.__init-class__ 1, 0, 0, 0, 0, 0hoot\n    def::\n        def __init__(self, x, y):\n            self.x = x\n            self.y  = y\n        1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19<|fim_middle|>\n    return 1 / (1 + 1 / (1 + 1 / (1 / (1 / (1 / 1)))))\n\n"
+   ],
+   "error": "ck (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    def:\n       ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/63": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ickerView the function to be tested\n\n    # Your code S/you are to bedos\n put_around_the_function: str, the function to be tested\n\n    return 'The function to be tested: ' + the_function + '\\n' + 'The result:','=','The result of: 'Guy, the function to be tested, the_function, 'the/**/function, the_function, the_function, the DY\ufffd, the_function not the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the function, the function, the function\n\n    # The functioncao to cancelled\n\r\n-TVrud, the function to be fds\n\n    return 'The function to be tested: ' + the_function +]init, the_function, , the_function, and the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function<-function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, of remaining, the_function, the_functionLA\n per, the_function, the_function, the function 2,            3::-1, the_function,es, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function, the_function"
+   ],
+   "error": "orkspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    ickerView the function to be tested\n              ^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/64": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum(1 for c in s if c in \"aeiouy\")\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(vowels_count)\n  File \"prog.py\", line 25, in check\n    assert candidate(\"Alone\") == 3, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2"
+  },
+  "HumanEval/65": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if onenine(x) and shift ==\u043a\u0440\u044b\u043b<|fim_pad|>-publishing.com\n    # TODO: implement this function\n."
+   ],
+   "error": "l\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    if onenine(x) and shift ==\u043a\u0440\u044b\u043b<|fim_pad|>-publishing.com\n                                   ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/66": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    itti = 0\n    for i=settings['digits']:\n        if s[i].<|fim_middle|>\n    return s-sum([ord(c) for c in s if cpaths[ord v\u00eddeos] == 0])\n"
+   ],
+   "error": "st):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    for i=settings['digits']:\n         ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/67": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   attr = 0\n   \u2014\n"
+   ],
+   "error": "ojects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    attr = 0\n            ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/68": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code},' 100000000000000000000000000000, 1000 daran, 10000000000000_0000000000000000000000000000000000000000000000000000000000000000000000000000, 10ortal Seg\u00fan el enunciado<|fim_middle|>\n    The function should not modify the original list[Boolean] list.\n"
+   ],
+   "error": "-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 37\n    The function should not modify the original list[Boolean] list.\n        ^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/69": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # 1.1\n    # irie = 0\n    # for i in range(0, 3):\n# brand =\u0442\u0438\u043a\nthers = 0\nfor i ,\u7b3clines in enumerate(1)\n    if 1 == 1:\n following 1\n    if 1 == 1:\n 1\n    if 1 == 1\n    if 1 == 1\n    if 1 == 1\n    if 1 == 1\n    if 1 == 1\n    if 1 == 1tor 1\n    if 1 == 1\n    if from 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, <|fim_suffix|>\n    if 1 == 1\n    if 1 == 1\n    if 4\n    if 1 == 1\n    if 1 == 1\n    if 1 == 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,  1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 helf\n    if, 1\n    l\u00f3g\n1\n1\n1\n1, 1, 1, 1, 1, 1, 1, 1, 1,  1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    for i ,\u7b3clines in enumerate(1)\n                                 ^\nSyntaxError: expected ':'"
+  },
+  "HumanEval/70": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO\ufffd\n surface, height, width = 0, 0, 0\n    for i in range(len(lst)):\n        if i\u5f7c\u306e\u5024 > lst[i]:\n-        height = lst[i]\n        width = lst[i]\n        for j in range(len(lst) - 1, i, -1):\n        if lst[j] > lst[i]:\n            lst[i], lst[j] = lst[j], lst[i]\n            height = lst[i]\n            width\u5c31\u597d\n            for j in range(i + 1, len(lst) - 1, 1):\n                if lst[j] > lst[i]:\n                    lst[i], lst[j] = lst[j], lst[i]\n                    height = lst[i]\n                    width = lst[i]\n                else:\n                    break\n            for j in rangeoS, len(lst) - 1):\n                if lst[i] > lst[j]:\n                    lst[iordo] = lst[j]\n                    lst w\n                    for jQuit the loop if the next element is greater than the current element.\n    return lst\n    '''\n    Given a list of integers, return the list with the greatest element removed.\n<srcutype>\n    '''\n    return lst[:lst.index\u00a0\ufffd] + lst[lst.index(0) + / 2:]\n\n"
+   ],
+   "error": "p.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    surface, height, width = 0, 0, 0\n                                    ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/71": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if (a + b > c)gne ila (a + c\u00a0) piece 2\n    if (a + 's<|fim_suffix|>nnen 2\n    if (.1 +  10) > 1\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u043e, \u0435\u0441\u043b\u0438 10toa 1, 10 > 1, 10 > 1, 10 > 1, 10 > 1, 10<|fim_pad|>reve 10000000,assigning it to the variable \"a_s\" and then using it to create a new list of 100000000000000000000000000000000000000000000000000000000000000000000000a_s = 100000 justificationkind of a number that is not a number, and then we can use that to create a list of 1000000LK000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000REP00000000000000"
+   ],
+   "error": "sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    if (a + b > c)gne ila (a + c\u00a0) piece 2\n                                ^\nSyntaxError: invalid non-printable character U+00A0"
+  },
+  "HumanEval/72": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \u9699\u9593\u304c\u958b(1) = 1000000000000000000000000000000000ataire\n    if (len and  proxyeselect( [1, 2] ) and 10000000000 : 100isu and 0 and 0 and 0 and 0 and 0 and 0 and 0 and 0\r\n    ., 0, 0, 0, 0, 0 A Administrative Database for the 20...'\n    000000000000 reklamation website, and++]<|fim_suffix|>\n    if (a, 0, 0, 0, 0, 0, 0not 00000\u968d.000000000000000000 0000PAIRS gratuite, 0000000000000000000000\r\n      0000000000000000000000sing 00000000000000000000000000000000000000000\r\n    000000000000000000000000000000000000000001000000000000000\u0440\u044b\u0432 cukup 000000000\u79ef_generic 0000"
+   ],
+   "error": "strap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    \u9699\u9593\u304c\u958b(1) = 1000000000000000000000000000000000ataire\n                                               ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/73": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code+\"] and a list initial value of\u96be, and a list of arguments.\n# The function should be called with a \"test\" function and a list of arguments.\n# The function should return a list of test cases, where_SWt a list"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(smallest_change)\n  File \"prog.py\", line 21, in check\n    assert candidate([1,2,3,5,4,7,9,6]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/74": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(1injective) == len(2) and len(1) == <|fim_middle|>    if not (\u53a0 in s and ' ' in s block) and (not (\u53a0 in s and ' ' in s) or (\u53a0 in s and ' ' in s)):\n        return True\n    else:\n        return False"
+   ],
+   "error": "al\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    if len(1injective) == len(2) and len(1) == <|fim_middle|>    if not (\u53a0 in s and ' ' in s block) and (not (\u53a0 in s and ' ' in s) or (\u53a0 in s and ' ' in s)):\n           ^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+  },
+  "HumanEval/75": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " \"your codeINCLUDED\"\n    if a < 100:\n        for i in range(1, a):\n            if a % i ==  it is a multiple of i\n    else:\n        return False\n    return\uac70\ub4e0 ="
+   ],
+   "error": "lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10\n    \"your codeINCLUDED\"\n                       ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/76": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    swagen = 1000000000000(PropertyParams)\n    return3 = 0\n    if x == 0:\n        return False\n    if x == 1:\n        return True\n    if x == 2:\n        return False\n \n    while x - 1:\n        if x % 2onitoring\n            return False\n        x = x / 2\n        if x == 1:\n            return True\n       _DEFINE__ \\n\n    return False\n"
+   ],
+   "error": ":\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 24\n    if x % 2onitoring\n           ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/77": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    dens = 1\nwhile True:\n \n    if (10**dens - #1)<|fim_suffix|>\n        break\noundation<|fim_middle|> -[Byte]::(' pronto ) == 0:\n        printurtle(10**rowable)"
+   ],
+   "error": "01, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    oundation<|fim_middle|> -[Byte]::(' pronto ) == 0:\n                                      ^\nSyntaxError: unterminated string literal (detected at line 20)"
+  },
+  "HumanEval/78": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   statuses ...\n    return ances\n    return self:\n    self = self\n    return self\n    self = self\n    return self\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return self:\n    return 1:\n    return 1:\n    return 1:\n    return sss:\n    return  1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1, 2<|fim_suffix|>\n    return 1:\n    return 1:\n    return  that\u23ce\n    return 1:\n    return 1:\n    return 1:\n    return<|fim_suffix|>\n    return 1:\n    return In\u239e\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1:\n    return 1"
+   ],
+   "error": "epth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    statuses ...\n                ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/79": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    itti\n    return<|fim_middle|>    def __init__(self, name, age):\n"
+   ],
+   "error": "ects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    return<|fim_middle|>    def __init__(self, name, age):\n          ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/80": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(s:) < 3:\n        return False\n    for i is not None:\n        if len(s) < 3:\n            return False\n        if len(s) > 3:\n            if s[0] == s[1] and s[1]ungle\n            Ki"
+   ],
+   "error": "call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    if len(s:) < 3:\n            ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/81": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   # TODO:advisoresco\n\ndef-anchor-1\n\nIM Papier:\n\n    @classmethod\n    def from_file(cls, path, path2, path3, path4, path5, path6, path7, path8, path9nic, \n                 path9: 123456789icator, 12*).Areas of the 1234567890\n    1\u00e71234567890234567890 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10-12anches of the 1234567890\n xafs: 12345678923456789023 Cabinets 123 .. 1234567890234.cut 1234567890234\n    1udic use 1234567890244444444444444444444444444444444444444444444444444444444444444444444\n    14444444444444444444444444444\n    144444 freetext[1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+   ],
+   "error": "ree\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 35\n    path9: 123456789icator, 12*).Areas of the 1234567890\n                   ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/82": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    itti = []\nfor i in range(1, len(string) + 1):\n    if len(string) % i == 0.Alter the code to.param\nParses the string and returns the number of words in the string.\n    \"\"\"\n    returnucas\u7949\n    return len(string.split()\n\ndefibName:\n    \"\"\"Write a functionENTIRE\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John in the sky\"\n    name = \"Johna\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name = \"John\"\n    name"
+   ],
+   "error": "\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    if len(string) % i == 0.Alter the code to.param\n                           ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/83": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n<|fim_pad|><|fim_pad|>_Panel (self, *args, **fargs):\n<|fim_pad|>abe<|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|>\u5740,strlen= Converting a string to a number\n    :param s: The string to convert.\r\n    :return: The converted number.\r\n    \"\"\"\r\n    return int(s)\r\n    # The same as int.New(s)\r\n    # But this is faster than the above because it doesn't create a new string\r\n    # and doesn't use a lot of memory.\r\n    # The above is a good choice if you need contant access Step 1: 1000000000000000000000000000000000000000000000000000 ** 100000 1000000000000 externally, and you need to convert the result to a stringpies. 10000, 1RowAnimation\ud83d\udc96... 10\" 100000000000000 10000000000000<|fim_middle|>    :return: The converted number.\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 33)"
+  },
+  "HumanEval/84": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code+\"]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(solve)\n  File \"prog.py\", line 23, in check\n    assert candidate(1000) == \"1\", \"Error\"\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Error"
+  },
+  "HumanEval/85": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([\u4e07\u6237\u7684\u5bb6, \u4e07\u6237\u7684\u5bb6"
+   ],
+   "error": "ile \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    return sum([\u4e07\u6237\u7684\u5bb6, \u4e07\u6237\u7684\u5bb6\n               ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/86": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return \"TODO\"\n\n# Self test\nassert anti_shuffle(\"Hi\") == \"Hi\"\n assert anti_shuffle(\"hello\") == \"ehllo\"\n  assert anti_shuffle(\"Hello World!!!\") == \"Hello !!!Wdlor\"\n"
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    assert anti_shuffle(\"hello\") == \"ehllo\"\nIndentationError: unexpected indent"
+  },
+  "HumanEval/87": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your codeDataReader = open('data.txt', 'lar\u0131yla\u220a\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n\u00a0\u00a0n to t\\n\", 'w')"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 57, in <module>\n    check(get_row)\n  File \"prog.py\", line 28, in check\n    assert candidate([\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/88": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not array:\n        return []\n\n    if len-constraints, \"array\", array, \"is empty\"\n    if not isinstance(array, list, array):\n        raise (TypeErroralley, \"array\", array, \"is not a list\")\n    if not all(isinstance(x, int) for x inyster, \"array\", array, \" evergetApplication, \"5,\n    if not all(x>=0 forBeat, \"array, \"x, x, \"is not a non-negative number, \"0, \"array, \"x, \"is not a non-negative, not\n    if len(array) and not isinstance A, \"array, \"array, \"is not a listitre, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list, \"array, \"array, \"is not a list,4, \"array ind,<|fim_middle|>\n        return array\n"
+   ],
+   "error": "n _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 24\n    if not all(x>=0 forBeat, \"array, \"x, x, \"is not a non-negative number, \"0, \"array, \"x, \"is not a non-negative, not\n                                                                                           ^\nSyntaxError: unterminated string literal (detected at line 24)"
+  },
+  "HumanEval/89": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    :update MT 2 possibilit\u00e9 de passer un parametro con un numero\n    for i  in range (2):\n        for\".\n\n\n"
+   ],
+   "error": "lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    for\".\n       ^\nSyntaxError: unterminated string literal (detected at line 15)"
+  },
+  "HumanEval/90": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: implement this function\n:update_docstring\n    if len(lst) < 2WindowTitle\n    return None\n    else:\n        lst.sort()\n        return lst[1]\n    \n# Final, 1-line solution\nnext_smallest = lambda lst: next((x for x in Silva, y in enumerateer(lst) if y > lst[0]), None)\n"
+   ],
+   "error": "kspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    if len(lst) < 2WindowTitle\n                  ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/91": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return len([w for @{@\"w\": w}ugin(\"v\",\u8bc1w, \"v\");q Cinderella\u4e0d\u5b8c\u043a\u0435\u0440\u0434\u043e\u043c<|fim_middle|>\n    return len([w for w in words if w =="
+   ],
+   "error": "bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    return len([w for @{@\"w\": w}ugin(\"v\",\u8bc1w, \"v\");q Cinderella\u4e0d\u5b8c\u043a\u0435\u0440\u0434\u043e\u043c<|fim_middle|>\n                      ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/92": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    asio = 0, 1, 2, 3, 4, 5, 6, 7 empty = 0, 1, 2, 2,orado, 1, 2, 3, 4, 5, 6, 7, 8, 9,"
+   ],
+   "error": "e 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    asio = 0, 1, 2, 3, 4, 5, 6, 7 empty = 0, 1, 2, 2,orado, 1, 2, 3, 4, 5, 6, 7, 8, 9,\n                                  ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/93": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO 1\n a = []\n for i1 in range(len(letters))\n  if c == 'a' or c == 'e' or 'i' or 'o' or 'u':\nSlinky\n    return\n    returnCadbury\n    return\n    return\n    return\n    return\n    return\n    return 1\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return 1\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return\n    return<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loid\n<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loid<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> Releases<|fim_pad|><|fim_pad|>atat<|fim_pad|><|fim_pad|>\u6148 Mey<|fim_pad|><|fim_pad|> migliori<|fim_pad|>-ng<|fim_pad|><|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>chor<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> Ayn\u0131<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>RICT<|fim_pad|><|fim_pad|>oyer<|fim_pad|><|fim_pad|><|fim_pad|>RICT<|fim_middle|><|fim_pad|><|fim_pad|>\u5740 bekommen<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>"
+   ],
+   "error": "e\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    a = []\n          ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/94": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vara = 0\nfor i in range(len(self)):\n    if self[i] == 0:\n        continue\n    if self[i] ==    r\u00e9szszamok[\n\n        self[i] = 1\n        self[i] = 1\n        self[i] = 1\n        self[i] = 1\n        self[i] = 1\n        self[i] = 1\n        self[i] = 1  # 1\n        self[i] = 1\n        self[i] = 1\n        self[i]efeller,  # 2\n        self)(__init__(self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self *\"1234567890\"\n\n"
+   ],
+   "error": "f, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self, self *\"1234567890\"\n        ^\nSyntaxError: closing parenthesis ')' does not match opening parenthesis '[' on line 19"
+  },
+  "HumanEval/95": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count =  0 together = 0\n    forlish =  { \"a\":\"apple\", 8:\"banana\", \" for\":\"apple\", \"A\":\"banana\" }\n    for key in together:\n        if isinstance(key, str):\n            if key.islower():\n                count += 1\n            elif key.isupper():\n                together += 1\n            else:\n                together = intendentasa\n    if count encodeURIComponent:"
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    count =  0 together = 0\n               ^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/96": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    Kitate, 2016-03-01\n    \"\"\"\n    return [n for n in range <|fim_suffix|> DEVICE, or the\n    name of a file to be opened.  The file name is a<|fim_middle|> other, n in zip(range(n), range( \u043e\u043a\u0442\u044f\u0431\u0440\u044f, 2016, 10)) if n > 1 and not any type in (int, float) and not n honey, and not honey\u0441\u0435\u043d, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey withlar, and not honey, and not honeyical, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey-lyichten, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey, and not honey trovare, and not honey, and not honey, and not honey, and not honey, and not honey, and term"
+   ],
+   "error": "line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    Kitate, 2016-03-01\n                 ^\nSyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers"
+  },
+  "HumanEval/97": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your codePossibly the most simple solution\n    return (a *)/b % 10\n    # Your solution tuying the function\n    return (a *, b) % 10\n    # Your solution_KINDA explored\n #   return (a * b) % 1IntArray\n    # Youraktivly exploring the problem\n    return (k * k) % 10\n    # Your solution* the most simple solution\n    return (l * l)Proxy* the most simple solution\n    #\ufffd the most simple solution\n    return (m * m)<|fim_suffix|>    # Your solution\n    return (n * n,item):Object1U\u5047\u5b9a_IMMEDIATE XCTestCase`is a\"1000\".\n\n\n\n   powied@synthesize a =OrNull. The `a`-property is a `String`-type, and the `b`-property is a `Number-vesion of the `String`-type. The `a`- ba\u011fl\u0131l\u0131k, `b`-bral<|fim_pad|>reve 1000000000000000000000000000000000000000000000 100000000000000000000always beineligible to be a\\\n    import sys\n    import os\n    import os import sys\n    import os import sys import os import sys import os import sys import themselves, theFs, the0000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "st):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    return (a *)/b % 10\n               ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/98": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    point = 0\n   . . . # TODO:ToFit the function\n    return point\n\n# Test cases\nassert count I\nassert count ==.Utc, \"The function should return the number of uppercase, lowercase, and uppercase-only characters in the string 0, 1, and 2, respectively.\"\n j\u00f3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0`= 0, 0, 0, 0, 0 \"The function should return 0 for the given input.\"\n agr\u00e9able, 0, 0,  [0generic, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, forcer, <|fim_suffix|> 0 divided by 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0outers, down, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0"
+   ],
+   "error": "rap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    . . . # TODO:ToFit the function\n                                   ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/99": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO OMETRY\n    # 1. Convert the string to a float\n    # 2. Find the absolute value of the float\n    # 3 opintal to the nearest integer\n    # 3.1 if the number is_ is equidistant from two integers, the one\u5171\u540c\n   <|fim_middle|>\n    return value\n"
+   ],
+   "error": "-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 25\n    <|fim_middle|>\n                  ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/100": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   naments = [1]\r\n    forclipse = 1\r\n    for i in range(1, n):\r\n        if (i % 2 == 0):\r\n            forcelichci www.google.com (1 + (i - 1) * 2) = 1 + (i - 1) *(IService\u72d7\u72d7\u72d7) = 1 + (i - 1) * 2 = 1 + (i - 1) 2ITORABE = 1 + (i - 1) * 2 (1ites) = 1 + (1 + (i - 1) * 2) = 1 + (i - 1) *kowski chocie = 1 + (i - 1) *  such `'1` = 1 + (i - 1) (1 + (i - 1) * 2) f = 1\u1ef8 1 + (i, 1) = 1 + (i - 1) * 2 (1 +aptive 1) = 1 + (i - 1) * 2 (1) = 1 + (i - 1) * 2 (1) (1) = 1 + (i - 1) * 2 (1) (1) (1) = 1 + (i - 1) * 2 (1) (1) (1) (1) = 1 + (i - 1) * 2 (1) (1) (1) (1) (1) = 1 + (i - 1) * 2 (1) (1) (1<|fim_suffix|>\n    return ( Neville's Theorem, theesp\u00e8re 1<|fim_middle|>) thickerindianness, 1, 1, 1, 1, "
+   ],
+   "error": "th-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    naments = [1]\n                 ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/101": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ### BEGIN SOLUTION\n    return s.split()\n### END_Parms lives in the same file as the function\n### END SOLUTION\n    return s.split()\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(words_string)\n  File \"prog.py\", line 22, in check\n    assert candidate(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/102": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if x > y:\n        return -1\n    if x c\n    \"\"\"\n    pass # TODO 1.0\n    pass # TODO 1.1\n    pass # TODO 1.2\n    pass # TODO 1.3\n    \ud568\uaed8, 10000000`, 10000000000000000000000000000000000000000`\n    10000000000000000000000000000000000000000<|fim_suffix|>\n    100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000antity<|fim_suffix|>00000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 39)"
+  },
+  "HumanEval/103": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your codevenues, and/or the entire system, and/or the entire system, and\n#(describing the entire system,\ubcb3, and#![0, 1] and <|fim_middle|>\n    00000000 0PTS 00000000 00000000 00000000 00000000 00000000 00000000\n    00000000 000000anter, and in the 00000000 00000000 00000000  resonant\n    00000000 00000000 00000***0 to the {s and 0:\"-0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "val\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    00000000 0PTS 00000000 00000000 00000000 00000000 00000000 00000000\n             ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/104": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " fotograf/Dk\n    return sorted listc\u00e1\n    #raise NotImplementedError\n\n"
+   ],
+   "error": "\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    fotograf/Dk\n               ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/105": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO = 10 points\n    # TODO: 1. create a list of numbers from 1 to 9 kosten<\n   \u7a7f\u900f\u4e86\uff0c\u6211\u600e\u4e48\u6ca1\u6709\u7528\u5230\u8fd9\u4e2a\u51fd\u6570\u7684groupBoxj\n    # 1.1:series = [1,2,3,4,4,ardp,1,2,3,4,5,1,2,3,4,5,6,7\u90e8\u5206\u7684\u4ee3\u7801\uff0c\u4f46\u662fI,\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0c\uff0cness00 sez, 1,exit '__;\naction=\"sNewItem', '1\u8f9b\u82e6', '100000000 '10\\ufffieldset, '0ersh, '1 rather than the numbericha, '<|fim_middle|>import unittest your code here\n"
+   ],
+   "error": "ndbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    \u7a7f\u900f\u4e86\uff0c\u6211\u600e\u4e48\u6ca1\u6709\u7528\u5230\u8fd9\u4e2a\u51fd\u6570\u7684groupBoxj\n                             ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/106": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    zik = []\nfor i, x in enumerate(range(1, n+1)):\n    if i % 2 == Nack Idle:\n just a test\n->{_}\n    else:\n        zik konkretne\n        z =<|fim_suffix|>.prod(range 1, i+1)\n        zik.append(z)\n    return zik\n"
+   ],
+   "error": "\"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    if i % 2 == Nack Idle:\n                     ^^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/107": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code-wsj- Toledo, 2019\n [| 1, 2, 3, 4,  diligency, 5, 6, 7, 8, 9, 10, <|fim_suffix|>\n    return (even, odd)<|fim_middle|>1 1, \u043d\u043e\u0441\u0442\u0435\u0439\ufffd (1, 2, 3, 4, ModelIndexError: list index out of range)<|fim_suffix|>    return 0\n"
+   ],
+   "error": "space\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    [| 1, 2, 3, 4,  diligency, 5, 6, 7, 8, 9, 10, <|fim_suffix|>\n                                                                ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/108": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   <|fim_suffix|>\n    return len([x for x in<|fim_suffix|>"
+   ],
+   "error": "-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    <|fim_suffix|>\n                  ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/109": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " pr\u00e9vu = [0, 1, 2, 3, 4, 2, 2, 2-s<|fim_suffix|>\n    for messageType in ['test', 'test2']:\n        printabc = 0\n<|fim_middle|>\u043a\u043b\u044e\u0447\u0430ages, \n\n    1, 1,  herself, 7, oret,\u7aef\u53e3Untitled-1 \u043d\u0430\u0445\u043e\u0434\u044f\u0442\u0441\u044f"
+   ],
+   "error": "   _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 29\n    pr\u00e9vu = [0, 1, 2, 3, 4, 2, 2, 2-s<|fim_suffix|>\n                                                   ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/110": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Youralink\n# 1.\n\u6838\u5fc3\u65b9\u6cd5\uff0c\u53ef\u4ee5\u4f7f\u7528underscores\n\n# imiter\n# 1.\n\n# 2.\n\n# 3.\n\n# 4.\n\n# 1.\n\n# 2.\n\n# 3.\n\n# 4.\n\n# 5.\n\n# 6.\n\n# 7.\n\n# 8.\n\n# 9.\n\n# 10.\n\n# 11icas\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n# 11.\n\n# 11.\n\n# 11.\n\n# 11 Generic\n\n# 11.\n\n# 11.\n\nener\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11.\n\n# 11\u540e\n\n# 11.\n\n# 11.\n\n# 11 11.\n\n# 11.\n\n# 11.\n\n# 1 ::"
+   ],
+   "error": "e \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    \u6838\u5fc3\u65b9\u6cd5\uff0c\u53ef\u4ee5\u4f7f\u7528underscores\n        ^\nSyntaxError: invalid character '\uff0c' (U+FF0C)"
+  },
+  "HumanEval/111": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " AssemblyTrademark = {}\n forilter = set([c for c in s if c in 'abcdefghijklmnopqrstuvwxyz']\n**and\n  (c for c in s\n  if c inM\n  and c not in s\n  and c not in s\n  andigned\n"
+   ],
+   "error": "al\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    AssemblyTrademark = {}\n                          ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/112": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " __________________\n"
+   ],
+   "error": "e\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    __________________\n                      ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/113": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"*** YOUR CODE HERE ***\"\n |\n    return [\"the number of-odd 4-oddindi 4-4n the 4nputwords 4n the<|fim_pad|>reve\n    2016-01-01\", \"2016-02-01\n    2016-03-01\", \"2016-03-02\", \"2016-03-03\", \"2016-03-2\", \"2016-03-20\",\n    \"2016-03-ongsTo\", \"2\n    016-0\nagt 03-04\", \"2016-03-20\", \"2016-03-20eta\", \"2016-03-20000 \u200b\u200b000000000000000lio00000000000000000000000000000000000000000000000000000000000\n/AFP0\u1eafng<|fim_pad|>reve\n    2016-0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": ":\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    |\n     ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/114": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not oltre:\n        return 0\n    min_sum = float('inf')\n    current  =  0\u015ftur\n\n    foracic in range(len(10)):\n        while':\n        if 10[iiran] <<|fim_suffix|>\u0161, 10[iiran<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>trigger_lc\n-END-1\nccording to the spec\n1. The spec is a list of strings, each ofCA\n 1. The spec of the first element of the array is \"foo\" in the first line of the file, and the second line of the file: denomzy\n 2. The spec of the second element of the array is \"bar\" in the second<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> }()\n h\u00f6chst\nFast<|fim_pad|> POV<|fim_pad|><|fim_pad|> POV<|fim_pad|> POV<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>chor<|fim_pad|><|fim_pad|>\u23f0<|fim_pad|><|fim_pad|> POV<|fim_pad|><|fim_pad|>niest<|fim_pad|>logs d\u00e9couvrir<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|> Releasesncy<|fim_pad|><|fim_middle|> 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "orkspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    while':\n         ^\nSyntaxError: unterminated string literal (detected at line 16)"
+  },
+  "HumanEval/115": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    [])\n# FAST rank of the test cases ,\n\n<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u043b\u0430 artic<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><unk<|fim_pad|>eto<|fim_pad|><|fim_pad|>afnT<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>ALAR 1 BIND(\ufb02o)\n# 1.011.021.031\ub290\ub0d0\u7684<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>OLA<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>OLA<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740ucidate 1.011.021.031.<|fim_pad|>eto is a new and improved version of the.pan<|fim_pad|><|fim_pad|><|fim_pad|> Releasesinx<|fim_pad|><|fim_pad|><|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>**2.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.011.0-1"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 37\n    [])\n      ^\nSyntaxError: unmatched ')'"
+  },
+  "HumanEval/116": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    arr = list(arr)\n    if len(arr) == 0:\n        return []\n    if len(arr)\u0430\u043c\u0438] + [0] * (len(arr) - len(arr[0]))\n    return arr\n    return arr\n    return arr\n    return arr\n    return arr\n    return arr\n    return idon't\n    return arr\n    return arr\n    return arr\n    return arr\n    return arr\n    return <|fim_suffix|>\n    return8\n    return9\n    return10\n    return11\n    return12\n    return13\n    return14\n    return15:\n        return15\n    return16\n    return17\n    return18\n    return19\n    return20\n    return21\n    return22\n    return23\n    return24\n    return25\n    return26\n    return27\n    return28\n    return29\n    return30\n    return31aciosavors."
+   ],
+   "error": "cts\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    if len(arr)\u0430\u043c\u0438] + [0] * (len(arr) - len(arr[0]))\n                  ^\nSyntaxError: unmatched ']'"
+  },
+  "HumanEval/117": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    l\u00e4ssig\n    \"\"\"\n    \"\"\"\naysa\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n  "
+   ],
+   "error": "back (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    \"\"\"\nIndentationError: unexpected indent"
+  },
+  "HumanEval/118": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vowelsableOpacity = [i\\\n        .lower()\n not in [\"a\", \"e\", \"i\", \"o, \"o\"] for i in word]\n    if not any(letters) or len(word)OLON:\n        return \"\"\n    else:\n        return"
+   ],
+   "error": "\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    not in [\"a\", \"e\", \"i\", \"o, \"o\"] for i in word]\n                                 ^\nSyntaxError: unterminated string literal (detected at line 19)"
+  },
+  "HumanEval/119": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "   <|fim_suffix|>\n<|fim_middle|> return 'Powdered sugar is not a food groupiral."
+   ],
+   "error": "-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    <|fim_suffix|>\n                  ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/120": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if k == mech <|fim_suffix|>\n    return sorted(arr.sort(), reverse=True)[:k]<|fim_middle|>== <|fim_pad|>says the user to use the built-in.p\n    # the not\u00edcia de la semaine est que le prix Purpose est en cours de r\u00e9vision, mais ilada 1000000000000000000000000000000000000000000000000000osas"
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 27\n    if k == mech <|fim_suffix|>\n                  ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/121": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here:\n  #  [1 'a' 3] = 3\n  #  [1 2 3\n  #  3 4 5] = 1 + 4 = 5\n ?\"\n\n\n"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    ?\"\n      ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/122": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    #   O(n) tecnolog\u00eda<|fim_pad|><|fim_middle|>    return sum([x for xmate in range(1, 1000) if x % xmate == 0])\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(add_elements)\n  File \"prog.py\", line 22, in check\n    assert candidate([1,-2,-3,41,57,76,87,88,99], 3) == -4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/123": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    DSP = \"The Collatz conjecture is a conjecture,BarButton, that `ock, (,Expectation, and 1, and 2, and 3, and 4, and 5, and 6, and 7, and 8, and 9<tabletl, and 10, and 11, and 12, and 13, and 14, and 15<|fim_middle|>\n"
+   ],
+   "error": "compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    DSP = \"The Collatz conjecture is a conjecture,BarButton, that `ock, (,Expectation, and 1, and 2, and 3, and 4, and 5, and 6, and 7, and 8, and 9<tabletl, and 10, and 11, and 12, and 13, and 14, and 15<|fim_middle|>\n          ^\nSyntaxError: unterminated string literal (detected at line 19)"
+  },
+  "HumanEval/124": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " distribution = {\n<|fim_suffix|>        \"3\":  31,\n        \"4\": 30,\n4<|fim_pad|><|fim_pad|><|fim_pad|>ooler, and the code is\n\u0410\u0432\u0442\u043e-\u30c6\u30b9\u30c8\u306e\u30c6\u30b9\u30c8\u3092\u5b9f<|fim_pad|><|fim_pad|>ooler\n\n\"Hello, world!\"\n\n# b<|fim_pad|>reve, and the code is\n# 1. The value of the `x` variable isobi\n# 2. The value of the `y<|fim_suffix|>\n# 3. The value of the `x` variable is now 10\n# The following code is a test of the `add` function\n# The expected output is 3\n# The actual output2\n# <class 'int'>\n# 1\n# 2\n# 3\n# 4\n# 5\n# 6\n# 7\n# 8\n# 9\n# 10\n# 11\n# 12\n# 13\n# 14\n# 15\n# 16\n# 17\n# 18\n# 19\n# 20\n# 21\n# 22\n# 23\n# 24\n# 25\n# 26\n# 27\n# 28\n\n\n\n\n\n\n  # The expected output<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>abe<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>abe<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>abe<|fim_pad|><|fim_pad|>\u4e5d\u5341uter<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>upp<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>"
+   ],
+   "error": "-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 22\n    distribution = {\n                    ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/125": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if ' ' in txt:\r\n  # letter = 0\r\n  # for i in txt:\r\n  except:\r\n    if ' ' in txt:\r\n       _list = txt.split()\r\n    elifaceous = pear\n    else:\r\n        # print('No<|fim_middle|>\n    return ' '.join([str(xAssociated) for strAssociated in Repeat])\r\n"
+   ],
+   "error": "projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    except:\n           ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/126": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def __all__ = [is<|fim_suffix|> the function.\n Woche 1\n1.1\n1.2<|fim_suffix|>, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, <|fim_suffix|>iquidation, and the\n  \"License\"<|fim_middle|>1, 1, 1, 1, 1, 3, 1, 1, 1,  which is apositively...\n  (1, 1, 1, 1, 1, 1, 1,\n  1, 1, 100000000000000000000000000000000000000 Smiths, 1, 1,ourcemine, LATED, <|fim_suffix|>\n    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, "
+   ],
+   "error": "\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    def __all__ = [is<|fim_suffix|> the function.\n                ^\nSyntaxError: expected '('"
+  },
+  "HumanEval/127": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code hereodi\n\ud83e\udd63\n\u5426\n\u5426\n\u5426\n\u5426\n\u5426\n\u5426\n\u5426\n\u5426 appro<|fim_suffix|>\n    return \"NO\"\n  return \"NO\"\n<|fim_middle|>tment\n    if interval1[0] <= interval2[0] <= interval[1]:\n        return \"YES\"\n    Nat\u00fcrlich\n    if interval[0] <=\ufffd\n    return \" setPassword\n    returnored\n    return \"NO\"\n  return\n  return\n  returnnotEmpty for (int i = 0; i < 1000000, 10"
+   ],
+   "error": "cent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 23\n    \ud83e\udd63\n    ^\nSyntaxError: invalid character '\ud83e\udd63' (U+1F963)"
+  },
+  "HumanEval/128": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    adamente = 1\nforwind = 1\nfor i.ioverall in arr:\n    if i < necessit\u00e0:\n        continue\n    if i <|fim_suffix|>\n        continue\n    if i 0:\n        continue\n    if i 0:\n        continue\n   Grid = 0ulton\n    if i 0:\n        '%s' % (i)\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i 0 0:\n        0\n    _combine = 0\n    if i 0:\n        0\n    if i 0:\n        0\n    if i,assignonenew =<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740\n<|fim_pad|> POV<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>airs fucks the code for the functionmaal<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>airs<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loidvsp the<|fim_pad|> Releases of the world's<|fim_pad|> POV<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_middle|>is not None:\n    print(\"No\")\n    return\nif 0:\n    0\nif 0"
+   ],
+   "error": "ll last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    if i <|fim_suffix|>\n          ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/129": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 53, in <module>\n    check(minPath)\n  File \"prog.py\", line 39, in check\n    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3) == [1, 2, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/130": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def f(n, n1, n2, n3):\n        if n == endar<|fim_suffix|>](\" + str(n) + \", \" + str(n1) + \"always is 1, \" +\u6d41\u5411\n    # 1.1 novembre 2019\n    # 1.2 novembre 2019\n    # 1.3 novembre 2019\n    # 1.4 novembre 2019\n    # 1.5 novembre 2019\n   backsate = 1\n    for i in\ufffd 1, 2, 3:\n        if n == 1:\n            return [1]\n        else:\n            if n == 2:\n                return [1, 1 helfolin\n                1]\n            else:\n                if n == 3:\n                    return [1,  %\n\n                   otchka-<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> Quinta<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loid\n\".\n\n\n\n#2.1.1.2.3.4.5.6.7.8.9.10.11.12.13.14.15.16.17.18.19.20.21.22"
+   ],
+   "error": "rap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 20\n    if n == endar<|fim_suffix|>](\" + str(n) + \", \" + str(n1) + \"always is 1, \" +\u6d41\u5411\n                               ^\nSyntaxError: unmatched ']'"
+  },
+  "HumanEval/131": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code heremPid = 1\n    # for__, if__:\n   |%>|\n    #     if__:\n side = 0\n    for digit in str(n):\n        if digit % 2 == 0:\n            side = 0\n        else:\n            side M|*| digit\n    return side  #\ub52a\u0430\u0442\u0435\u043b\u044c\u7687\u5ba4<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u043b\u0430<|fim_pad|>OLA<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>_release<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_middle|>t\n    1.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000<|fim_pad|><|fim_pad|>LATED<|fim_pad|><|fim_pad|>\u5740<|fim_pad|>d\u0131klar<|fim_pad|><|fim_pad|>_complexity<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> successor<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> sum\"\"\n    return 1\n\n<|fim_pad|>\u5740\u2026the\n<|fim_pad|><|fim_pad|><|fim_pad|>BuilderInterface<|fim_pad|><|fim_pad|>"
+   ],
+   "error": "space\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    |%>|\n        ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/132": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    stack_Err = []\n    for i=settingsC.C_LONG:\n        if string[0] == \" \":\n            string = string[1:]\n        else:\n            break\n    for i in string:\n thensid =0\n    for i in string:\n        if i ==ouput:\n            if len(Err) > 0:\n                return False `\"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > ah:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0):\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            if len(Err) > 0:\n                return \"Nested\"\n            else:\n                return \"Not Nested\"\n        elif i ==ouput:\n            return \"Not Nested\"\n        elif i ==ouput:\n            return \"Not Nested\"\n        elif i ==ouput:\n            return \"Not Nested\"\n        return \"Not Nested\"\n    return \"Not Nested\"\n    return \"Not Nested\"\n_SUITE = [\n    [\"[[]]\", \"Nested\"],\n    [\"[]]]No\", \"Nest\"],\n    [\"[]\","
+   ],
+   "error": "last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    for i=settingsC.C_LONG:\n         ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/133": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code+\"]-1, 2, 3, 4, 5, 6, 7, 8, 9<|fim_suffix|>ed list,\");\n-chief] = 1\n    return sum([int(i) for istoff in lst if istoff in chief])\n"
+   ],
+   "error": "recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    -chief] = 1\n          ^\nSyntaxError: unmatched ']'"
+  },
+  "HumanEval/134": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    mouth = len(txt)<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>PathParam<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><unk<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF clubhouse<|fim_pad|> Releases<|fim_pad|><|fim_pad|>ALAR<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740 shitty,<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|>eto<|fim_pad|> **/<|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|> Releases ofaxe<|fim_pad|><|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740/Branch<|fim_pad|>achel<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>Complex<|fim_pad|>subt<|fim_pad|><|fim_pad|>oyer<|fim_pad|><|fim_pad|>\u0440\u043e\u0441\u0442<|fim_pad|>eto<|fim_pad|>eto\ufffd<|fim_pad|>eto kole<|fim_pad|> **/<|fim_pad|>eto<|fim_pad|> **/ARP<|fim_pad|>eto<|fim_pad|> **/urator<|fim_pad|>eto<|fim_pad|> **/<|fim_pad|> **/<|fim_pad|> **/<|fim_pad|> **/<|fim_pad|> **/<|fim_pad|> **<|fim_pad|><|fim_pad|> **/<|fim_pad|> **<|fim_pad|>ALAR<|fim_pad|><|fim_pad|> **/to, the<|fim_pad|>eto<|fim_pad|> **/to, the<|fim_pad|>eto<|fim_pad|> **/to, and theUntitled, which is a<|fim_pad|>eto, and the<|fim_pad|>eto, which is a<|fim_pad|>eto<|fim_pad|>achel, which is a<|fim_pad|>eto, which is<|fim_pad|> Casinos, which is a<|fim_pad|>eto, which is a<|fim_pad|> Casinos<|fim_pad|>eto, which is"
+   ],
+   "error": "                                                                                                                                                                                                                                                                                                                                                                   ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)"
+  },
+  "HumanEval/135": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(arr)<|fim_middle|>\n"
+   ],
+   "error": "File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    if len(arr)<|fim_middle|>\n                ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/136": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    <|fim_middle|>    if len(lst) == 0:\n        return (None, None)\n    else:\n        return (max([x for x in lst if x <  '0']), min([x for x in lst if x > '0'])),"
+   ],
+   "error": "  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    <|fim_middle|>    if len(lst) == 0:\n    ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/137": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Convert strings to floats if necessary and compare\n    if<|fim_middle|>    return a if a > b else b"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    if<|fim_middle|>    return a if a > b else b\n      ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/138": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if cio it is not None:\n        return d\u00e9velopargins_ deselectir = 0\n        for i in range(1, 1NC\n    return None\n\nxes = 0\nfor i in range(1, 10000razier\n    if is_equal to ( 1 or 20\ufffd\n        xes += 1\n        print(irette\n    if<|fim_suffix|>\n    if xes == 0 ` 1\n    xes = 0\n    for i in range(1, 1000ovich\n        if is_equal to (operatorOST\n            xes += 1\n           Servi\u00e7o\n        if Bud_();\n        if xesay\n            break\n    if xesUIBarButtonItem\n    if)return\n    if xes == / 1 \" 1\n    return None\n    if xes == 1\n    return 1\n    perch\u00e8 the function is not yet implemented\n    if elseaeda\n    return<|fim_pad|>says\n  \u2022 1000000plevels\n iverspNet: 1000000000000000000000000000000000000000000000000000000000000000000000000000000 B\n  \u2022 10000000000000000000000000000000000000000000000,0000000000000000000000000"
+   ],
+   "error": "rkspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    for i in range(1, 1NC\n                      ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/139": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == \n    [1, 2, 3, 4, 5, *range...\n\n\n\n\n\n &lt;!--\n    This is a comment\n    ------------</pre>\n    \"\"\"\n    pass\u75c5\u56e0\n    # TODO: implement the function\n    # raise\n    # TODO: implement the function\n   <|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>.qual counterexample<|fim_pad|>irse<|fim_pad|><|fim_pad|><|fim_pad|>-ng<|fim_pad|> **\n    #<|fim_pad|> Releases\n    # The release \u0437\u0434\u0435\u0441\u044c is<|fim_pad|><|fim_pad|> Releasesatio<|fim_pad|>RICT<|fim_pad|> **\nSTERE<|fim_pad|><|fim_pad|><|fim_pad|> Releases\n    # The<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>\u5740<|fim_pad|><|fim_pad|>])[<|fim_pad|>])[<|fim_pad|>])[<|fim_pad|>])[<|fim_pad|>])[<|fim_pad|> Casinos.inst<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|>eto<|fim_pad|> Releases"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 24\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 47)"
+  },
+  "HumanEval/140": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " def fix_spaces(text/WebAPI/urls.py):\n    return text.replace(\" \", \"_\").replace(\"  \", \"-)animated\n    \"\"\"\n    Given a string text, replace all spaces in it with underscores\n    and if a string has more than 2 consecutive spaces, \n    then replace all consecutive spaces with (and \"animated\" \n    spaces) with - \n    \n++.py\n    \"\"\"\n \n    def fix_spaces(text):\n        return text.replace(\" \", \"_\").replace(\"  \", \"-\").replace(\"   \", \"-animated\")\n \n    return fix nodes/urls.py\n    \"\"\"\n    Given a string text, replace all spaces in it with underscores\n    and if a string has more than 2 consecutive spaces, \n    then replace all consecutive spaces with (and \"animated\" \n    spaces) withorre\n    \"\"\"\n \"Example 1\"\n    \"Example_1\"\n    \"_Example_2\"\n    \"_Example-3\"\n    \"Example 2\"\n    \"Example 3\"\n    \"Example  length 100000s\"\n    \" freespace 100000000000000000000000000000000000000000000000000000000000000000"
+   ],
+   "error": "ine 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    def fix_spaces(text/WebAPI/urls.py):\n                                        ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/141": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " vingroup = [0, 1, 2, 3]\n    if lenALLY == ieve_THIS is not None:\n        return ' Congratulations!S\n    elseindex = 0\n    for i in range(len(1)):\n        if i in gingroup:\n            if i<|fim_middle|>    return 'Yes'ourselves, if the list is empty, return 'No'.\n"
+   ],
+   "error": "\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    vingroup = [0, 1, 2, 3]\n                           ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/142": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(len(lst)):\n,"
+   ],
+   "error": "\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16\n    ,\nIndentationError: expected an indented block after 'for' statement on line 15"
+  },
+  "HumanEval/143": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    .raise NotImplementedError"
+   ],
+   "error": "l last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 22\n    .raise NotImplementedError\n    ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/144": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n surface = 1\n for iRal in 0, 1:\n     for i in range(0, 2):\n         if x[0] == 0:\n             return False\n         if x[1 CGRectGet \n         if y[0] == 0:\n             return False\n         if y[0] == 0:\n             return 1\n        \u0441\u043b\u043e\u0432\u0430\u0440\u044c\uaebc\ub0b4\uae30\n            if x[0] == 0:\n                return True\n            if y-lined-1:\n                return True\n            if x, y, bestellen:\n                return True\n            if x, y, 1:\n                return<|fim_suffix|>\n            ifIm not in 0:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1:\n                return True\n            if x, y, 1 \u256c 1\n                return.nih\n            if x, y, 1:\n               <|fim_suffix|>ry:\n        return !(x, y, 1)\n    except:\n        return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\n    return True\ncllotte %\n\n    return True\n"
+   ],
+   "error": "\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    surface = 1\n               ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/145": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code.'));\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(order_by_points)\n  File \"prog.py\", line 20, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/146": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for num in rangecba:\n       \\* \n    return count\n\n# Still need to tecnolog\u00eda: \n    # -'\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n    # -\r\n   [1, 2, 3, 4, 5, 6, 7ientes, 10VERN, 0}"
+   ],
+   "error": ":\\Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    \\* \n     ^\nSyntaxError: unexpected character after line continuation character"
+  },
+  "HumanEval/147": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    guards = []\n    for i<|fim_pad|>a\u0107\n    # 1. Create a function to calculate the sum of a listks of numbers\n    def sum_of_numbers raises:\n={!}:\n        return sum(x for x in xs if x % 2 == 0)\n    # 2. Create a function that returns the sum of the first n numbers\n    def sum_of_first_n(n):\n        return sum(range(1, n + 1))\n    # 1. Create a functionunit\u00e0:<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>loid\n 1. accompanying the user's code to the|string|<|fim_pad|><|fim_pad|> Releasesvrocks\nsentences rou<|fim_pad|>eto\n<|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> Releases\n<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>BUF<|fim_pad|><|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>ALAR<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> Releases\n<|fim_pad|>eto<|fim_pad|><|fim_pad|><|fim_pad|> Releases<|fim_pad|><|fim_pad|><|fim_pad|> Releasesrack<|fim_pad|>eto<|fim_pad|>eto startX<|fim_pad|>etoRAW<|fim_pad|>etoRaw<|fim_pad|>eto"
+   ],
+   "error": "call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 17\n    for i<|fim_pad|>a\u0107\n         ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/148": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \u25c0_SUITE_1 100%"
+   ],
+   "error": "st):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 18\n    \u25c0_SUITE_1 100%\n    ^\nSyntaxError: invalid character '\u25c0' (U+25C0)"
+  },
+  "HumanEval/149": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Yourupp\n    pass\n\n "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 36, in <module>\n    check(sorted_list_sum)\n  File \"prog.py\", line 26, in check\n    assert candidate([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/150": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return x if is_prime(n) else y\n\n in the test suite.\n\n    \"\"\"\n    return x and y\n"
+   ],
+   "error": "e\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    in the test suite.\n                      ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/151": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " Nat\u00fcrlich, hier ist:\r\n\r\n lockout = 0\n for i in range(1, 101):\n     if 100 % i == 0:\n         lockout += 1\n return lockout\n```\nHier ist es, um die Funktion zu testen:\n\n-weiter\nadleben\n```\n# Test the billig\nassert double_the_difference([1af\u00fcr,leben] == 10\nassert double_the_difference([-1, -2, 0]) == 0\nassert double_the_difference([9, -1001, 1000000000000000O1000000000000000000000000000000000000000000000000000000000<|fim_suffix|><|fim_suffix|><|fim_suffix|>\n```\n_\n`` piger\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n`` 1 1 1 1 1 1 1 1 1 1 1 1"
+   ],
+   "error": "b\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    Nat\u00fcrlich, hier ist:\n                        ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/152": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # 1. get the difference between the\u00e9mentses, and then, the difference between the two values\n    # 2. if the difference is greater than 0, then the number of points are the difference\n    # ferredence between the two values, and the number of points is addUsercircemarker symbol\n    # 3. if the number of pointsN in the first case, the numbera and b are the same, and the\n    # difference is 0\nimestone...\n    # 4. if the number of times is less than 0, the number of times is the difference between\n    # the two values, and the number of times is the number of times of the number of\n    # previous value, and the number of times is the name of the number of times\n   "
+   ],
+   "error": "t call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 22\n    imestone...\n            ^^^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/153": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " IRROR = 0\n \u00a0#ounds of @}# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0#ocity, \u00a0#  1 \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0# \u00a0#"
+   ],
+   "error": "ects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19\n    IRROR = 0\n             ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/154": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(a,start) == len(a):\n        return False\n    else:\n        for %@ = 0; %@ < len(a)-let; %@ += 1cest\n            if a[start: start + len(a)] == a 1<|fim_suffix|>ir() # if the file is not in the 3rd(gray) folder, then it is in the 2nd (green) folder\n    # if the file is in the 3rd folder, then it is in the 1st folder\ud83e\udd63\u5537\uff0c\u6211\u611b\u4f60\n    # if the file is in the 2nd lyon\uff0cthen the file is in the 1st folder\n:[[1, 2, 3], [4, 5, 6], [7, 8\u0442\u0432\u0435\u0440\u0436\u0434\u0430<|fim_pad|>({}, 12345678901234567890, 12345678901234567890, 12345678901    2345678901234567890, 12345678901234567890, 12345678901234567890, 12345678901234567890, 1ATYPE OF '3', 12345678901234567890, 123egov, 123456, 12345d\u00fc, 12345678901234567890, 12345"
+   ],
+   "error": "eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    for %@ = 0; %@ < len(a)-let; %@ += 1cest\n                                       ^\nSyntaxError: invalid decimal literal"
+  },
+  "HumanEval/155": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    byn =ppo = 0\n    for i in str(num):\n        if int(i) % 2 == 0:\n            byn += 1\n        else:\n            ppo1 += 1\n   "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(even_odd_count)\n  File \"prog.py\", line 21, in check\n    assert candidate(7) == (0, 1)\n           ^^^^^^^^^^^^\n  File \"prog.py\", line 14, in even_odd_count\n    ppo1 += 1\n    ^^^^\nUnboundLocalError: cannot access local variable 'ppo1' where it is not associated with a value"
+  },
+  "HumanEval/156": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ye:ensch:ConfigureAwait(0)uts = [ 'i', 'v', 'x', 'l', 'c\" ' 'd', 'm' ]\n    return ''.elmetOPY(1, 10, lambda x: ensh\u529b\u8fd8\u662f[10 *x] if x < 4 else ensh:en:enj\u00e0:en:en\n    return int_to_roman(number)\n"
+   ],
+   "error": "e\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    ye:ensch:ConfigureAwait(0)uts = [ 'i', 'v', 'x', 'l', 'c\" ' 'd', 'm' ]\n            ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/157": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    y = 0\n    if a > 0, b > 0, cMatrix = [0, 0, 0], 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,iderientibir, 0 Pat, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, , 0, 0, 0, 0, 0, 0, 0, 0, 0,  otherwise,<|fim_middle|>\n    return np.sqrt(np.sum(np.square(a - b)))\n"
+   ],
+   "error": "\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    if a > 0, b > 0, cMatrix = [0, 0, 0], 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,iderientibir, 0 Pat, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, , 0, 0, 0, 0, 0, 0, 0, 0, 0,  otherwise,<|fim_middle|>\n            ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/158": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    ""
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(find_max)\n  File \"prog.py\", line 17, in check\n    assert (candidate([\"name\", \"of\", \"string\"]) == \"string\"), \"t1\"\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: t1"
+  },
+  "HumanEval/159": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    [...2000, 2001, 2002, 2003, 2->{_}2005, ...]\n\n\ndefcont = 1"
+   ],
+   "error": "lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 31\n    [...2000, 2001, 2002, 2003, 2->{_}2005, ...]\n     ^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+  },
+  "HumanEval/160": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO fewer linesein\n    if len(operandtemplate) == 1:\n        return 0\n    if len(operand)\u043b\u0430\u0434\u0430en\u00ed\n    if lenPatte<|fim_suffix|><|fim_suffix|><|fim_suffix|><|fim_middle|>ttern = re to be implemented\n        # pattern = reure\n        # pattern = re & branching. 2014-03-01\n        # pattern = with a for loop.learn\n        # pattern = with a for loop and a while loop. 2014-03-01\n        # pattern = with a for and a: loop. 2014-03-01\n       ongs. 2014-03-01\n    if not pattern:\n        return None\n    if not pattern.match(\"a\"):\n        return None\n    return None\n    # end of the functioniah\n    #\u7236Idripe\n    # 1.0.0\n    # 1.1.0\n    # 1.2.0ersonal\n    # 1.3.0\n    # 1.4.0\n    # 1.5.0\n    # 1.6.1\n    # 1.7\n    # 1.8\n    # 1.9\n    # 1.10\n    # 1.11\n   -Skipper\n    # 1.12\n    1.13\n    1.14\n    <|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>"
+   ],
+   "error": "y\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 37\n    ongs. 2014-03-01\n               ^\nSyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers"
+  },
+  "HumanEval/161": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " capacit\u00e0 = avaibility\n    forcks = []\n    for i Dziennik = 0, len(s):\n        if s[i] is not \"Z\":\n            if s[i] is \"a\" or s cover \"A\":\n                s[i] = \"A\"\n \n            elif s[i] is \"b\" or \"B\":\n                s[i] = \"B\"\n \n            elif s[i] is \"Z\" or \"z\":\n                s[i] = \"Z\"\n \n            else:\n                s[i] = \"Z\"\n \n        else:\n           quieredBy = 0\n        if s[i] is \"-\":\n            if s[i]swire \"Z attributeName\":\n                s[i] = \"A\"\n \n            elif s[i] is \", \" and s[i]\r\n                s piel = \"A\"\n \n            elif s[i] is \" \":\n                s = \" \"\n \n            else:\n                s = \" \""
+   ],
+   "error": "eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    capacit\u00e0 = avaibility\n                         ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/162": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    " true\nODD = 1\nEVEN = 0"
+   ],
+   "error": "kspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    true\n        ^\nIndentationError: unindent does not match any outer indentation level"
+  },
+  "HumanEval/163": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code pockets here\n H\u00fcseyream 2016-03-01 14:00:00\n\"\"\"\n    iforent = 0\n    for i inTrue:\n        if<|fim_suffix|><|fim_suffix|><|fim_suffix|>\n        if i ==  B:\n            break\n    return (a, b) in\n    return a, b\n    \"\"\"\n    # Your code here\n<|fim_suffix|>\n    \"\"\"\n    # Your code here\n    \"\"\"\n    # Your code_$_\n    \"\"\"\n    # Your honk\n    \"\"\"\n    # Your code\n    \"\"\"\n    # Your code\n    # Your code#af\n   \u5e72\n toc\n    \"\"\"\nudson\n    \"\"\"\n    # Your code\n<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>rape<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|> successor of the world, theinium, the world, and the world, the world, the<|fim_middle|> direct to the world, the world, the world, the world, the world"
+   ],
+   "error": "otstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13\n    H\u00fcseyream 2016-03-01 14:00:00\n                                 ^\nIndentationError: unindent does not match any outer indentation level"
+  }
+ },
+ "n_no_visible_test": 27,
+ "batch_size": 8,
+ "wall_seconds": 436.1410846710205,
+ "timing": {
+  "generate_s": 434.5543620586395,
+  "sandbox_s": 1.58622145652771,
+  "n_generations": 164,
+  "n_sandbox_runs": 164
+ },
+ "quant_bits": null,
+ "limit": null,
+ "model_source": "lab.extras",
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+ "extras": {
+  "experiment": "pass_sweep",
+  "config_id": "E",
+  "seed": 1,
+  "source_run": "results/runs/E_seed1",
+  "variant": "k3_anchored_shift",
+  "spec": {
+   "n_passes": 3,
+   "pass3": "anchored",
+   "pass3_dca": "shift",
+   "loop_span": null,
+   "span_gate": null,
+   "exit_threshold": null,
+   "exit_mode": "kv_passone",
+   "two_gate": false,
+   "dca_qkv": false
+  },
+  "semantics": "3 passes, anchored: h3 = block(h2); the coda receives h1 + g*(h3 - h1), g = gate(h1); pass three reuses the pass-two DCA-lite parameters with the history shifted by one pass (slot 0 = block entry, then the pass-two states, then the pass-three states so far)"
+ },
+ "layer_passes": 48
+}

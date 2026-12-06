@@ -1,0 +1,4 @@
+# byte-exact: prompts.py is hashed into every result file, and the bootstrap's line numbers
+# appear in the error text the models were shown
+lab/eval/prompts.py -text
+lab/eval/_sandbox_bootstrap.py -text

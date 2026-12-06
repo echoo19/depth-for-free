@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  "quant_A_seed0_8bit",
+  "quant_C_seed0_8bit",
+  "quant_A_seed0_4bit",
+  "quant_C_seed0_4bit",
+  "trace_C_seed0",
+  "trace_D_seed0",
+  "trace_E_seed0",
+  "phase5_metrics"
+ ],
+ "failures": {},
+ "time": "2026-12-03 14:50"
+}

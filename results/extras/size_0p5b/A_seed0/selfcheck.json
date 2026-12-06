@@ -1,0 +1,12 @@
+{
+ "wrapper_vs_plain_hf_max_logit_diff": 0.0,
+ "tokenizer": {
+  "corpus_tokenizer": "Qwen/Qwen2.5-Coder-1.5B",
+  "model_id": "Qwen/Qwen2.5-Coder-0.5B",
+  "vocab_size": 151665,
+  "eos_token_id": 151643,
+  "corpus_eos_token_id": 151643,
+  "same_vocab_as": "Qwen/Qwen2.5-Coder-1.5B"
+ },
+ "time": "2026-12-04T16:08:14"
+}

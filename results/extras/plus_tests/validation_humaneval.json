@@ -1,0 +1,33 @@
+{
+ "experiment": "plus_tests",
+ "suite": "humaneval",
+ "plus_dataset": "evalplus/humanevalplus",
+ "fingerprint": "95a82691d5e323df",
+ "timeout_s": 60.0,
+ "columns": [
+  "canonical_solution",
+  "entry_point",
+  "prompt",
+  "task_id",
+  "test"
+ ],
+ "n_ours": 164,
+ "n_plus": 164,
+ "n_id_overlap": 164,
+ "n_ours_not_in_plus": 0,
+ "n_plus_not_in_ours": 0,
+ "n_unmappable": 0,
+ "n_validated": 164,
+ "n_canonical_pass": 163,
+ "n_canonical_fail": 1,
+ "canonical_failures": {
+  "HumanEval/32": "canonical solution fails its own plus test in this harness: Traceback (most recent call last):\n  File \"prog.py\", line 60, in <module>\n    check(find_zero)\n  File \"prog.py\", line 57, in check\n    assert _poly(*candidate(*inp), inp) <= 0.0001\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: Value after * must be an iterable, not float"
+ },
+ "n_retried_after_timeout": 0,
+ "seconds": 6.3,
+ "created": "2026-12-02T03:12:00",
+ "excluded": {
+  "HumanEval/32": "canonical solution fails its own plus test in this harness: Traceback (most recent call last):\n  File \"prog.py\", line 60, in <module>\n    check(find_zero)\n  File \"prog.py\", line 57, in check\n    assert _poly(*candidate(*inp), inp) <= 0.0001\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: Value after * must be an iterable, not float"
+ },
+ "n_usable": 163
+}

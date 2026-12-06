@@ -1,0 +1,15 @@
+{
+ "k2_reproduces_main_run": {
+  "suite": "humaneval",
+  "n": 16,
+  "identical": 16,
+  "seconds": 31.0,
+  "mismatched_tasks": []
+ },
+ "k2_perplexity": {
+  "perplexity_64": 2.6967077801820722,
+  "main_run": 2.6967077801820722,
+  "rel_diff": 0.0
+ },
+ "time": "2026-12-03T14:51:21"
+}

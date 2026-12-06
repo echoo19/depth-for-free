@@ -1,0 +1,1502 @@
+{
+ "suite": "humaneval",
+ "mode": "single",
+ "config_id": "E",
+ "seed": 0,
+ "n_tasks": 164,
+ "score": 0.3475609756097561,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "HumanEval/0": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(len(numbers)):\n        for j in range(i + 1, len(numbers)):\n            if abs(numbers[i] - numbers[j]) < threshold:\n                return True\n    return False\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/1": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    paren_groups = []\n    current_group = ''\n    for char in paren_string:\n        if char == '(':\n            current_group += char\n        elif char == ')':\n            current_group += char\n            paren_groups.append(current_group)\n            current_group = ''\n    return paren_groups\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 45, in <module>\n    check(separate_paren_groups)\n  File \"prog.py\", line 34, in check\n    assert candidate('(()()) ((())) () ((())()())') == [\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/2": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return number - int(number)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/3": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/4": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(numbers) == 0:\n        raise ValueError(\"Input list is empty\")\n    return sum(abs(x - mean(numbers)) for x in numbers) / len(numbers)\n\n"
+   ],
+   "error": "\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in mean_absolute_deviation\n    return sum(abs(x - mean(numbers)) for x in numbers) / len(numbers)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in <genexpr>\n    return sum(abs(x - mean(numbers)) for x in numbers) / len(numbers)\n                       ^^^^\nNameError: name 'mean' is not defined"
+  },
+  "HumanEval/5": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not numbers:\n        return []\n    return [numbers[0]] + [delimeter] + intersperse(numbers[1:], delimeter)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(intersperse)\n  File \"prog.py\", line 27, in check\n    assert candidate([5, 6, 3, 2], 8) == [5, 8, 6, 8, 3, 8, 2]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/6": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    stack = []\n    for paren in paren_string.split():\n        if paren == '(':\n            stack.append(paren)\n        elif paren == ')':\n            if stack:\n                stack.pop()\n            else:\n                raise ValueError('Too many closing parentheses')\n    return stack\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 38, in <module>\n    check(parse_nested_parens)\n  File \"prog.py\", line 34, in check\n    assert candidate('(()()) ((())) () ((())()())') == [2, 3, 1, 3]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/7": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [s for s in strings if substring in s]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/8": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not numbers:\n        return 0, 1\n    else:\n        return sum(numbers), product(numbers)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(sum_product)\n  File \"prog.py\", line 29, in check\n    assert candidate([1, 1, 1]) == (3, 1)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in sum_product\n    return sum(numbers), product(numbers)\n                         ^^^^^^^\nNameError: name 'product' is not defined"
+  },
+  "HumanEval/9": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not numbers:\n        return []\n    result = [numbers[0]]\n    for i in range(1, len(numbers)):\n        result.append(max(result[-1], numbers[i]))\n    return result\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/10": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if is_palindrome(string):\n        return string\n    else:\n        return string + string[::-1][len(string) - 1 - is_palindrome(string):]\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 42, in <module>\n    check(make_palindrome)\n  File \"prog.py\", line 38, in check\n    assert candidate('xyz') == 'xyzyx'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/11": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ''.join([str(int(x) ^ int(y)) for x, y in zip(a, b)])\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/12": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not strings:\n        return None\n    longest = strings[0]\n    for string in strings:\n        if len(string) > len(longest):\n            longest = string\n    return longest\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/13": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if b == 0:\n        return a\n    else:\n        return greatest_common_divisor(b, a % b)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/14": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [string[:i] for i in range(1, len(string) + 1)]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/15": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ' '.join(str(i) for i in range(n))\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 26, in <module>\n    check(string_sequence)\n  File \"prog.py\", line 22, in check\n    assert candidate(0) == '0'\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/16": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return len(set(string.lower()))\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/17": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 37, in <module>\n    check(parse_music)\n  File \"prog.py\", line 31, in check\n    assert candidate('') == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/18": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(string) < len(substring):\n        return 0\n    if string[:len(substring)] == substring:\n        return 1 + how_many_times(string[len(substring):], substring)\n    else:\n        return how_many_times(string[1:], substring)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(how_many_times)\n  File \"prog.py\", line 31, in check\n    assert candidate('cacacacac', 'cac') == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/19": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement this function\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(sort_numbers)\n  File \"prog.py\", line 25, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/20": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(numbers) < 2:\n        raise ValueError('List must contain at least two numbers')\n    if len(numbers) == 2:\n        return numbers[0], numbers[1]\n    numbers.sort()\n    closest_pair = (numbers[0], numbers[1])\n    for i in range(1, len(numbers) - 1):\n        if abs(numbers[i] - numbers[i + 1]) < abs(numbers[i - 1] - numbers[i]):\n            closest_pair = (numbers[i], numbers[i + 1])\n    return closest_pair\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/21": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(numbers) < 2:\n        raise ValueError(\"List must have at least two elements\")\n    min_number = min(numbers)\n    max_number = max(numbers)\n    return [(x - min_number) / (max_number - min_number) for x in numbers]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/22": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x for x in values if isinstance(x, int)]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/23": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return len(string)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/24": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(n, 0, -1):\n        if n % i == 0:\n            return i\n    return 1\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(largest_divisor)\n  File \"prog.py\", line 23, in check\n    assert candidate(3) == 1\n           ^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/25": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n < 2:\n        raise ValueError(\"Number must be greater than 1\")\n    i = 2\n    factors = []\n    while i * i <= n:\n        if n % i:\n            i += 1\n        else:\n            n //= i\n            factors.append(i)\n    if n > 1:\n        factors.append(n)\n    return factors\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/26": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    seen = set()\n    for number in numbers:\n        if number not in seen:\n            seen.add(number)\n    return list(seen)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(remove_duplicates)\n  File \"prog.py\", line 29, in check\n    assert candidate([1, 2, 3, 2, 4, 3, 5]) == [1, 4, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/27": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ''.join([char.upper() if char.islower() else char.lower() for char in string])\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/28": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return ''.join(strings)\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/29": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [s for s in strings if s.startswith(prefix)]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/30": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x for x in l if x > 0]\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/31": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def helper(n, k):\n        if k == 1:\n            return True\n        elif n % k == 0:\n            return False\n        else:\n            return helper(n, k-1)\n    return helper(n, n-1)\n"
+   ],
+   "error": "n helper(n, n-1)\n           ^^^^^^^^^^^^^^\n  File \"prog.py\", line 26, in helper\n    return helper(n, k-1)\n           ^^^^^^^^^^^^^^\n  File \"prog.py\", line 26, in helper\n    return helper(n, k-1)\n           ^^^^^^^^^^^^^^\n  File \"prog.py\", line 26, in helper\n    return helper(n, k-1)\n           ^^^^^^^^^^^^^^\n  [Previous line repeated 992 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "HumanEval/32": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(xs) % 2 != 0:\n        raise ValueError(\"find_zero only takes list xs having even number of coefficients\")\n    if xs[-1] == 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] == 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] > 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] < 0:\n        xs = [-x for x in xs]\n    xs = [x / xs[0] for x in xs]\n    if xs[0] == 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] > 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] < 0:\n        xs = [-x for x in xs]\n    xs = [x / xs[0] for x in xs]\n    if xs[0] == 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] > 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] < 0:\n        xs = [-x for x in xs]\n    xs = [x / xs[0] for x in xs]\n    if xs[0] == 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] > 0:\n        raise ValueError(\"find_zero only takes list xs having largest non zero coefficient\")\n    if xs[0] < 0:\n        xs = [-x for x"
+   ],
+   "error": "ll last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 54\n    xs = [-x for x\n         ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/33": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    l = list(l)\n    l = [l[i] for i in range(len(l)) if i % 3 != 0]\n    l.sort()\n    for i in range(len(l)):\n        l[i] = l[i] * 3\n    return l\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(sort_third)\n  File \"prog.py\", line 29, in check\n    assert tuple(candidate([5, 6, 3, 4, 8, 9, 2])) == tuple([2, 6, 3, 4, 8, 9, 5])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/34": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sorted(set(l))\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/35": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(l) == 0:\n        raise ValueError('max_unless_none() arg is an empty sequence')\n    max_element = l[0]\n    for e in l:\n        if e > max_element:\n            max_element = e\n    return max_element\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/36": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for i in range(1, n):\n        if i % 11 == 0 or i % 13 == 0:\n            count += str(i).count('7')\n    return count\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/37": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [l[i] if i % 2 else sorted(l[i:]) for i in range(len(l))]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 25, in <module>\n    check(sort_even)\n  File \"prog.py\", line 21, in check\n    assert tuple(candidate([1, 2, 3])) == tuple([1, 2, 3])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/38": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # split string to groups. Each of length 3.\n    groups = [s[(3 * i):min((3 * i + 3), len(s))] for i in range((len(s) + 2) // 3)]\n    # cycle elements in each group. Unless group has fewer elements than 3.\n    groups = [(group[1:] + group[0]) if len(group) == 3 else group for group in groups]\n    return \"\".join(groups)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(decode_cyclic)\n  File \"prog.py\", line 39, in check\n    assert candidate(encoded_str) == str\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/39": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return 2\n    if n == 2:\n        return 3\n    if n == 3:\n        return 5\n    if n == 4:\n        return 13\n    if n == 5:\n        return 89\n    if n == 6:\n        return 233\n    if n == 7:\n        return 1597\n    if n == 8:\n        return 28657\n    if n == 9:\n        return 234167283871\n    if n == 10:\n        return 26063504613686394246\n    if n == 11:\n        return 223606797749071527\n    if n == 12:\n        return 4729821876171\n    if n == 13:\n        return 109462106600\n    if n == 14:\n        return 162269213959\n    if n == 15:\n        return 280515900000\n    if n == 16:\n        return 425987519464\n    if n == 17:\n        return 632953802479\n    if n == 18:\n        return 1061021114440\n    if n == 19:\n        return 17167680110"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 74, in <module>\n    check(prime_fib)\n  File \"prog.py\", line 71, in check\n    assert candidate(9) == 514229\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/40": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(l) < 3:\n        return False\n    # TODO: do this more efficiently\n    for i in range(len(l)):\n        for j in range(i + 1, len(l)):\n            for k in range(j + 1, len(l)):\n                if l[i] + l[j] + l[k] == 0:\n                    return True\n    return False\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/41": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 2 * n * (n - 1)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(car_race_collision)\n  File \"prog.py\", line 26, in check\n    assert candidate(3) == 9\n           ^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/42": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x + 1 for x in l]\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/43": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(l) < 2:\n        return False\n    else:\n        for i in range(len(l)):\n            for j in range(i+1, len(l)):\n                if l[i] + l[j] == 0:\n                    return True\n        return False\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/44": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if x < base:\n        return str(x)\n    else:\n        return change_base(x // base, base) + str(x % base)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/45": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return a * h / 2\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/46": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    elif n == 1:\n        return 0\n    elif n == 2:\n        return 2\n    elif n == 3:\n        return 0\n    else:\n        return fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/47": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = len(l)\n    sorted_l = sorted(l)\n    if n % 2 == 1:\n        return sorted_l[n // 2]\n    else:\n        return (sorted_l[n // 2 - 1] + sorted_l[n // 2]) / 2\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/48": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(text) <= 1:\n        return True\n    if text[0] != text[-1]:\n        return False\n    return is_palindrome(text[1:-1])\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/49": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    elif n % 2 == 0:\n        return pow(modp(n // 2, p), 2, p)\n    else:\n        return (n % p) * pow(modp(n, p), 2, p) % p\n"
+   ],
+   "error": "n (n % p) * pow(modp(n, p), 2, p) % p\n                         ^^^^^^^^^^\n  File \"prog.py\", line 21, in modp\n    return (n % p) * pow(modp(n, p), 2, p) % p\n                         ^^^^^^^^^^\n  File \"prog.py\", line 21, in modp\n    return (n % p) * pow(modp(n, p), 2, p) % p\n                         ^^^^^^^^^^\n  [Previous line repeated 993 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "HumanEval/50": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return \"\".join([chr(((ord(ch) - 5 - ord(\"a\")) % 26) + ord(\"a\")) for ch in s])\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/51": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vowels = \"aeiouAEIOU\"\n    return \"\".join([c for c in text if c not in vowels])\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/52": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for x in l:\n        if x >= t:\n            return False\n    return True\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/53": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return x + y\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/54": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(s0) != len(s1):\n        return False\n    for i in range(len(s0)):\n        if s0[i] != s1[i]:\n            return False\n    return True\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(same_chars)\n  File \"prog.py\", line 33, in check\n    assert candidate('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/55": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fib(n - 1) + fib(n - 2)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/56": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    stack = []\n    for bracket in brackets:\n        if bracket == '<':\n            stack.append(bracket)\n        elif bracket == '>':\n            if len(stack) == 0:\n                return False\n            else:\n                stack.pop()\n    return len(stack) == 0\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/57": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(l) < 2:\n        return True\n    return all(x <= y for x, y in zip(l, l[1:])) or all(x >= y for x, y in zip(l, l[1:]))\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/58": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sorted(set(l1) & set(l2))\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/59": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Replace with your solution\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 26, in <module>\n    check(largest_prime_factor)\n  File \"prog.py\", line 20, in check\n    assert candidate(15) == 5\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/60": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return 1\n    else:\n        return n + sum_to_n(n-1)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/61": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    stack = []\n    for bracket in brackets:\n        if bracket == \"(\":\n            stack.append(bracket)\n        elif bracket == \")\":\n            if len(stack) == 0:\n                return False\n            stack.pop()\n    return len(stack) == 0\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/62": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [x * i for i, x in enumerate(xs) if i > 0]\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/63": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    elif n == 1:\n        return 0\n    elif n == 2:\n        return 1\n    else:\n        return fibfib(n-1) + fibfib(n-2) + fibfib(n-3)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/64": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vowels = ['a', 'e', 'i', 'o', 'u']\n    count = 0\n    for i in range(len(s)):\n        if s[i] in vowels:\n            count += 1\n    if s[-1] in vowels:\n        count += 1\n    return count\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 42, in <module>\n    check(vowels_count)\n  File \"prog.py\", line 31, in check\n    assert candidate(\"abcde\") == 2, \"Test 1\"\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 1"
+  },
+  "HumanEval/65": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if shift > len(str(x)):\n        return str(x)[::-1]\n    else:\n        return str(x)[len(str(x)) - shift:] + str(x)[:len(str(x)) - shift]\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/66": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum(ord(c) for c in s if c.isupper())\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/67": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(fruit_distribution)\n  File \"prog.py\", line 21, in check\n    assert candidate(\"5 apples and 6 oranges\",19) == 8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/68": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here...\n    pass\n\n# Test your code\ntest.assert_equals(pluck([4,2,3]), [2, 1])\ntest.assert_equals(pluck([1,2,3]), [2, 1])\ntest.assert_equals(pluck([]), [])\ntest.assert_equals(pluck([5, 0, 3, 0, 4, 2]), [0, 1])\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 40, in <module>\n    test.assert_equals(pluck([4,2,3]), [2, 1])\n    ^^^^\nNameError: name 'test' is not defined"
+  },
+  "HumanEval/69": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 48, in <module>\n    check(search)\n  File \"prog.py\", line 20, in check\n    assert candidate([5, 5, 5, 5, 1]) == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/70": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not lst:\n        return []\n    return [min(lst)] + strange_sort_list([x for x in lst if x != min(lst)]) + [max(lst)] + strange_sort_list([x for x in lst if x != max(lst)])\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(strange_sort_list)\n  File \"prog.py\", line 21, in check\n    assert candidate([1, 2, 3, 4]) == [1, 4, 2, 3]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/71": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if a + b > c and a + c > b and b + c > a:\n        s = (a + b + c) / 2\n        return round((s * (s - a) * (s - b) * (s - c)) ** 0.5, 2)\n    else:\n        return -1\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/72": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 36, in <module>\n    check(will_it_fly)\n  File \"prog.py\", line 26, in check\n    assert candidate([3, 2, 3], 9) is True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/73": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(arr) == 0:\n        return 0\n    if len(arr) == 1:\n        return 0\n    if len(arr) == 2:\n        return 0 if arr[0] == arr[1] else 1\n    if arr[0] == arr[-1]:\n        return smallest_change(arr[1:-1])\n    else:\n        return min(smallest_change(arr[1:]), smallest_change(arr[:-1])) + 1\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 39, in <module>\n    check(smallest_change)\n  File \"prog.py\", line 28, in check\n    assert candidate([1,2,3,5,4,7,9,6]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/74": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n\n# assert total_match([], []) == []\n# assert total_match(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']\n# assert total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']\n# assert total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']\n# assert total_match(['4'], ['1', '2', '3', '4', '5']) == ['4']\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 43, in <module>\n    check(total_match)\n  File \"prog.py\", line 29, in check\n    assert candidate([], []) == []\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/75": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    if a < 100:\n        return False\n    else:\n        for i in range(2, a):\n            if a % i == 0:\n                return False\n        return True\n\n#These \"asserts\" using only for self-checking and not necessary for auto-testing"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(is_multiply_prime)\n  File \"prog.py\", line 25, in check\n    assert candidate(30) == True\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/76": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if x == 1:\n        return True\n    if x < 1:\n        return False\n    if n == 1:\n        return False\n    if n == 0:\n        return False\n    if n == 2:\n        return x == 1\n    if n == 3:\n        return x == 1 or x == 2\n    if n == 4:\n        return x == 1 or x == 2 or x == 4\n    if n == 5:\n        return x == 1 or x == 2 or x == 4 or x == 5\n    if n == 6:\n        return x == 1 or x == 2 or x == 3 or x == 4 or x == 6\n    if n == 7:\n        return x == 1 or x == 2 or x == 3 or x == 4 or x == 6 or x == 7\n    if n == 8:\n        return x == 1 or x == 2 or x == 3 or x == 4 or x == 5 or x == 6 or x == 8\n    if n == 9:\n        return x == 1 or x == 2 or x == 3 or x == 4 or x == 5 or x == 6 or x == 7 or x == 8 or x == 9\n    if n == 10:\n        return x == 1 or x == 2 or x == 3 or x == 4 or x == 5 or x == 6 or x == 7 or x == 8 or x == 9 or x == 10\n    if n == 11:\n        return x == 1 or x == 2 or x =="
+   ],
+   "error": "ts\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 41\n    return x == 1 or x == 2 or x ==\n                                   ^\nSyntaxError: invalid syntax"
+  },
+  "HumanEval/77": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return a >= 0 and int(a**(1/3))**3 == a\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(iscube)\n  File \"prog.py\", line 23, in check\n    assert candidate(-1) == True, \"Third test error: \" + str(candidate(-1))\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Third test error: False"
+  },
+  "HumanEval/78": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([1 for c in num if c in '2357BD'])\n\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/79": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement this function\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(decimal_to_binary)\n  File \"prog.py\", line 22, in check\n    assert candidate(0) == \"db0db\"\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/80": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(s) < 3:\n        return False\n    for i in range(len(s) - 2):\n        if s[i] == s[i + 1] or s[i] == s[i + 2] or s[i + 1] == s[i + 2]:\n            return False\n    return True\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/81": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    letter_grades = []\n    for grade in grades:\n        if grade >= 4.0:\n            letter_grades.append('A+')\n        elif grade > 3.7:\n            letter_grades.append('A')\n        elif grade > 3.3:\n            letter_grades.append('A-')\n        elif grade > 3.0:\n            letter_grades.append('B+')\n        elif grade > 2.7:\n            letter_grades.append('B')\n        elif grade > 2.3:\n            letter_grades.append('B-')\n        elif grade > 2.0:\n            letter_grades.append('C+')\n        elif grade > 1.7:\n            letter_grades.append('C')\n        elif grade > 1.3:\n            letter_grades.append('C-')\n        elif grade > 1.0:\n            letter_grades.append('D+')\n        elif grade > 0.7:\n            letter_grades.append('D')\n        elif grade > 0.0:\n            letter_grades.append('D-')\n        else:\n            letter_grades.append('E')\n    return letter_grades\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/82": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(string) == 1:\n        return False\n    for i in range(2, len(string)):\n        if len(string) % i == 0:\n            return False\n    return True\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(prime_length)\n  File \"prog.py\", line 30, in check\n    assert candidate('') == False\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/83": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return 1\n    if n == 2:\n        return 1\n    return 2 * starts_one_ends(n - 1) - starts_one_ends(n - 2)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 27, in <module>\n    check(starts_one_ends)\n  File \"prog.py\", line 19, in check\n    assert candidate(2) == 18\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/84": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(solve)\n  File \"prog.py\", line 24, in check\n    assert candidate(1000) == \"1\", \"Error\"\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Error"
+  },
+  "HumanEval/85": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([x for i, x in enumerate(lst) if i % 2 == 0 and x % 2 == 0])\n\n# test"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 24, in <module>\n    check(add)\n  File \"prog.py\", line 17, in check\n    assert candidate([4, 88]) == 88\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/86": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(anti_shuffle)\n  File \"prog.py\", line 23, in check\n    assert candidate('Hi') == 'Hi'\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/87": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not lst:\n        return []\n    return sorted([(i, j) for i, row in enumerate(lst) for j, x in enumerate(row) if x == x], key=lambda x: (x[0], -x[1]))\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 60, in <module>\n    check(get_row)\n  File \"prog.py\", line 31, in check\n    assert candidate([\n           ^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/88": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(array) == 0:\n        return array\n    if len(array) == 1:\n        return array\n    if len(array) == 2:\n        if (array[0] + array[1]) % 2 == 0:\n            return array[::-1]\n        else:\n            return array\n    if len(array) > 2:\n        if (array[0] + array[len(array) - 1]) % 2 == 0:\n            return sorted(array)\n        else:\n            return sorted(array, reverse=True)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 48, in <module>\n    check(sort_array)\n  File \"prog.py\", line 39, in check\n    assert candidate([2, 4, 3, 0, 1, 5]) == [0, 1, 2, 3, 4, 5], \"Error\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Error"
+  },
+  "HumanEval/89": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(encrypt)\n  File \"prog.py\", line 20, in check\n    assert candidate('hi') == 'lm', \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/90": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(lst) < 2:\n        return None\n    else:\n        return sorted(lst)[1]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(next_smallest)\n  File \"prog.py\", line 25, in check\n    assert candidate([1, 1]) == None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/91": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here!\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(is_bored)\n  File \"prog.py\", line 21, in check\n    assert candidate(\"Hello world\") == 0, \"Test 1\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 1"
+  },
+  "HumanEval/92": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z == x)\n\n# def any_int(x, y, z):\n#     return (x + y == z or x + z == y or y + z"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 75, in <module>\n    check(any_int)\n  File \"prog.py\", line 62, in check\n    assert candidate(2, 3, 1)==True, \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/93": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vowels = ['a', 'e', 'i', 'o', 'u']\n    message = message.lower()\n    encoded = ''\n    for letter in message:\n        if letter in vowels:\n            encoded += chr(ord(letter) + 2)\n        elif letter == letter.upper():\n            encoded += chr(ord(letter) - 32)\n        else:\n            encoded += letter\n    return encoded\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 40, in <module>\n    check(encode)\n  File \"prog.py\", line 33, in check\n    assert candidate('Mudasir') == 'mWDCSKR', \"This prints if this assert fails 2 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 2 (good for debugging!)"
+  },
+  "HumanEval/94": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "ll last):\n  File \"prog.py\", line 43, in <module>\n    check(skjkasdkd)\n  File \"prog.py\", line 22, in check\n    assert candidate([0,3,2,1,3,5,7,4,5,5,5,2,181,32,4,32,3,2,32,324,4,3]) == 10, \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/95": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not dict:\n        return False\n    keys = list(dict.keys())\n    if all([isinstance(key, str) for key in keys]):\n        if all([key.islower() for key in keys]):\n            return True\n        elif all([key.isupper() for key in keys]):\n            return True\n    return False\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/96": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n < 2:\n        return []\n    primes = []\n    for i in range(2, n):\n        if is_prime(i):\n            primes.append(i)\n    return primes\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(count_up_to)\n  File \"prog.py\", line 24, in check\n    assert candidate(5) == [2,3]\n           ^^^^^^^^^^^^\n  File \"prog.py\", line 17, in count_up_to\n    if is_prime(i):\n       ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "HumanEval/97": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here!\n    return a % 10 * b % 10\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(multiply)\n  File \"prog.py\", line 20, in check\n    assert candidate(148, 412) == 16, \"First test error: \" + str(candidate(148, 412))\n    ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: First test error: 6"
+  },
+  "HumanEval/98": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize count\n    count = 0\n    # Iterate over the string\n    for i in range(1, len(s), 2):\n        # Check if the character is an uppercase vowel\n        if s[i] in 'AEIOU':\n            # Increment count\n            count += 1\n    # Return the count\n    return count\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 37, in <module>\n    check(count_upper)\n  File \"prog.py\", line 26, in check\n    assert candidate('aBCdEf')  == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/99": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if value == \"\":\n        return None\n    value = float(value)\n    if value > 0:\n        return int(value + 0.5)\n    else:\n        return int(value - 0.5)\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/100": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return [1]\n    else:\n        return [n] + make_a_pile(n+1)\n"
+   ],
+   "error": "ne 19, in make_a_pile\n    return [n] + make_a_pile(n+1)\n                 ^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19, in make_a_pile\n    return [n] + make_a_pile(n+1)\n                 ^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 19, in make_a_pile\n    return [n] + make_a_pile(n+1)\n                 ^^^^^^^^^^^^^^^^\n  [Previous line repeated 993 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "HumanEval/101": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here!\n    pass\n\n# These are the tests we use to determine if your solution is correct.\n# You should only modify the parts of the code where you suspect it is failing."
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(words_string)\n  File \"prog.py\", line 22, in check\n    assert candidate(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/102": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Insert your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(choose_num)\n  File \"prog.py\", line 18, in check\n    assert candidate(12, 15) == 14\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/103": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n > m:\n        return -1\n    else:\n        return bin(round((m - n + 1) / 2))\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 39, in <module>\n    check(rounded_avg)\n  File \"prog.py\", line 23, in check\n    assert candidate(1, 5) == \"0b11\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/104": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def has_even_digit(x):\n        \"\"\"Given a positive integer x. return True if x has any even digit.\n        \"\"\"\n        for digit in str(x):\n            if int(digit) % 2 == 0:\n                return True\n        return False\n\n    return sorted([x for x in x if not has_even_digit(x)])\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/105": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    if len(arr) == 0:\n        return []\n    arr = sorted(arr)\n    arr = arr[::-1]\n    arr = [str(x) for x in arr]\n    arr = [x for x in arr if x.isdigit()]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x) in range(1,10)]\n    arr = [x for x in arr if int(x)"
+   ],
+   "error": "lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 46\n    arr = [x for x in arr if int(x)\n          ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/106": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # write your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 23, in <module>\n    check(f)\n  File \"prog.py\", line 18, in check\n    assert candidate(5) == [1, 2, 6, 24, 15]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/107": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Write your code here.\n    pass\n\n\n# @include"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 46, in <module>\n    check(even_odd_palindrome)\n  File \"prog.py\", line 35, in check\n    assert candidate(123) == (8, 13)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/108": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not arr:\n        return 0\n    else:\n        return 1 + count_nums([x for x in arr if x < 0]) + count_nums([x for x in arr if x >= 0])\n"
+   ],
+   "error": "([x for x in arr if x < 0]) + count_nums([x for x in arr if x >= 0])\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15, in count_nums\n    return 1 + count_nums([x for x in arr if x < 0]) + count_nums([x for x in arr if x >= 0])\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 993 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "HumanEval/109": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(arr) == 0:\n        return True\n    else:\n        for i in range(len(arr)-1):\n            if arr[i] > arr[i+1]:\n                return False\n        return True\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 48, in <module>\n    check(move_one_ball)\n  File \"prog.py\", line 41, in check\n    assert candidate([3, 4, 5, 1, 2])==True, \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/110": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here!\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(exchange)\n  File \"prog.py\", line 23, in check\n    assert candidate([1, 2, 3, 4], [1, 2, 3, 4]) == \"YES\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/111": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(histogram)\n  File \"prog.py\", line 22, in check\n    assert candidate('a b b a') == {'a':2,'b': 2}, \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/112": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    pass\n\n# Test your code"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(reverse_delete)\n  File \"prog.py\", line 21, in check\n    assert candidate(\"abcde\",\"ae\") == ('bcd',False)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/113": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    \"*** YOUR CODE HERE ***\"\n    return [str(len([i for i in lst[i] if int(i) % 2 == 1])) for i in range(len(lst))]\n\n# Q6"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(odd_count)\n  File \"prog.py\", line 23, in check\n    assert candidate(['1234567']) == [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"], \"Test 1\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 1"
+  },
+  "HumanEval/114": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(nums) == 0:\n        return 0\n    if len(nums) == 1:\n        return nums[0]\n    min_sum = float('inf')\n    current_sum = 0\n    for num in nums:\n        current_sum += num\n        if current_sum < min_sum:\n            min_sum = current_sum\n        if current_sum > 0:\n            current_sum = 0\n    return min_sum\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/115": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    ### HELPERS\n    def _get_water_units(grid):\n        return sum([sum(row) for row in grid])\n\n    def _get_buckets(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets_to_fill_without_water(grid, capacity):\n        return _get_water_units(grid) % capacity\n\n    def _get_buckets_to_fill_with_water(grid, capacity):\n        return _get_water_units(grid) // capacity\n\n    def _get_buckets"
+   ],
+   "error": "st):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 86\n    def _get_buckets\n                    ^\nSyntaxError: expected '('"
+  },
+  "HumanEval/116": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sorted(arr, key=lambda x: (bin(x).count('1'), x))\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/117": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n\n# Check your solutions"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 34, in <module>\n    check(select_words)\n  File \"prog.py\", line 23, in check\n    assert candidate(\"Mary had a little lamb\", 4) == [\"little\"], \"First test error: \" + str(candidate(\"Mary had a little lamb\", 4))\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: First test error: None"
+  },
+  "HumanEval/118": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    vowels = \"aeiou\"\n    closest_vowel = \"\"\n    for i in range(len(word)-1):\n        if word[i] in vowels and word[i+1] not in vowels and word[i+1] != word[i]:\n            closest_vowel = word[i]\n    return closest_vowel\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 45, in <module>\n    check(get_closest_vowel)\n  File \"prog.py\", line 30, in check\n    assert candidate(\"easy\") == \"\"\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/119": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 40, in <module>\n    check(match_parens)\n  File \"prog.py\", line 24, in check\n    assert candidate(['()(', ')']) == 'Yes'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/120": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if k == 0:\n        return []\n    if k == len(arr):\n        return arr\n    if k > len(arr):\n        return arr\n\n    # Your code here\n    return arr\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 56, in <module>\n    check(maximum)\n  File \"prog.py\", line 42, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/121": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([x for i, x in enumerate(lst) if i % 2 and x % 2])\n\n#These \"asserts\" using only for self-checking and not necessary for auto-testing"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(solution)\n  File \"prog.py\", line 19, in check\n    assert candidate([5, 8, 7, 1])    == 12\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/122": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # WRITE CODE HERE\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(add_elements)\n  File \"prog.py\", line 23, in check\n    assert candidate([1,-2,-3,41,57,76,87,88,99], 3) == -4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/123": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n < 1:\n        raise ValueError('n must be a positive integer')\n    if n == 1:\n        return [1]\n    if n % 2 == 0:\n        return get_odd_collatz(n // 2) + [n]\n    else:\n        return get_odd_collatz(3 * n + 1) + [n]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 39, in <module>\n    check(get_odd_collatz)\n  File \"prog.py\", line 32, in check\n    assert candidate(14) == [1, 5, 7, 11, 13, 17]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/124": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not date:\n        return False\n    try:\n        month, day, year = map(int, date.split('-'))\n        if month < 1 or month > 12:\n            return False\n        if month in [1, 3, 5, 7, 8, 10, 12]:\n            if day < 1 or day > 31:\n                return False\n        elif month in [4, 6, 9, 11]:\n            if day < 1 or day > 30:\n                return False\n        elif month == 2:\n            if day < 1 or day > 29:\n                return False\n        return True\n    except ValueError:\n        return False\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/125": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if ' ' in txt:\n        return txt.split()\n    elif ',' in txt:\n        return txt.split(',')\n    else:\n        return sum([1 for i in txt if i.islower() and ord(i) % 2])\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(split_words)\n  File \"prog.py\", line 28, in check\n    assert candidate(\"aaabb\") == 2\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/126": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return False\n\n# Now, let's test your function!\n# If your function passes the above tests, you'll pass the final test."
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 43, in <module>\n    check(is_sorted)\n  File \"prog.py\", line 27, in check\n    assert candidate([5]) == True\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/127": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(intersection)\n  File \"prog.py\", line 30, in check\n    assert candidate((1, 2), (2, 3)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/128": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not arr:\n        return None\n    sign = 1\n    for i in arr:\n        if i == 0:\n            return 0\n        sign *= i\n    return sum([abs(i) for i in arr]) * sign\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 40, in <module>\n    check(prod_signs)\n  File \"prog.py\", line 28, in check\n    assert candidate([1, 2, 2, -4]) == -9\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/129": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 54, in <module>\n    check(minPath)\n  File \"prog.py\", line 40, in check\n    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3) == [1, 2, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/130": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return []\n    if n == 1:\n        return [1]\n    if n == 2:\n        return [1, 3]\n    if n == 3:\n        return [1, 3, 2]\n    if n == 4:\n        return [1, 3, 2, 8]\n    if n == 5:\n        return [1, 3, 2, 8, 14]\n    if n == 6:\n        return [1, 3, 2, 8, 14, 26]\n    if n == 7:\n        return [1, 3, 2, 8, 14, 26, 50]\n    if n == 8:\n        return [1, 3, 2, 8, 14, 26, 50, 98]\n    if n == 9:\n        return [1, 3, 2, 8, 14, 26, 50, 98, 170]\n    if n == 10:\n        return [1, 3, 2, 8, 14, 26, 50, 98, 170, 314]\n    if n == 11:\n        return [1, 3, 2, 8, 14, 26, 50, 98, 170, 314, 578]\n    if n == 12:\n        return [1, 3, 2, 8, 14, 26, 50, 98, 17"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 44\n    return [1, 3, 2, 8, 14, 26, 50, 98, 17\n           ^\nSyntaxError: '[' was never closed"
+  },
+  "HumanEval/131": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([int(d) for d in str(n) if int(d) % 2 == 1])\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 26, in <module>\n    check(digits)\n  File \"prog.py\", line 19, in check\n    assert candidate(5014) == 5\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/132": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(string) == 0:\n        return True\n    if len(string) == 1:\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return False\n    if string[0] == '[' and string[-1] == ']':\n        return True\n    if string[0] == '[' and string[-1] == '[':\n        return"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 77, in <module>\n    check(is_nested)\n  File \"prog.py\", line 61, in check\n    assert candidate('[]]]]]]][[[[[]') == False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/133": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([int(math.ceil(x*x)) for x in lst])\n"
+   ],
+   "error": "og.py\", line 39, in <module>\n    check(sum_squares)\n  File \"prog.py\", line 22, in check\n    assert candidate([1,2,3])==14, \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 16, in sum_squares\n    return sum([int(math.ceil(x*x)) for x in lst])\n                    ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "HumanEval/134": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n\n# Check\ncheck_if_last_char_is_a_letter(\"apple pie\")\ncheck_if_last_char_is_a_letter(\"apple pi e\")\ncheck_if_last_char_is_a_letter(\"apple pi e \")\ncheck_if_last_char_is_a_letter(\"\")\n\n# --------------------------------------------------"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 43, in <module>\n    check(check_if_last_char_is_a_letter)\n  File \"prog.py\", line 29, in check\n    assert candidate(\"apple\") == False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/135": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    for i in range(1, len(arr)):\n        if arr[i] < arr[i-1]:\n            return i-1\n    return -1\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(can_arrange)\n  File \"prog.py\", line 21, in check\n    assert candidate([1,2,4,3,5])==3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/136": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(lst) == 0:\n        return (None, None)\n    else:\n        neg = []\n        pos = []\n        for i in lst:\n            if i < 0:\n                neg.append(i)\n            else:\n                pos.append(i)\n        if len(neg) == 0:\n            a = None\n        else:\n            a = max(neg)\n        if len(pos) == 0:\n            b = None\n        else:\n            b = min(pos)\n        return (a, b)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 53, in <module>\n    check(largest_smallest_integers)\n  File \"prog.py\", line 39, in check\n    assert candidate([2, 4, 1, 3, 5, 7, 0]) == (None, 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/137": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if type(a) == str:\n        a = float(a.replace(',', '.'))\n    if type(b) == str:\n        b = float(b.replace(',', '.'))\n    if a == b:\n        return None\n    if a > b:\n        return a\n    return b\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 41, in <module>\n    check(compare_one)\n  File \"prog.py\", line 33, in check\n    assert candidate(1, \"2,3\") == \"2,3\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/138": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n % 2 == 1:\n        return False\n    if n == 0:\n        return True\n    if n == 2:\n        return False\n    if n == 4:\n        return True\n    if n == 6:\n        return False\n    if n == 8:\n        return True\n    if n == 10:\n        return False\n    if n == 12:\n        return True\n    if n == 14:\n        return False\n    if n == 16:\n        return True\n    if n == 18:\n        return False\n    if n == 20:\n        return True\n    if n == 22:\n        return False\n    if n == 24:\n        return True\n    if n == 26:\n        return False\n    if n == 28:\n        return True\n    if n == 30:\n        return False\n    if n == 32:\n        return True\n    if n == 34:\n        return False\n    if n == 36:\n        return True\n    if n == 38:\n        return False\n    if n == 40:\n        return True\n    if n == 42:\n        return False\n    if n == 44:\n        return True\n    if n == 46:\n        return False\n    if n == 48:\n        return True\n    if n == 50:\n        return False\n    if n == 52:\n        return True\n    if n == 54:\n        return False\n    if n == 56:\n        return True\n    if n == 58:\n        return False\n    if n == 60:\n        return True\n    if n"
+   ],
+   "error": "ack (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 73\n    if n\n        ^\nSyntaxError: expected ':'"
+  },
+  "HumanEval/139": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    else:\n        return n * special_factorial(n-1)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 30, in <module>\n    check(special_factorial)\n  File \"prog.py\", line 23, in check\n    assert candidate(4) == 288, \"Test 4\"\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 4"
+  },
+  "HumanEval/140": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 29, in <module>\n    check(fix_spaces)\n  File \"prog.py\", line 21, in check\n    assert candidate(\"Example\") == \"Example\", \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/141": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if file_name.count('0') > 3 or file_name.count('1') > 3 or file_name.count('2') > 3 or file_name.count('3') > 3 or file_name.count('4') > 3 or file_name.count('5') > 3 or file_name.count('6') > 3 or file_name.count('7') > 3 or file_name.count('8') > 3 or file_name.count('9') > 3:\n        return 'No'\n    if file_name.count('.') != 1:\n        return 'No'\n    if file_name[0].isalpha() == False:\n        return 'No'\n    if file_name.split('.')[1] != 'txt' and file_name.split('.')[1] != 'exe' and file_name.split('.')[1] != 'dll':\n        return 'No'\n    return 'Yes'\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 61, in <module>\n    check(file_name_check)\n  File \"prog.py\", line 35, in check\n    assert candidate('His12FILE94.exe') == 'No'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/142": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    sum = 0\n    for i in range(len(lst)):\n        if i % 3 == 0:\n            sum += lst[i] ** 2\n        elif i % 4 == 0 and i % 3 != 0:\n            sum += lst[i] ** 3\n    return sum\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 44, in <module>\n    check(sum_squares)\n  File \"prog.py\", line 29, in check\n    assert candidate([1,2,3]) == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/143": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 40, in <module>\n    check(words_in_sentence)\n  File \"prog.py\", line 30, in check\n    assert candidate(\"This is a test\") == \"is\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/144": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    x = x.split('/')\n    n = n.split('/')\n    x = [int(x[0]), int(x[1])]\n    n = [int(n[0]), int(n[1])]\n    if x[0] * n[1] == x[1] * n[0]:\n        return True\n    else:\n        return False\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 45, in <module>\n    check(simplify)\n  File \"prog.py\", line 28, in check\n    assert candidate(\"1/5\", \"5/1\") == True, 'test1'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: test1"
+  },
+  "HumanEval/145": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: your code here\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 31, in <module>\n    check(order_by_points)\n  File \"prog.py\", line 21, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/146": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for num in nums:\n        if num > 10 and int(str(num)[0]) % 2 != 0 and int(str(num)[-1]) % 2 != 0:\n            count += 1\n    return count\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/147": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 26, in <module>\n    check(get_max_triples)\n  File \"prog.py\", line 21, in check\n    assert candidate(5) == 1\n           ^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/148": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    planets = ['Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune']\n    if planet1 not in planets or planet2 not in planets:\n        return ()\n    else:\n        planets.remove(planet1)\n        planets.remove(planet2)\n        planets.append(planet1)\n        planets.append(planet2)\n        planets.sort()\n        return tuple(planets)\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 44, in <module>\n    check(bf)\n  File \"prog.py\", line 33, in check\n    assert candidate(\"Jupiter\", \"Neptune\") == (\"Saturn\", \"Uranus\"), \"First test error: \" + str(len(candidate(\"Jupiter\", \"Neptune\")))\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: First test error: 8"
+  },
+  "HumanEval/149": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here!\n    pass\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(sorted_list_sum)\n  File \"prog.py\", line 25, in check\n    assert candidate([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/150": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Insert your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(x_or_y)\n  File \"prog.py\", line 18, in check\n    assert candidate(7, 34, 12) == 34\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/151": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum([x**2 for x in lst if x%2 and x>0])\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 33, in <module>\n    check(double_the_difference)\n  File \"prog.py\", line 22, in check\n    assert candidate([0.1, 0.2, 0.3]) == 0 , \"This prints if this assert fails 3 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 3 (good for debugging!)"
+  },
+  "HumanEval/152": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(compare)\n  File \"prog.py\", line 24, in check\n    assert candidate([1,2,3,4,5,1],[1,2,3,4,2,-2])==[0,0,0,0,3,3], \"This prints if this assert fails 1 (good for debugging!)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: This prints if this assert fails 1 (good for debugging!)"
+  },
+  "HumanEval/153": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 38, in <module>\n    check(Strongest_Extension)\n  File \"prog.py\", line 26, in check\n    assert candidate('Watashi', ['tEN', 'niNE', 'eIGHt8OKe']) == 'Watashi.eIGHt8OKe'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/154": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(a) < len(b):\n        return False\n    b = b + b\n    for i in range(len(b)):\n        if b[i] == a[0]:\n            if b[i:i+len(b)-1] in a:\n                return True\n    return False\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 36, in <module>\n    check(cycpattern_check)\n  File \"prog.py\", line 30, in check\n    assert  candidate(\"yello\",\"ell\") == True , \"test #1\"\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: test #1"
+  },
+  "HumanEval/155": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    even = 0\n    odd = 0\n    for i in str(num):\n        if int(i) % 2 == 0:\n            even += 1\n        else:\n            odd += 1\n    return (even, odd)\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 36, in <module>\n    check(even_odd_count)\n  File \"prog.py\", line 24, in check\n    assert candidate(-78) == (1, 1)\n           ^^^^^^^^^^^^^^\n  File \"prog.py\", line 12, in even_odd_count\n    if int(i) % 2 == 0:\n       ^^^^^^\nValueError: invalid literal for int() with base 10: '-'"
+  },
+  "HumanEval/156": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    roman_numerals = {\n        1000: 'm',\n        900: 'cm',\n        500: 'd',\n        400: 'cd',\n        100: 'c',\n        90: 'xc',\n        50: 'l',\n        40: 'xl',\n        10: 'x',\n        9: 'ix',\n        5: 'v',\n        4: 'iv',\n        1: 'i'\n    }\n    result = ''\n    for value, numeral in sorted(roman_numerals.items(), reverse=True):\n        while number >= value:\n            result += numeral\n            number -= value\n    return result\n"
+   ],
+   "error": ""
+  },
+  "HumanEval/157": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return a**2 + b**2 == c**2\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 32, in <module>\n    check(right_angle_triangle)\n  File \"prog.py\", line 20, in check\n    assert candidate(10, 6, 8) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "HumanEval/158": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    max_word = \"\"\n    for word in words:\n        if len(word) > len(max_word):\n            max_word = word\n    return max_word\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 35, in <module>\n    check(find_max)\n  File \"prog.py\", line 23, in check\n    assert (candidate([\"name\", \"enam\", \"game\"]) == \"enam\"), 't2'\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: t2"
+  },
+  "HumanEval/159": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code goes here...\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 49, in <module>\n    check(eat)\n  File \"prog.py\", line 39, in check\n    assert candidate(5, 6, 10) == [11, 4], \"Error\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Error"
+  },
+  "HumanEval/160": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Check if the operator list is empty\n    if len(operator) == 0:\n        return 0\n\n    # Check if the operand list is empty\n    if len(operand) == 0:\n        return 0\n\n    # Check if the operator list is not empty\n    if len(operator) != 0:\n        # Check if the operand list is not empty\n        if len(operand) != 0:\n            # Check if the operator list is not empty\n            if len(operator) != 0:\n                # Check if the operand list is not empty\n                if len(operand) != 0:\n                    # Check if the operator list is not empty\n                    if len(operator) != 0:\n                        # Check if the operand list is not empty\n                        if len(operand) != 0:\n                            # Check if the operator list is not empty\n                            if len(operator) != 0:\n                                # Check if the operand list is not empty\n                                if len(operand) != 0:\n                                    # Check if the operator list is not empty\n                                    if len(operator) != 0:\n                                        # Check if the operand list is not empty\n                                        if len(operand) != 0:\n                                            # Check if the operator list is not empty\n                                            if len(operator) != 0:\n                                                # Check if the operand list is not empty\n                                                if len(operand) != 0:\n                                                    # Check if the operator list is not empty\n                                                    if len(operator) != 0:\n                                                        # Check if the operand list is not empty\n                                                        if len(operand) != 0:\n                                                            # Check if the operator list is not empty\n                                                            if len(operator) != 0:\n                                                                # Check if the operand list is not empty\n                                                                if len(operand) != 0:\n                                                                    # Check if the operator list"
+   ],
+   "error": "\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 70\n    def check(candidate):\nIndentationError: expected an indented block after 'if' statement on line 66"
+  },
+  "HumanEval/161": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not s:\n        return \"\"\n    if not any(c.isalpha() for c in s):\n        return s[::-1]\n    return ''.join(c.swapcase() if c.isalpha() else c for c in s)\n\n# These \"asserts\" using only for self-checking and not necessary for auto-testing"
+   ],
+   "error": ""
+  },
+  "HumanEval/162": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if not text:\n        return None\n    return hashlib.md5(text.encode('utf-8')).hexdigest()\n"
+   ],
+   "error": " \"prog.py\", line 25, in <module>\n    check(string_to_md5)\n  File \"prog.py\", line 17, in check\n    assert candidate('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in string_to_md5\n    return hashlib.md5(text.encode('utf-8')).hexdigest()\n           ^^^^^^^\nNameError: name 'hashlib' is not defined. Did you forget to import 'hashlib'"
+  },
+  "HumanEval/163": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Your code here\n    pass\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 27, in <module>\n    check(generate_integers)\n  File \"prog.py\", line 19, in check\n    assert candidate(2, 10) == [2, 4, 6, 8], \"Test 1\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 1"
+  }
+ },
+ "n_no_visible_test": 27,
+ "batch_size": 8,
+ "wall_seconds": 169.01532459259033,
+ "timing": {
+  "generate_s": 167.6086826324463,
+  "sandbox_s": 1.4056415557861328,
+  "n_generations": 164,
+  "n_sandbox_runs": 164
+ },
+ "quant_bits": 4,
+ "quant_backend": "bnb",
+ "simulated_memory": false,
+ "limit": null,
+ "model_source": "lab.model"
+}

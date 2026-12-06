@@ -1,0 +1,6 @@
+{
+ "lr_scale": 0.5,
+ "first_diverged": "E_seed0",
+ "reason": "running loss 2.0747 > 2.0 x step-200 value 1.0341 at step 338",
+ "steps": 338
+}

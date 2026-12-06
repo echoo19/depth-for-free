@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.4166666666666667,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    str1 = str1.lower()\n    seen = set()\n    for char in str1:\n        if char in seen:\n            return char\n        seen.add(char)\n    return None"
+   ],
+   "error": ""
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return [1]\n    if n == 2:\n        return [1, 2]\n    if n == 3:\n        return [1, 2, 3]\n    if n == 4:\n        return [1, 2, 3, 5]\n    if n == 5:\n        return [1, 2, 3, 5, 7]\n    if n == 6:\n        return [1, 2, 3, 5, 7, 11]\n    if n == 7:\n        return [1, 2, 3, 5, 7, 11, 13]\n    if n == 8:\n        return [1, 2, 3, 5, 7, 11, 13, 17]\n    if n == 9:\n        return [1, 2, 3, 5, 7, 11, 13, 17, 19]\n    if n == 10:\n        return [1, 2, 3, 5, 7, 11, 13, 17, 19, 23]\n    if n == 11:\n        return [1, 2, 3, 5, 7, 11, 13, 17, 19, 23, 29]\n    if n == 12:\n        return [1, 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]\n    if n == 13:\n        return ["
+   ],
+   "error": "t call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 32\n    return [\n           ^\nSyntaxError: '[' was never closed"
+  },
+  "MBPP/604": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    s = s.split()\n    s = s[::-1]\n    return \" \".join(s)"
+   ],
+   "error": ""
+  },
+  "MBPP/605": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if num == 1:\n        return False\n    for i in range(2, num):\n        if num % i == 0:\n        return False\n    return True\n"
+   ],
+   "error": "epth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return False\n    ^^^^^^\nIndentationError: expected an indented block after 'if' statement on line 10"
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return degree * pi / 180\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert radian_degree(90)==1.5707963267948966\n           ^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in radian_degree\n    return degree * pi / 180\n                    ^^\nNameError: name 'pi' is not defined"
+  },
+  "MBPP/607": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    start_index = -1\n    end_index = -1\n\n    for i in range(len(text)):\n        if pattern in text[i:i+len(pattern)]:\n            start_index = i\n            end_index = i + len(pattern)\n            return pattern, start_index, end_index\n\n    return None, -1, -1"
+   ],
+   "error": ""
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    if n == 1:\n        return 1\n    return sum([bell_Number(n-1) for i in range(n)])"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert bell_Number(3) == 5\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    list1.remove(list1[L])\n    return list1"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert remove_kth_element([1,1,2,3,4,4,5,1],3)==[1, 1, 3, 4, 4, 5, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/611": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    max = test_list[0][N]\n    for i in test_list:\n        if i[N] > max:\n            max = i[N]\n    return max\n\n\ntest_list = [[5, 6, 7], [1, 3, 5], [8, 9, 19]]"
+   ],
+   "error": ""
+  },
+  "MBPP/612": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [lst[i] for i in range(len(lst))]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/614": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    sum = 0\n    for i in test_list:\n        sum += sum(i)\n    return sum"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9, in cummulative_sum\n    sum += sum(i)\n           ^^^^^^\nTypeError: 'int' object is not callable"
+  },
+  "MBPP/615": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(nums) / len(nums) for nums in nums]\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert average_tuple(((10, 10, 10, 12), (30, 45, 56, 45), (81, 80, 39, 32), (1, 2, 3, 4)))==[30.5, 34.25, 27.0, 23.25]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/616": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i in range(len(test_tup1)):\n        result.append(test_tup1[i] % test_tup2[i])\n    return tuple(result)"
+   ],
+   "error": ""
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if d==0:\n        return 0\n    if d==1:\n        return 1\n    if d==2:\n        return 2\n    if d==3:\n        return 2\n    if d==4:\n        return 2\n    if d==5:\n        return 2\n    if d==6:\n        return 2\n    if d==7:\n        return 2\n    if d==8:\n        return 2\n    if d==9:\n        return 2\n    if d==10:\n        return 2\n    if d==11:\n        return 2\n    if d==12:\n        return 2\n    if d==13:\n        return 2\n    if d==14:\n        return 2\n    if d==15:\n        return 2\n    if d==16:\n        return 2\n    if d==17:\n        return 2\n    if d==18:\n        return 2\n    if d==19:\n        return 2\n    if d==20:\n        return 2\n    if d==21:\n        return 2\n    if d==22:\n        return 2\n    if d==23:\n        return 2\n    if d==24:\n        return 2\n    if d==25:\n        return 2\n    if d==26:\n        return 2\n    if d==27:\n        return 2\n    if d==28:\n        return 2\n    if d==29:\n        return 2\n    if d==30:\n        return 2\n    if d==31:\n        return 2\n    if d==32:\n        return "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 75, in <module>\n    assert min_Jumps((3,4),11)==3.5\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/618": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [nums1[i] / nums2[i] for i in range(len(nums1))]\n"
+   ],
+   "error": ""
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for char in test_str:\n    if char.isdigit():\n        result.append(char)\n    else:\n        result.append(char)\n    return ''.join(result)\n"
+   ],
+   "error": "pth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    if char.isdigit():\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 8"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(a) == 1:\n        return 1\n    if len(a) == 2:\n        return 1\n    if len(a) == 3:\n        return 1\n    if len(a) == 4:\n        return 1\n    if len(a) == 5:\n        return 1\n    if len(a) == 6:\n        return 1\n    if len(a) == 7:\n        return 1\n    if len(a) == 8:\n        return 1\n    if len(a) == 9:\n        return 1\n    if len(a) == 10:\n        return 1\n    if len(a) == 11:\n        return 1\n    if len(a) == 12:\n        return 1\n    if len(a) == 13:\n        return 1\n    if len(a) == 14:\n        return 1\n    if len(a) == 15:\n        return 1\n    if len(a) == 16:\n        return 1\n    if len(a) == 17:\n        return 1\n    if len(a) == 18:\n        return 1\n    if len(a) == 19:\n        return 1\n    if len(a) == 20:\n        return 1\n    if len(a) == 21:\n        return 1\n    if len(a) == 22:\n        return 1\n    if len(a) == 23:\n        return 1\n    if len(a) == 24:\n        return 1\n    if len(a) == 25:\n        return 1\n    if len(a) == 26:\n        return 1\n    if len"
+   ],
+   "error": "(most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 59\n    if len\n          ^\nSyntaxError: expected ':'"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n % 2 == 0:\n        return (arr1[n // 2] + arr1[n // 2 - 1]) / 2\n    else:\n        return arr1[n // 2]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert get_median([1, 12, 15, 26, 38], [2, 13, 17, 30, 45], 5) == 16.0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/623": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [num ** n for num in nums]\n"
+   ],
+   "error": ""
+  },
+  "MBPP/624": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.upper()"
+   ],
+   "error": ""
+  },
+  "MBPP/625": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    newList[0], newList[-1] = newList[-1], newList[0]\n    return newList\n"
+   ],
+   "error": ""
+  },
+  "MBPP/626": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if r < 0:\n        return None\n    return r**2\n"
+   ],
+   "error": ""
+  },
+  "MBPP/627": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if end is None:\n        end = len(array)\n    if end == 0:\n        return 1\n    if array[0] != 0:\n        return 0\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return array[-1] + 1\n        else:\n            return array[-1] + 1\n    if array[0] == 0:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if array[0] == 1:\n        if array[-1] == len(array) - 1:\n            return 1\n        else:\n            return 1\n    if"
+   ],
+   "error": "eback (most recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 58\n    if\n      ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/628": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize a variable to store the modified string\n    modified_string = \"\"\n\n    # Iterate through each character in the string\n    for char in string:\n        if char == \" \":\n            modified_string += \"%20\"\n        else:\n            modified_string += char\n\n    return modified_string"
+   ],
+   "error": ""
+  },
+  "MBPP/629": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [i for i in list if i%2==0]"
+   ],
+   "error": ""
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [tuple([x, y]) for x, y in test_tup]"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert get_coordinates((3, 4)) == [[2, 3], [2, 4], [2, 5], [3, 3], [3, 4], [3, 5], [4, 3], [4, 4], [4, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in get_coordinates\n    return [tuple([x, y]) for x, y in test_tup]\n                              ^^^^\nTypeError: cannot unpack non-iterable int object"
+  },
+  "MBPP/631": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty string to store the modified text\n    modified_text = \"\"\n\n    # Iterate over each character in the text\n    for char in text:\n        # If the character is a space, replace it with an underscore\n        if char == \" \":\n            modified_text += \"_\"\n        # If the character is an underscore, replace it with a space\n        elif char == \"_\":\n            modified_text += \" \"\n        # If the character is not a space or an underscore, keep it as it is\n        else:\n            modified_text += char\n\n    return modified_text"
+   ],
+   "error": ""
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize a variable to keep track of the number of zeroes encountered\n    count = 0\n    # Initialize a variable to keep track of the index of the last non-zero element\n    index = 0\n    # Iterate through the list\n    for i in range(len(num_list)):\n        # If the element is zero, increment the count\n        if num_list[i] == 0:\n            count += 1\n        # If the element is non-zero, swap it with the element at the index\n        else:\n            num_list[i] = num_list[i]\n    # Return the updated list\n    return num_list"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 23, in <module>\n    assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/633": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    xor_sum = 0\n    for i in range(n):\n        for j in range(i+1, n):\n            xor_sum += arr[i] ^ arr[j]\n    return xor_sum"
+   ],
+   "error": ""
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # TODO: Implement this function\n    return iterable"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 11, in <module>\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if actual_cost > sale_amount:\n        return False\n    else:\n        return True"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert noprofit_noloss(2000,5000)==False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/638": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return round(13.12 + 0.12 + 84.27 * t - 116.8 * v + 0.23 * t * v)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert wind_chill(120,35)==40\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/639": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    names = []\n    for name in sample_names:\n        if name[0].islower():\n        # if the first letter of the name is lowercase, skip it\n        # and continue to the next name\n        # else, add the length of the name to the list\n        # of names\n        # return the sum of the lengths of the names\n        # in the list\n        # names = [len(name) for name in sample_names if name[0].islower()]\n        # return sum(names)\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return sum([len(name) for name in sample_names if name[0].islower()])\n        # return"
+   ],
+   "error": " in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 34\n    assert sample_nam(['sally', 'Dylan', 'rebecca', 'Diana', 'Joanne', 'keith'])==16\nIndentationError: expected an indented block after 'if' statement on line 9"
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty string to store the result\n    result = \"\"\n\n    # Iterate through each item in the list\n    for item in items:\n        # Check if the item is a string\n        if isinstance(item, str):\n            # Remove the parenthesis and what is in between them\n            item = item.replace(\"(\", \"\").replace(\")\", \"\")\n            # Append the result to the string\n            result += item\n\n    # Return the final result\n    return result"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 23, in <module>\n    assert remove_parenthesis([\"python (chrome)\"])==(\"python\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/641": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return 1\n    else:\n        return n * (3 * n - 1) + 1\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert is_nonagonal(10) == 325\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/643": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if text.startswith('z') or text.endswith('z'):\n        return False\n    return text.count('z') == 1\n"
+   ],
+   "error": ""
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # input_arr = input\n    # k = k\n    # reverse_arr = []\n    # for i in range(k):\n    #     reverse_arr.append(input_arr[k-i])\n    # for i in range(k, len(input_arr)):\n    #     reverse_arr.append(input_arr[i])\n    # return reverse_arr\n    # input_arr = input\n    # k = k\n    # reverse_arr = []\n    # for i in range(k):\n    #     reverse_arr.append(input_arr[k-i])\n    # reverse_arr = reverse_arr[::-1]\n    # for i in range(k, len(input_arr)):\n    #     reverse_arr.append(input_arr[i])\n    # return reverse_arr\n    # input_arr = input\n    # k = k\n    # reverse_arr = []\n    # for i in range(k):\n    #     reverse_arr.append(input_arr[k-i])\n    # reverse_arr = reverse_arr[::-1]\n    # reverse_arr = reverse_arr[::-1]\n    # for i in range(k, len(input_arr)):\n    #     reverse_arr.append(input_arr[i])\n    # return reverse_arr\n    # input_arr = input\n    # k = k\n    # reverse_arr = []\n    # for i in range(k):\n    #     reverse_arr.append(input_arr[k-i])\n    # reverse_arr = reverse_arr[::-1]\n    # reverse_arr = reverse_arr[::-1]\n    # reverse_arr = reverse_arr[::-1]\n    # for i in range(k, len(input_arr)):\n    #     reverse_arr.append(input_arr[i])\n    # return reverse_arr\n    # input_arr = input\n    # k = k\n    # reverse_arr = []\n    # for i in range(k):\n    #     reverse_arr.append(input_arr[k-i])\n    # reverse_arr = reverse_arr[::-1]\n    # reverse_arr = reverse_arr[::-1]\n    #"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 55, in <module>\n    assert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],4) == [4, 3, 2, 1, 5, 6]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/720": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return test_tup + (test_dict,)\n\n# Test\ntest_tup = (4, 5, 6)\ntest_dict = {\"MSAM\" : 1, \"is\" : 2, \"best\" : 3}"
+   ],
+   "error": ""
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize the maximum average to negative infinity\n    max_average = float('-inf')\n\n    # Initialize the number of cells visited to 0\n    num_cells_visited = 0\n\n    # Initialize the current cell's cost and the current cell's row and column\n    current_cell_cost = 0\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's row and column\n    current_row = 0\n    current_column = 0\n\n    # Initialize the current cell's"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 69, in <module>\n    assert maxAverageOfPath([[1, 2, 3], [6, 5, 4], [7, 3, 9]]) == 5.2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    filtered_students = {}\n    for student, (height, weight) in students.items():\n        if height > h and weight > w:\n            filtered_students[student] = (height, weight)\n    return filtered_students\n"
+   ],
+   "error": "all last):\n  File \"prog.py\", line 14, in <module>\n    assert filter_data({'Cierra Vega': (6.2, 70), 'Alden Cantrell': (5.9, 65), 'Kierra Gentry': (6.0, 68), 'Pierre Cox': (5.8, 66)},6.0,70)=={'Cierra Vega': (6.2, 70)}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/723": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    count = 0\n    for i in range(len(nums1)):\n        if nums1[i] == nums2[i]:\n            count += 1\n    return count\n"
+   ],
+   "error": ""
+  },
+  "MBPP/724": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Write your code here\n    return sum(int(digit) for digit in str(base**power))"
+   ],
+   "error": ""
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    quotation_list = []\n    start_index = 0\n    end_index = 0\n\n    while start_index != -1:\n        start_index = text1.find('\"', start_index)\n        if start_index != -1:\n        end_index = text1.find('\"', start_index + 1)\n        if end_index != -1:\n        quotation_list.append(text1[start_index + 1:end_index])\n        start_index = end_index + 1\n\n    return quotation_list"
+   ],
+   "error": "tstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14\n    end_index = text1.find('\"', start_index + 1)\n    ^^^^^^^^^\nIndentationError: expected an indented block after 'if' statement on line 13"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = ()\n    for i in range(len(test_tup)):\n        if i == len(test_tup) - 1:\n            result += (test_tup[i] * test_tup[0])\n        else:\n            result += (test_tup[i] * test_tup[i + 1])\n    return result"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 16, in <module>\n    assert multiply_elements((1, 5, 7, 8, 10)) == (5, 35, 56, 80)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12, in multiply_elements\n    result += (test_tup[i] * test_tup[i + 1])\nTypeError: can only concatenate tuple (not \"int\") to tuple"
+  },
+  "MBPP/728": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty list to store the sum of the elements\n    sum_list = []\n\n    # Iterate over the elements of the lists simultaneously\n    for i in range(len(lst1)):\n        sum_list.append(lst1[i] + lst2[i])\n\n    return sum_list"
+   ],
+   "error": ""
+  },
+  "MBPP/730": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    result = []\n    for i, num in enumerate(nums):\n        if i == 0 or num != nums[i - 1]:\n            result.append(num)\n    return result\n"
+   ],
+   "error": ""
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return pi * r * h\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert lateralsurface_cone(5,12)==204.20352248333654\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in lateralsurface_cone\n    return pi * r * h\n           ^^\nNameError: name 'pi' is not defined"
+  },
+  "MBPP/732": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    special_chars = [' ', ',', '.']\n    result = text\n    for char in special_chars:\n        result = result.replace(char, ':')\n    return result"
+   ],
+   "error": ""
+  },
+  "MBPP/733": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    low = 0\n    high = len(A) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if A[mid] == x:\n            if mid == 0 or A[mid - 1] != x:\n                return mid\n            else:\n                high = mid - 1\n    return -1"
+   ],
+   "error": "TimeoutError: execution exceeded 10 seconds"
+  },
+  "MBPP/734": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    n = len(arr)\n    sum = 0\n    for i in range(n):\n        prod = 1\n        for j in range(i, n):\n        prod = prod * arr[j]\n        sum = sum + prod\n    return sum"
+   ],
+   "error": "r-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12\n    prod = prod * arr[j]\n    ^^^^\nIndentationError: expected an indented block after 'for' statement on line 11"
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 0\n    return n ^ (n >> 1)"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 12, in <module>\n    assert toggle_middle_bits(9) == 15\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/736": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if x < a[0]:\n        return 0\n    else:\n        for i in range(len(a)):\n        if a[i] > x:\n            return i\n    return len(a)"
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    if a[i] > x:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 10"
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    pattern = r\"^[aeiouAEIOU]\"\n    if re.match(pattern, string):\n        return True\n    else:\n        return False\n\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 15, in <module>\n    assert check_str(\"annie\")\n           ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8, in check_str\n    if re.match(pattern, string):\n       ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/738": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 0:\n        return 1\n    return 1 / (2 ** n) + geometric_sum(n - 1)"
+   ],
+   "error": ""
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if n == 1:\n        return 1\n    else:\n        return n * (n + 1) // 2"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 13, in <module>\n    assert find_Index(2) == 4\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/740": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    # Initialize an empty dictionary\n    result_dict = {}\n\n    # Iterate over the tuple using enumerate to get the index and element\n    for index, element in enumerate(test_tup):\n        # Check if the index is even\n        if index % 2 == 0:\n            # Add the element as the key and the next element as the value to the dictionary\n            result_dict[element] = test_tup[index + 1]\n\n    return result_dict"
+   ],
+   "error": ""
+  },
+  "MBPP/741": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if len(set(s)) == 1:\n        return True\n    else:\n        return False"
+   ],
+   "error": ""
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 0.5 * side ** 2"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert area_tetrahedron(3)==15.588457268119894\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/743": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list[-m:] + list[:-m]\n\n"
+   ],
+   "error": ""
+  },
+  "MBPP/744": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    if None in test_tup:\n    return True\n    return False"
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    return True\n    ^^^^^^\nIndentationError: expected an indented block after 'if' statement on line 7"
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 53.42293357849121,
+ "timing": {
+  "generate_s": 43.03324007987976,
+  "sandbox_s": 10.388694524765015,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 13,
+  "length": 10,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

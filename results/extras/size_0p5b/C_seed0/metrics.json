@@ -1,0 +1,48 @@
+{
+ "perplexity": 3.382488807695883,
+ "tokens_per_sec": 36.93159807261747,
+ "peak_vram_mb": 989.0751953125,
+ "added_params": 2933634,
+ "layer_passes": 32,
+ "details": {
+  "speed_exact_256": true,
+  "speed_seconds_per_prompt": [
+   6.994890599977225,
+   7.022797600016929,
+   6.963982000015676,
+   6.892064299958292,
+   6.987911099975463,
+   6.877554799953941,
+   7.010788700019475,
+   6.964007299975492,
+   7.030269899987616,
+   6.914503399981186,
+   6.972804400022142,
+   6.931672900042031,
+   6.584177599987015,
+   6.941648599982727,
+   6.909384700004011,
+   6.910350199963432,
+   6.967529699963052,
+   6.900751799985301,
+   6.973380699986592,
+   6.884202100045513
+  ],
+  "perplexity_n_seq": 64,
+  "perplexity_seq_len": 1024,
+  "peak_vram_mb_perplexity": 2765.189453125,
+  "peak_vram_definition": "torch.cuda.max_memory_allocated during the batch-1 speed run"
+ },
+ "extras": {
+  "experiment": "size_0p5b",
+  "which": "winner",
+  "config_id": "C",
+  "seed": 0,
+  "model_id": "Qwen/Qwen2.5-Coder-0.5B",
+  "tokens_per_run": 51200000,
+  "resolved": "C",
+  "lr_scale": 1.0
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-0.5B",
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92"
+}

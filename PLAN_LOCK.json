@@ -1,0 +1,14 @@
+{
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+ "tokens_per_run": 51200000,
+ "steps_per_run": 3125,
+ "seq_len": 1024,
+ "eff_batch": 16,
+ "micro_batch": 1,
+ "grad_ckpt": false,
+ "seeds": [0, 1],
+ "eval_batch_size": 8,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "dev_gpu_hours_estimate": 2.2,
+ "locked": "2026-12-02"
+}

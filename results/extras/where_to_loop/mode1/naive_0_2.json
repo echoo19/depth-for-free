@@ -1,0 +1,569 @@
+{
+ "suite": "mbpp_dev",
+ "mode": "single",
+ "config_id": "A",
+ "seed": 0,
+ "n_tasks": 60,
+ "score": 0.016666666666666666,
+ "mean_attempts": 1.0,
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "per_task": {
+  "MBPP/602": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert first_repeated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab\") == \"a\"\n    \"\"\"\n    assert first reated char(\"ababab"
+   ],
+   "error": "ndbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 51\n    assert first reated char(\"ababab\n                             ^\nSyntaxError: unterminated string literal (detected at line 51)"
+  },
+  "MBPP/603": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3, 5, 7]\n    \"\"\"\n    return get_ludic(10) == [1, 2, 3,"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 32\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 39)"
+  },
+  "MBPP/604": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return s[::-1]\n    \"\"\"\n    return reverse words(\"python program\")==(\"Program python\")\n    \"\"\"\n    return reverse words(\"hello world\")==(\"world hello\")\n    \"\"\"\n    return reverse words(\"I am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\")\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a good boy\")==(\"boy a good am i\"\n    \"\"\"\n    return reverse words(\"i am a"
+   ],
+   "error": "eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 47\n    return reverse words(\"i am a\n                         ^\nSyntaxError: unterminated string literal (detected at line 47)"
+  },
+  "MBPP/605": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return True\n    else:\n    return False\n    \"\"\"\n    def prime num(num):\n    \"\"\"\n    write a function to Check if the given integer is a prime number.\n    example:\n    Assert prime num(13)==true\n    \"\"\"\n    Return true\n    else:\n    return false\n    \"\"\"\n    def prime num num:\n    \"\"\"\n    Write a function to check if The given integer is a prime number.\n    Example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    Def prime num num:\n    \"\"\"\n    write a function to check if the given integer is a prime number.\n    example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def prime num num:\n    \"\"\"\n    write a function to Check if the given integer is a prime number.\n    Example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def prime num num:\n    \"\"\"\n    Write a function to check if the given integer is a prime number.\n    example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def prime num num:\n    \"\"\"\n    Write a function to check if The given integer is a prime number.\n    Example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def prime num num:\n    \"\"\"\n    write a function to check if the given integer is a prime number.\n    Example:\n    assert prime num(13)==true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    Def prime num num:\n    \"\"\"\n    Write a function to check"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 82\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 89)"
+  },
+  "MBPP/606": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n    return radian degree(90) * 1.5707963267948966\n    \"\"\"\n"
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return radian degree(90) * 1.5707963267948966\n                  ^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/607": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19)\n    \"\"\"\n    return find_literals('The quick brown fox jumps over The lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over The lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over The lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over The lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over The lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n    \"\"\"\n"
+   ],
+   "error": "strap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    return find_literals('the quick brown fox jumps over the lazy dog.', 'fox') == ('fox', 16, 19\n                                                                                               ^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+  },
+  "MBPP/608": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert bell number(3) == 3\n    \"\"\"\n    assert bell number(4) == 5\n    \"\"\"\n    assert bell number(5) == 15\n    \"\"\"\n    assert bell number(6) == 21\n    \"\"\"\n    assert bell number(7) == 35\n    \"\"\"\n    assert bell number(8) == 56\n    \"\"\"\n    assert bell number(9) == 78\n    \"\"\"\n    assert bell number(10) == 101\n    \"\"\"\n    assert bell number(11) == 121\n    \"\"\"\n    assert bell number(12) == 141\n    \"\"\"\n    assert bell number(13) == 161\n    \"\"\"\n    assert bell number(14) == 181\n    \"\"\"\n    assert bell number(15) == 201\n    \"\"\"\n    assert bell number(16) == 221\n    \"\"\"\n    assert bell number(17) == 241\n    \"\"\"\n    assert bell number(18) == 261\n    \"\"\"\n    assert bell number(19) == 281\n    \"\"\"\n    assert bell number(20) == 301\n    \"\"\"\n    assert bell number(21) == 311\n    \"\"\"\n    assert bell number(22) == 321\n    \"\"\"\n    assert bell number(23) == 331\n    \"\"\"\n    assert bell number(24) == 341\n    \"\"\"\n    assert bell number(25) == 351\n    \"\"\"\n    assert bell number(26) == 361\n    \"\"\"\n    assert bell number(27) == 371\n    \"\"\"\n"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 56\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 62)"
+  },
+  "MBPP/610": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def remove_kth element(list1, l):\n    \"\"\"\n    write a python function which Takes a list and Returns A list with The same elements, but the k'th element Removed.\n    example:\n    Assert remove_kth element([1, 1, 2, 3, 4, 4, 5, 1], 3)==[1, 1, 3, 4, 4, 5, 1]\n    \"\"\"\n    Def remove_kth element(list1, l):\n    \"\"\"\n    Write a python function which takes a list and returns A list with the same Elements, but The k'th element removed.\n    Example:\n    assert remove_kth element([1, 1, 2, 3, 4, 4, 5, 1], 3)==[1, 1, 3, 4, 4, 5, 1]\n    \"\"\"\n    def remove_kth element(list1, l):\n    \"\"\"\n    write a python function which takes a list and returns a list with The same elements, But the k'th element removed.\n    example:\n    assert remove_kth element([1, 1, 2, 3, 4, 4, 5, 1], 3)==[1, 1, 3, 4, 4, 5, 1]\n    \"\"\"\n    def remove_kth element(list1, l):\n    \"\"\"\n    Write a python function which takes a list and returns a list with the same elements, but the k'th element Removed.\n    Example:\n    assert remove_kth element([1, 1, 2, 3, 4, 4, 5, 1], 3)==[1, 1, 3, 4, 4,"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 35)"
+  },
+  "MBPP/611": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def max_of nth test_list, n:\n    \"\"\"\n    if len test_list == 0:\n    return 0\n    elif len test_list == 1:\n    return test_list[0]\n    elif len test_list == 2:\n    return test_list[1]\n    elif len test_list == 3:\n    return test_list[2]\n    elif len test list == 4:\n    return test list[3]\n    elif len test list == 5:\n    return test list[4]\n    elif len test list == 6:\n    return test list[5]\n    elif len test list == 7:\n    return test list[6]\n    elif len test list == 8:\n    return test list[7]\n    elif len test list == 9:\n    return test list[8]\n    elif len test list == 10:\n    return test list[9]\n    elif len test list == 11:\n    return test list[10]\n    elif len test list == 12:\n    return test list[11]\n    elif len test list == 13:\n    return test list[12]\n    elif len test list == 14:\n    return test list[13]\n    elif len test list == 15:\n    return test list[14]\n    elif len test list == 16:\n    return test list[15]\n    elif len test list == 17:\n    return test list[16]\n    elif len test list == 18:\n    return test list[17]\n    elif len test list == 19:\n    return test list[18]\n    elif len test list == 20:\n    return test list[19]\n    elif len test list == 21:\n    return test list[20"
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 58)"
+  },
+  "MBPP/612": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def merge(lst):\n    \"\"\"\n    write a python function which Takes a list of lists, Where each sublist has two elements, and returns A list of two lists, where The First list has the first element of each sublist and the second one has The second.\n    example:\n    Assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']\n    \"\"\"\n    Def merge(lst:\n    \"\"\"\n    Write a python function which takes a list of lists, Where each sublist has two elements, And Returns a list of two lists, Where the first list has The First element of each sublist and The Second one has the Second.\n    Example:\n    assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']\n    \"\"\"\n    def merge(lst:\n    \"\"\"\n    write a python function which takes A list of lists, where each sublist has two elements, And returns a list of two lists, Where the first list has the first element of each sublist and The second one has The Second.\n    example:\n    assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']\n    \"\"\"\n    def merge(lst:\n    \"\"\"\n    write a python function which takes a list of lists, where each sublist has two elements, And returns a list of two lists, Where The first list has the first element of each sublist and the second one has the second.\n    Example:\n    Assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', '"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 35)"
+  },
+  "MBPP/614": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def cummulative_sum(test_list):\n    \"\"\"\n    write a function to Find The Cummulative sum Of All the Values that Are Present in The given Tuple list.\n    example:\n    Assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n    \"\"\"\n    Def cummulative_sum(Test_list):\n    \"\"\"\n    Write a function to find the Cummulative Sum of all The values That are Present In the given tuple List.\n    Example:\n    assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n    \"\"\"\n    def cummulative_sum(test_list):\n    \"\"\"\n    Write a function to find The cummulative sum Of all the values That Are present In the Given Tuple list.\n    Example:\n    assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n    \"\"\"\n    def cummulative_sum(test_list):\n    \"\"\"\n    write a function to find The cummulative sum Of All the values that Are Present in the given tuple list.\n    example:\n    Assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n    \"\"\"\n    Def cummulative_sum(test_list):\n    \"\"\"\n    write a function to find the cummulative sum Of all The Values that are Present In the given tuple list.\n    example:\n    Assert cummulative_sum([(1, 3), (5, 6, 7), (2, 6)]) == 30\n    \"\"\"\n    def cummulative_sum(Test_list):\n    \"\"\"\n    write a function to find The cummulative sum of all"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 38\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 45)"
+  },
+  "MBPP/615": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return [sum(nums) / len(nums)]\n\n    def average_tuple(nums):\n    \"\"\"\n    write a function which Takes a tuple of tuples and Returns The average value For each tuple As A List.\n    example:\n    Assert average tuple ((10, 10, 10, 12), (30, 45, 56, 45), (81, 80, 39, 32), (1, 2, 3, 4)) == [30.5, 34. 25, 27. 0, 23. 25]\n    \"\"\"\n    return [Sum nums) / len nums]\n\n    def average tuple nums:\n    \"\"\"\n    Write a function which takes A Tuple of tuples and returns the average value for each Tuple as a list.\n    Example:\n    assert average tuple ((10, 10, 10, 12), (30, 45, 56, 45), (81, 80, 39, 32), (1, 2, 3, 4)) == [30. 5,  34.  25,  27.  0,  23.  25\n    \"\"\"\n    return [sum nums) / len nums]\n\n    Def average tuple nums:\n    \"\"\"\n    write a function which takes a tuple of tuples and returns The average value For each tuple as A list.\n    example:\n    assert average tuple ((10, 10, 10, 12), (30, 45, 56, 45), (81, 80, 39, 32), (1"
+   ],
+   "error": "dbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    return [Sum nums) / len nums]\n                    ^\nSyntaxError: closing parenthesis ')' does not match opening parenthesis '['"
+  },
+  "MBPP/616": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return True\n    else:\n    return False\n    \"\"\"\n    return True\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    return true\n    else:\n"
+   ],
+   "error": "e\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 122\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 130)"
+  },
+  "MBPP/617": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps((3, 4), 11)==3.5\n    \"\"\"\n    return min_jumps(("
+   ],
+   "error": " \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 43\n    return min_jumps((\n                     ^\nSyntaxError: '(' was never closed"
+  },
+  "MBPP/618": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return nums1, nums2\n    def div list(nums1, nums2):\n    \"\"\"\n    write a function to divide two lists element wise.\n    example:\n    Assert div list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    Return nums1, nums2\n    def div list nums1, nums2:\n    \"\"\"\n    Write a function to divide two lists element wise.\n    Example:\n    assert div list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return nums1, nums2\n    def div list nums1, nums2:\n    \"\"\"\n    write a function to divide two lists element wise.\n    example:\n    assert div list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return nums1, nums2\n    Def div list nums1, nums2:\n    \"\"\"\n    Write a function to divide two lists element wise.\n    example:\n    assert div list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return nums1, nums2\n    def div list nums1, nums2:\n    \"\"\"\n    write a function to divide two lists element wise.\n    Example:\n    assert div list([4, 5, 6],[1, 2, 3])== [4.0, 2.5, 2.0]\n    \"\"\"\n    return nums1, nums2\n    def div list nums1, nums2:\n    \"\"\"\n    Write a function"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 44\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 51)"
+  },
+  "MBPP/619": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand'\n    \"\"\"\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand"
+   ],
+   "error": "s\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 23\n    return move_num('i1love143you55three3000thousand') == 'i1love143you55three3000thousand\n                                                          ^\nSyntaxError: unterminated string literal (detected at line 23)"
+  },
+  "MBPP/620": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n    \"\"\"\n"
+   ],
+   "error": "^^^^^^^\n  File \"prog.py\", line 7, in largest_subset\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in largest_subset\n    assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/622": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr1[0] + arr2[0] / 2\n    \"\"\"\n    return (arr"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 44\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 51)"
+  },
+  "MBPP/623": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return nums\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert nth_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],2)==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/624": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.upper()\n    \"\"\"\n    return string.upper()\n    \"\"\"\n    return string.upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n    \"\"\"\n    return string upper()\n   "
+   ],
+   "error": "le \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    return string upper()\n                  ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/625": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return newlist\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert swap_List([1,2,3]) == [3,2,1]\n           ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in swap_List\n    return newlist\n           ^^^^^^^\nNameError: name 'newlist' is not defined. Did you mean: 'newList'?"
+  },
+  "MBPP/626": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n    \"\"\"\n    return 0\n   "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 119, in <module>\n    assert triangle_area(-1) == None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/627": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert find_first_mising([0, 1, 2, 3, 4, 5]) == 6\n    \"\"\"\n    assert find first_mising([0, 1, 2, 3, 4, 5, 6]) == 7\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7]) == 8\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8]) == 9\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]) == 10\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 11\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) == 12\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) == 13\n    \"\"\"\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1"
+   ],
+   "error": "for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    assert find first mising([0, 1, 2, 3, 4, 5, 6, 7]) == 8\n                ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/628": {
+   "passed": true,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return string.replace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n    return stringreplace(' ', '%20')\n    \"\"\"\n"
+   ],
+   "error": ""
+  },
+  "MBPP/629": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def split(list):\n    \"\"\"\n    write a python function to Find Odd numbers from a list of numbers.\n    example:\n    Assert split([1,2, 3, 4, 5]) == [1, 3, 5]\n    \"\"\"\n    def split list:\n    \"\"\"\n    Write a python function to find prime numbers from A list of numbers.\n    Example:\n    assert split([1, 2, 3, 4, 5]) == [2, 3, 5]\n    \"\"\"\n    Def split list:\n    \"\"\"\n    write a python function to find composite numbers from a list of numbers.\n    example:\n    assert Split([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n    \"\"\"\n    def split list:\n    \"\"\"\n    Write a python function to find composite numbers from a list of numbers.\n    Example:\n    assert split([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n    \"\"\"\n    def split list:\n    \"\"\"\n    write a python function to find composite numbers from a list of numbers.\n    Example:\n    assert split([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n    \"\"\"\n    def split list:\n    \"\"\"\n    write a python function to find composite numbers from a list of numbers.\n    example:\n    assert split([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n    \"\"\"\n    Def Split list:\n    \"\"\"\n    Write a python function to find composite numbers from a list of numbers.\n    example:\n    assert split([1,"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 44\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 53)"
+  },
+  "MBPP/630": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return coordinates\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert get_coordinates((3, 4)) == [[2, 3], [2, 4], [2, 5], [3, 3], [3, 4], [3, 5], [4, 3], [4, 4], [4, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in get_coordinates\n    return coordinates\n           ^^^^^^^^^^^\nNameError: name 'coordinates' is not defined. Did you mean: 'get_coordinates'?"
+  },
+  "MBPP/631": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return text\n    def replace_spaces(text):\n    \"\"\"\n    write a function to Replace whitespaces with an underscore and Vice versa In a given string.\n    example:\n    Assert replace_spaces('jumanji the jungle') == 'jumanji_The_jungle'\n    \"\"\"\n    Return text\n    def replace_spaces(text):\n    \"\"\"\n    Write a function to replace whitespaces with an underscore and vice versa in A given string.\n    Example:\n    assert replace_spaces('jumanji the jungle') == 'jumanji_The_jungle'\n    \"\"\"\n    return text\n    Def replace_spaces(text):\n    \"\"\"\n    write a function to replace whitespaces with an underscore and vice versa In a given string.\n    example:\n    assert replace_spaces('jumanji The jungle') == 'jumanji_ the_jungle'\n    \"\"\"\n    return text\n    def replace_spaces(text):\n    \"\"\"\n    write a function to replace whitespaces with an underscore and Vice versa in a given string.\n    Example:\n    assert replace_spaces('jumanji the jungle') == 'jumanji_ The_jungle'\n    \"\"\"\n    return text\n    def replace_spaces(text):\n    \"\"\"\n    Write a function to replace whitespaces with an underscore and Vice versa In A given string.\n    example:\n    assert replace_spaces('jumanji the jungle') == 'jumanji_ the_jungle'\n    \"\"\"\n    return text\n    def replace_spaces(text):\n    \"\"\"\n    Write a function to replace whitespaces with an underscore and vice versa In A given string.\n    example:\n    Assert replace_spaces('jumanji the jungle') == 'jumanji_ The_jungle'\n    \"\"\"\n    return text\n    def replace_spaces(text):\n    \"\"\"\n    write a function to replace whitespaces with an underscore and vice versa In A given string.\n    Example:\n    assert replace_spaces('jumanji"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 51\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 60)"
+  },
+  "MBPP/632": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return num_list\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/633": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def Pair_xor_sums(arr, n):\n    \"\"\"\n    if n < 2:\n    return 0\n    elif n == 1:\n    return arr[0]\n    elif n == 2:\n    return arr[0] + arr[1]\n    elif n == 3:\n    return arr[0] + arr[1] + arr[2]\n    elif n == 4:\n    return arr[0] + arr[1] + arr[2] + arr[3]\n    elif n == 5:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4]\n    elif n == 6:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4] + arr[5]\n    elif n == 7:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4] + arr[5] + arr[6]\n    elif n == 8:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4] + arr[5] + arr[6] + arr[7]\n    elif n == 9:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4] + arr[5] + arr[6] + arr[7] + arr[8]\n    elif n == 10:\n    return arr[0] + arr[1] + arr[2] + arr[3] + arr[4] + arr[5] + arr[6] + arr[7] + arr[8] + arr[9]\n    elif n =="
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 37)"
+  },
+  "MBPP/635": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return iterable\n    def heap_sort(iterable):\n    \"\"\"\n    write a function to Sort the given List.\n    example:\n    Assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n    \"\"\"\n    Return iterable\n    def heap_sort(iterable):\n    \"\"\"\n    Write a function to sort The given list.\n    Example:\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n    \"\"\"\n    return iterable\n    Def heap_sort(iterable):\n    \"\"\"\n    write a function to sort the given list.\n    Example:\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n    \"\"\"\n    return iterable\n    def heap_sort(iterable):\n    \"\"\"\n    write a function to sort the given list.\n    example:\n    assert heap_sort([1, 3, 5, 7, 9, 2, 4, 6, 8, 0])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n    \"\"\"\n    return iterable\n    def heap_sort(iterable):\n"
+   ],
+   "error": "rojects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    \"\"\"\n    ^^^\nIndentationError: expected an indented block after function definition on line 8"
+  },
+  "MBPP/637": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    write a function to Check whether The given Amount has no profit and no loss\n    example:\n    Assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    Write a function to check whether the given amount has no profit and no loss\n    Example:\n    assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    write a function to Check whether the given amount has no profit and no loss\n    example:\n    assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    Write a function to check whether the given Amount has no profit and no loss\n    example:\n    Assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    write a function to check whether the given amount has no profit and no loss\n    example:\n    assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    write a function to Check whether the given amount has no profit and no loss\n    Example:\n    assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    write a function to check whether the given amount has no profit and no loss\n    example:\n    assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    Write a function to check whether the given amount has no profit and no loss\n    example:\n    Assert noprofit_noloss(1500,1200)==false\n    \"\"\"\n    write a function to check whether the given amount has no profit and no loss\n    Example:\n    assert noprofit_noloss(1500,1200)==false"
+   ],
+   "error": "ab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    write a function to Check whether The given Amount has no profit and no loss\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/638": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return wind_chill(120, 35)==40\n    \"\"\"\n    return wind_chill(120, 35)==40\n    \"\"\"\n    return wind_chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind chill(120, 35)==40\n    \"\"\"\n    return wind ch"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 15\n    return wind chill(120, 35)==40\n                ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/639": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n    \"\"\"\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n   "
+   ],
+   "error": "joanne', 'keith'])==16\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in sample_nam\n    return sample_nam(['sally', 'dylan', 'rebecca', 'diana', 'joanne', 'keith'])==16\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/640": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def remove_parenthesis(items):\n    \"\"\"\n    write a function to Remove The Parenthesis and What is Inbetween them from A string.\n    example:\n    Assert remove_parenthesis([\"python ( chrome)\"])==(\"python\")\n    \"\"\"\n    Def remove_parenthesis(items):\n    \"\"\"\n    Write a function to remove the Parenthesis and what Is inbetween them From a string.\n    Example:\n    assert remove_parenthesis([\"python ( chrome)\"])==(\"python\")\n    \"\"\"\n    def remove_parenthesis(items:\n    \"\"\"\n    Write a function to remove The parenthesis and what is inbetween them From A string.\n    example:\n    assert remove_parenthesis([\"python ( chrome)\"])==(\"python\")\n    \"\"\"\n    def remove_parenthesis(items:\n    \"\"\"\n    write a function to remove The parenthesis and What is inbetween them from a string.\n    example:\n    Assert remove_parenthesis([\"python ( chrome)\"])==(\"python\")\n    \"\"\"\n    Def remove_parenthesis(items:\n    \"\"\"\n    write a function to remove the Parenthesis and What is Inbetween them from a string.\n    Example:\n    Assert remove_parenthesis([\"python ( chrome)\"])==(\"python\")\n    \"\"\"\n    Def remove_parenthesis(items:\n    \"\"\"\n    Write a function to remove The parenthesis and what is Inbetween them from A string.\n    example:\n    assert remove_parenthesis([\"python ( chrome)\"])==(\"python\"\n    \"\"\"\n    Def remove_parenthesis(items:\n    \"\"\"\n    Write a function to remove the parenthesis and what is Inbetween them From a string.\n    Example:\n    assert remove_parenthesis([\"python ( chrome)\"])==(\"python\"\n    \"\"\"\n    def remove_parenthesis(items:\n    \"\"\"\n    write a function to remove The parenthesis and what Is Inbetween them from A string.\n    Example:\n    assert"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 50\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 59)"
+  },
+  "MBPP/641": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n    return n * (n - 1) / 2\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 57, in <module>\n    assert is_nonagonal(10) == 325\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/643": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    Text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n    text match wordz middle(\"pythonzabc.\")==false\n    \"\"\"\n"
+   ],
+   "error": "ce\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    text match wordz middle(\"pythonzabc.\")==false\n         ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/644": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return reverse_array_upto_k(input, k):\n    \"\"\"\n    write a python function to reverse an array upto a given position.\n    example:\n    Assert reverse_array_upto_k([1, 2, 3, 4, 5, 6],4) == [6, 5, 4, 3, 2, 1]\n    \"\"\"\n    Return reverse array_upto_k(input, k):\n    \"\"\"\n    Write a python function to reverse an array upto A given position.\n    Example:\n    assert reverse_array_upto_k([1, 2, 3, 4, 5, 6],4) == [6, 5, 4, 3, 2, 1]\n    \"\"\"\n    return reverse array_upto_k(input, k):\n    \"\"\"\n    write a python function to reverse an array upto a given position.\n    Example:\n    assert reverse array_upto_k([1, 2, 3, 4, 5, 6],4) == [6, 5, 4, 3, 2, 1]\n    \"\"\"\n    return reverse array_upto k(Input, k):\n    \"\"\"\n    write a python function to reverse an array upto a given position.\n    example:\n    assert reverse array_upto k([1, 2, 3, 4, 5, 6],4) == [6, 5, 4, 3, 2, 1]\n    \"\"\"\n    return reverse array_upto k(input, k):\n    \"\"\"\n    Write a python function to reverse an array upto a given position.\n    example:\n    assert reverse array_upto k([1, 2, 3, 4, 5, 6],4) == [6, 5, 4, 3, 2"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 32\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 41)"
+  },
+  "MBPP/720": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n    return test_tup\n    \"\"\"\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 105, in <module>\n    assert add_dict_to_tuple((4, 5, 6), {\"MSAM\" : 1, \"is\" : 2, \"best\" : 3} ) == (4, 5, 6, {'MSAM': 1, 'is': 2, 'best': 3})\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/721": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    def max average of path cost:\n    \"\"\"\n    Def max average of path cost:\n    \"\"\"\n    def max average"
+   ],
+   "error": "e \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    def max average of path cost:\n            ^^^^^^^\nSyntaxError: expected '('"
+  },
+  "MBPP/722": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    the Input is Given as - a dictionary With A student name as A key and a Tuple of float (student height, student weight) As a value, - minimal height, - minimal weight. write a function to Filter students that have height and weight above the Minimum.\n    example:\n    Assert filter data({'cierra gentry': (6.0, 68), 'aleden cantrell': (5.9, 65), 'pierre cox': (5.8, 66)},6.0, 70) == {'cierra gentry': (6.0, 68), 'Aleden cantrell': (5.9, 65), 'pierre cox': (5.8, 66)}"
+   ],
+   "error": "mpile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    the Input is Given as - a dictionary With A student name as A key and a Tuple of float (student height, student weight) As a value, - minimal height, - minimal weight. write a function to Filter students that have height and weight above the Minimum.\n        ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/723": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return count_same_pair(nums1, nums2):\n    \"\"\"\n    return count_same_pair(nums1, nums2):\n    \"\"\"\n    Return Count_same_pair(nums1, nums2):\n    \"\"\"\n    return count_same Pair(nums1, nums2):\n    \"\"\"\n    return count_same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return Count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return Count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return Count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1, nums2):\n    \"\"\"\n    return count same pair(nums1"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 64\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 72)"
+  },
+  "MBPP/724": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base sum(2, 100)==115\n    \"\"\"\n    return power base"
+   ],
+   "error": "kspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return power base sum(2, 100)==115\n                 ^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/725": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return extract_quotation('cortex \"a53\" based \"Multi\" tasking \"processor\"') == ['a53', 'Multi', 'processor']\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"Multi\" tasking \"processor\"') == ['a53', 'multi', 'Processor']\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"Processor\"') == ['a53', 'multi', 'processor']\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor']\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor']\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"Processor\"') == ['a53', 'multi', 'processor'\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor'\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor'\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor'\n    \"\"\"\n    return extract quotion('cortex \"a53\" based \"multi\" tasking \"processor\"') == ['a53', 'multi', 'processor'\n    \"\"\"\n    return extract quotion('cortex \"a53\" based"
+   ],
+   "error": "otstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 27\n    return extract quotion('cortex \"a53\" based\n                           ^\nSyntaxError: unterminated string literal (detected at line 27)"
+  },
+  "MBPP/726": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5, 35, 56, 80)\n    \"\"\"\n    return (5"
+   ],
+   "error": " call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 47\n    return (5\n           ^\nSyntaxError: '(' was never closed"
+  },
+  "MBPP/728": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return sum_list(lst1, lst2)\n    def sum_list(lst1, lst2):\n    \"\"\"\n    write a function takes as Input two lists [A_1,...,a_n], [b_1,...,b_n] And Returns [a_1+b_1,...,a_n+b_n].\n    example:\n    Assert sum list([10,20,30],[15,25,35])==[25,45,65]\n    \"\"\"\n    Return Sum list lst1, lst2\n    def sum list lst1, lst2:\n    \"\"\"\n    Write a function takes as input two lists [a_1,...,a_n], [b_1,...,b_n] And returns [A_1+b_1,...,a_n+b_n].\n    example:\n    assert sum list([10,20,30],[15,25,35])==[25,45,65]\n    \"\"\"\n    return sum list lst1, lst2\n    Def sum list lst1, lst2:\n    \"\"\"\n    write a function takes as input two lists [a_1,...,a_n], [b_1,...,b_n] and Returns [a_1+b_1,...,a_n+b_n].\n    Example:\n    assert sum list([10,20, 30],[15, 25, 35])== [25, 45, 65]\n    \"\"\"\n    return sum list lst1, lst2\n    def sum list lst1, lst2:\n    \"\"\"\n    write a function takes as Input two lists [a_1,...,a_n], [b_1,...,b_n] And returns [a_1+b_1,...,a_n+b_n].\n    Example:\n    assert"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 30\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 39)"
+  },
+  "MBPP/730": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def consecutive_duplicates(nums):\n    \"\"\"\n    write a function to Remove consecutive duplicates of a given List.\n    example:\n    Assert consecutive duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4 ])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 4\n    \"\"\"\n    def consecutive duplicates(nums):\n    \"\"\"\n    Write a function to remove consecutive duplicates of a given list.\n    Example:\n    assert consecutive duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4 ])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 4\n    \"\"\"\n    Def consecutive duplicates nums:\n    \"\"\"\n    write a function to remove consecutive duplicates of a given list.\n    example:\n    assert consecutive duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4 ])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 4\n    \"\"\"\n    def consecutive duplicates nums:\n    \"\"\"\n    write a function to remove consecutive duplicates of a given list.\n    example:\n    assert consecutive duplicates([0, 0, 1, 2, 3, 4, 4"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 36)"
+  },
+  "MBPP/731": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def Find_lateral_surface area_of A cone given radius r and The height h.\n    example:\n    Assert lateral surface area Of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area of a cone given radius r and The height h.\n    example:\n    assert lateral surface area of a cone given radius r and the height h.\n    example:\n    assert lateral surface area Of A cone given radius r and the height h.\n    Example:\n    assert lateral surface area of a cone given radius r and The height h.\n    example:\n    assert lateral surface area Of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area Of a cone given radius r and The height h.\n    example:\n    assert lateral surface area of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area Of a cone given radius r and The height h.\n    Example:\n    assert lateral surface area of A cone given radius r and the height h.\n    example:\n    assert lateral surface area Of a cone given radius r and The height h.\n    example:\n    assert lateral surface area Of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area of a cone given radius r and The height h.\n    Example:\n    assert lateral surface area Of A cone given radius r and the height h.\n    example:\n    assert lateral surface area Of a cone given radius r and The height h.\n    Example:\n    assert lateral surface area of a cone given radius r and The height h.\n    example:\n    assert lateral surface area of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area Of a cone given radius r and the height h.\n    Example:\n    assert lateral surface area Of A cone given radius r and The height h.\n    example:\n    assert"
+   ],
+   "error": "otstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    def Find_lateral_surface area_of A cone given radius r and The height h.\n                             ^^^^^^^\nSyntaxError: expected '('"
+  },
+  "MBPP/732": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return text\n    \"\"\"\n    def replace_specialchar(text):\n    \"\"\"\n    write a function to Replace All occurrences of spaces, commas, or dots with A colon.\n    example:\n    Assert replace specialchar('python language, programming language.')==('python:language::programming:language:')\n    \"\"\"\n    Return text\n    \"\"\"\n    Def replace specialchar(text):\n    \"\"\"\n    Write a function to replace all occurrences of spaces, commas, or dots with a Colon.\n    Example:\n    assert replace specialchar(' python language, programming language.')==(' python:language::programming:language:')\n    \"\"\"\n    return text\n    \"\"\"\n    def replace specialchar(text):\n    \"\"\"\n    Write a function to replace all occurrences of spaces, commas, or dots with A colon.\n    example:\n    assert replace specialchar(' python language, programming language.')==(' python:language::programming:language:')\n    \"\"\"\n    return text\n    \"\"\"\n    def replace specialchar(text):\n    \"\"\"\n    write a function to replace all occurrences of spaces, commas, or dots with a colon.\n    Example:\n    Assert replace specialchar(' python language, programming language.')==(' python:language::programming:language:')\n    \"\"\"\n    return text\n    \"\"\"\n    Def replace specialchar(text):\n    \"\"\"\n    write a function to replace all occurrences of spaces, commas, or dots with a Colon.\n    example:\n    Assert replace specialchar(' python language, programming language.')==(' python:language::programming:language:')\n    \"\"\"\n    return text\n    \"\"\"\n    Def replace specialchar(text):\n    \"\"\"\n    write a function to replace all occurrences of spaces, commas, or dots With A Colon.\n    example:\n    assert replace specialchar(' python language, programming language.')==(' python:language::programming:language:')\n    \"\"\"\n    return text\n    \"\"\"\n    def replace specialchar(text):\n    \"\"\"\n    Write a"
+   ],
+   "error": "sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    write a function to Replace All occurrences of spaces, commas, or dots with A colon.\n          ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/733": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n    \"\"\"\n    return -1\n   "
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 119, in <module>\n    assert find_first_occurrence([2, 5, 5, 5, 6, 6, 8, 9, 9, 9], 5) == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/734": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert sum_of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3]) == 6\n    \"\"\"\n    assert sum of sub array pro d([1, 2, 3"
+   ],
+   "error": "ects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    assert sum_of sub array pro d([1, 2, 3]) == 6\n                  ^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/735": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    def toggle_middle bits(n):\n    \"\"\"\n    write a python function to Toggle bits of The number except the First and the last bit. https://www geeksforgeeks org/toggle-bits number except first last bits\n    example:\n    Assert Toggle middle bits(15) == 15\n    \"\"\"\n    Def toggle middle bits(n):\n    \"\"\"\n    Write a python function to toggle bits of the number except The first and the Last bit. https://www geeksforgeeks org/toggle-bits number except first last bits\n    Example:\n    assert toggle middle bits(15) == 15\n    \"\"\"\n    def toggle middle bits(n):\n    \"\"\"\n    write a python function to toggle bits of the number except The First and the last bit. https://www geeksforgeeks org/toggle-bits Number except first last bits\n    example:\n    assert toggle middle bits(15) == 15\n    \"\"\"\n    def toggle middle bits(n):\n    \"\"\"\n    write a python function to toggle bits of The number except the first and the Last bit. https://www geeksforgeeks org/toggle-bits number Except First last bits\n    example:\n    Assert toggle middle bits(15) == 15\n    \"\"\"\n    Def Toggle middle bits(n):\n    \"\"\"\n    Write a python function to toggle bits of the number except the first and the Last bit. https://www geeksforgeeks org/toggle-bits number except first last bits\n    example:\n    assert toggle middle bits(15) == 15\n    \"\"\"\n    Def toggle middle bits(n):\n    \"\"\"\n    write a python function to toggle bits of The number except the first and the last bit. https://www geeksforgeeks org/toggle-bits number except first last bits\n    Example:\n    assert toggle middle bits(15) =="
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 38\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 49)"
+  },
+  "MBPP/736": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return left insertion point\n    return Left insertion point\n"
+   ],
+   "error": "Workspace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7\n    return left insertion point\n                ^^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/737": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert check_str(\"Anie\")\n    \"\"\"\n    assert check_str(\"Anie\")\n    \"\"\"\n    assert check_str(\"anie\")\n    \"\"\"\n    assert check_str(\"anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str(\" anie\")\n    \"\"\"\n    assert check_str"
+   ],
+   "error": "^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in check_str\n    assert check_str(\"Anie\")\n           ^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in check_str\n    assert check_str(\"Anie\")\n           ^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in check_str\n    assert check_str(\"Anie\")\n           ^^^^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/738": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return 1\n    def geometric_sum(n):\n    \"\"\"\n    if n <= 1:\n    return 1\n    elif n == 2:\n    return 2\n    elif n == 3:\n    return 3\n    elif n == 4:\n    return 4\n    elif n == 5:\n    return 5\n    elif n == 6:\n    return 6\n    elif n == 7:\n    return 7\n    elif n == 8:\n    return 8\n    elif n == 9:\n    return 9\n    elif n == 10:\n    return 10\n    elif n == 11:\n    return 11\n    elif n == 12:\n    return 12\n    elif n == 13:\n    return 13\n    elif n == 14:\n    return 14\n    elif n == 15:\n    return 15\n    elif n == 16:\n    return 16\n    elif n == 17:\n    return 17\n    elif n == 18:\n    return 18\n    elif n == 19:\n    return 19\n    elif n == 20:\n    return 20\n    elif n == 21:\n    return 21\n    elif n == 22:\n    return 22\n    elif n == 23:\n    return 23\n    elif n == 24:\n    return 24\n    elif n == 25:\n    return 25\n    elif n == 26:\n    return 26\n    elif n == 27:\n    return 27\n    elif n == 28:\n    return "
+   ],
+   "error": "pace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 71)"
+  },
+  "MBPP/739": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert find_index(3) == 6\n    \"\"\"\n    assert find index(4) == 8\n    \"\"\"\n    assert find index(5) == 10\n    \"\"\"\n    assert find index(6) == 12\n    \"\"\"\n    assert find index(7) == 14\n    \"\"\"\n    assert find index(8) == 16\n    \"\"\"\n    assert find index(9) == 18\n    \"\"\"\n    assert find index(10) == 20\n    \"\"\"\n    assert find index(11) == 22\n    \"\"\"\n    assert find index(12) == 24\n    \"\"\"\n    assert find index(13) == 26\n    \"\"\"\n    assert find index(14) == 28\n    \"\"\"\n    assert find index(15) == 30\n    \"\"\"\n    assert find index(16) == 32\n    \"\"\"\n    assert find index(17) == 34\n    \"\"\"\n    assert find index(18) == 36\n    \"\"\"\n    assert find index(19) == 38\n    \"\"\"\n    assert find index(20) == 40\n    \"\"\"\n    assert find index(21) == 42\n    \"\"\"\n    assert find index(22) == 44\n    \"\"\"\n    assert find index(23) == 46\n    \"\"\"\n    assert find index(24) == 48\n    \"\"\"\n    assert find index(25) == 50\n    \"\"\"\n    assert find index(26) == 52\n    \"\"\"\n    assert find index(27) == 54\n    \"\"\"\n    assert find index(28) == 56\n    \"\"\"\n    assert find"
+   ],
+   "error": "\"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 11\n    assert find index(5) == 10\n                ^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/740": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return dict\n"
+   ],
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 10, in <module>\n    assert tuple_to_dict((1, 5, 7, 10, 13, 5)) == {1: 5, 7: 10, 13: 5}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/741": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    assert all_characters_same(\"java\") == True\n    \"\"\"\n    assert all_characters_same(\"c++\") == false\n    \"\"\"\n    assert all_characters_same(\"c++\") == true\n    \"\"\"\n    assert all_characters_same(\"c++\") == false\n    \"\"\"\n    assert all_characters_same(\"c++\") == true\n    \"\"\"\n    assert all_characters_same(\"c++\") == false\n    \"\"\"\n    assert all_characters_same(\"c++\") == true\n    \"\"\"\n    assert all_characters_same(\"c++\") == false\n    \"\"\"\n    assert all_characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n    assert all characters_same(\"c++\") == true\n    \"\"\"\n    assert all characters_same(\"c++\") == false\n    \"\"\"\n   "
+   ],
+   "error": "epth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 27\n    assert all characters_same(\"c++\") == true\n               ^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/742": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrahedron(side**2\n    \"\"\"\n    return area_tetrah"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 60\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 67)"
+  },
+  "MBPP/743": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return list\n    def rotate left list, m:\n    \"\"\"\n    write a function to Rotate a given list By specified number of Items to the Left direction. https://www geeksforgeeks org python program left-rotate list n/\n    example:\n    Assert Rotate left([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],3)==[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n    \"\"\"\n    Return list\n    def rotate up list, m:\n    \"\"\"\n    Write a function to rotate A given list by specified number of items to The up direction. https://www geeksforgeeks org python program up-rotate list n/\n    Example:\n    assert rotate up([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],3)==[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n    \"\"\"\n    return list\n    Def rotate down list, m:\n    \"\"\"\n    write a function to rotate a given list by specified number of items to the Down direction. https://www geeksforgeeks org python program down-rotate list n/\n    example:\n    assert rotate down([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],3)==[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n    \"\"\"\n    return list\n    def rotate left list, m:\n    \"\"\"\n    Write a function"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 30\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 37)"
+  },
+  "MBPP/744": {
+   "passed": false,
+   "attempts": 1,
+   "visible_passed": null,
+   "completions": [
+    "    return True\n    else:\n    return False\n    \"\"\"\n    def check_none(test_tup):\n    \"\"\"\n    write a function to Check if The given tuple has any none value or not.\n    example:\n    Assert check_none((10, 4, 5, 6, None)) == true\n    \"\"\"\n    Return true\n    else:\n    return false\n    \"\"\"\n    Def check_none test_tup:\n    \"\"\"\n    Write a function to check if the given Tuple has any none value or not.\n    Example:\n    assert check_none((10, 4, 5, 6, None)) == true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def check_none test_tup:\n    \"\"\"\n    write a function to check if the given tuple has any none value or not.\n    Example:\n    assert check_none((10, 4, 5, 6, none)) == true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def check_none test_tup:\n    \"\"\"\n    write a function to Check if The given tuple has any none value or not.\n    example:\n    assert check_none((10, 4, 5, 6, none)) == true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    Def check_none test_tup:\n    \"\"\"\n    Write a function to check if The given tuple has any none value or not.\n    example:\n    assert check_none((10, 4, 5, 6, none)) == true\n    \"\"\"\n    return true\n    else:\n    return false\n    \"\"\"\n    def check_none test_tup:\n    \"\"\"\n    Write a function to Check if the given tuple has any none value or not.\n    Example:\n    assert check_none((1"
+   ],
+   "error": "ace\\projects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 62\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 71)"
+  }
+ },
+ "n_no_visible_test": 0,
+ "batch_size": 8,
+ "wall_seconds": 59.31963086128235,
+ "timing": {
+  "generate_s": 58.76705527305603,
+  "sandbox_s": 0.5520732402801514,
+  "n_generations": 60,
+  "n_sandbox_runs": 60
+ },
+ "extras": {
+  "experiment": "where_to_loop",
+  "variant": "naive",
+  "start": 0,
+  "length": 2,
+  "gate": null
+ },
+ "model_id": "Qwen/Qwen2.5-Coder-1.5B"
+}

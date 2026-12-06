@@ -1,0 +1,52 @@
+{
+ "experiment": "seed2",
+ "slot": "control",
+ "config_id": "B",
+ "seed": 2,
+ "resolved": {
+  "ranking": [
+   "C",
+   "E",
+   "D"
+  ],
+  "top_two": [
+   "C",
+   "E"
+  ],
+  "winner": "C",
+  "resolved_at": "2026-12-04T06:59:00"
+ },
+ "tokens_per_run": 51200000,
+ "lr_scale": 1.0,
+ "run_dir": "results/runs/B_seed2",
+ "settings_check": {
+  "tokens_per_run": 51200000,
+  "micro_batch": 1,
+  "grad_ckpt": false,
+  "seq_len": 1024,
+  "eff_batch": 16,
+  "lr_lora": 0.0001,
+  "lr_new": 0.001,
+  "warmup_steps": 200,
+  "model_id": "Qwen/Qwen2.5-Coder-1.5B",
+  "lr_scale": 1.0,
+  "custom_model_factory": false
+ },
+ "train_done": {
+  "config_id": "B",
+  "seed": 2,
+  "diverged": false,
+  "steps": 3125,
+  "total_steps": 3125,
+  "tokens": 51200000,
+  "final_loss": 0.9760252518719063,
+  "final_loss_window": 50,
+  "last_step_loss": 1.017603694461286,
+  "gpu_seconds": 7748.7,
+  "lr_scale": 1.0,
+  "peak_vram_mb": 5152,
+  "peak_reserved_mb": 5600
+ },
+ "eval_returncode": 0,
+ "finished": "2026-12-04T09:17:59"
+}

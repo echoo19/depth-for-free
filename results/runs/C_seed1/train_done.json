@@ -1,0 +1,15 @@
+{
+ "config_id": "C",
+ "seed": 1,
+ "diverged": false,
+ "steps": 3125,
+ "total_steps": 3125,
+ "tokens": 51200000,
+ "final_loss": 0.9477400780981406,
+ "final_loss_window": 50,
+ "last_step_loss": 0.9944095443934202,
+ "gpu_seconds": 11155.8,
+ "lr_scale": 1.0,
+ "peak_vram_mb": 6153,
+ "peak_reserved_mb": 6606
+}

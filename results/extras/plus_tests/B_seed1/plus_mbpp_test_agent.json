@@ -1,0 +1,1398 @@
+{
+ "experiment": "plus_tests",
+ "run": "B_seed1",
+ "source_file": "results/runs/B_seed1/eval_mbpp_test_agent.json",
+ "config_id": "B",
+ "seed": 1,
+ "suite": "mbpp_test",
+ "mode": "agent",
+ "plus_dataset": "evalplus/mbppplus",
+ "prompts_hash": "701b8d5bbd1beced87d6209b3a952be6bb19c5f96407ae4d76046f67e58d4f92",
+ "n_tasks_base": 257,
+ "n_tasks_plus": 223,
+ "base_score_all": 0.6536964980544747,
+ "base_score_common": 0.7085201793721974,
+ "plus_score": 0.6547085201793722,
+ "n_plus_pass_base_fail": 1,
+ "n_timeouts": 0,
+ "timeout_s": 60.0,
+ "numpy": "stdlib shim for np.allclose / np.ndarray (lab/extras/plus_tests.py)",
+ "validation_fingerprint": "f714ef8a2ef367aa",
+ "wall_seconds": 42.0,
+ "per_task": {
+  "MBPP/11": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 82, in <module>\n    assertion(remove_Occ(*inp), exp, 0)\n  File \"prog.py\", line 76, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: waorlda, exp: waaorld"
+  },
+  "MBPP/12": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/14": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/16": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(text_lowercase_underscore(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: True, exp: False"
+  },
+  "MBPP/17": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/18": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/19": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/20": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "t recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 59\n    if x % 9\n            ^\nSyntaxError: expected ':'"
+  },
+  "MBPP/56": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/57": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 26\n    assert find_Max_Num([0,0,0,0,0,0,0,0,0,0,0,0,\n                        ^\nSyntaxError: '[' was never closed"
+  },
+  "MBPP/58": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/59": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(is_octagonal(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 32, exp: 65"
+  },
+  "MBPP/61": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/62": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/63": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(max_difference(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 5, exp: 7"
+  },
+  "MBPP/64": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/65": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/66": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/67": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 85, in <module>\n    assertion(bell_number(*inp), exp, 0)\n  File \"prog.py\", line 79, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 16796, exp: 115975"
+  },
+  "MBPP/68": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(is_Monotonic(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 13, in is_Monotonic\n    return is_Decreasing(A)\n           ^^^^^^^^^^^^^\nNameError: name 'is_Decreasing' is not defined"
+  },
+  "MBPP/69": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(is_sublist(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True"
+  },
+  "MBPP/70": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/71": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/72": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 82, in <module>\n    assertion(dif_Square(*inp), exp, 0)\n  File \"prog.py\", line 76, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True"
+  },
+  "MBPP/74": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(is_samepatterns(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True"
+  },
+  "MBPP/75": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/77": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/79": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/80": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/82": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/84": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    assertion(sequence(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 55, exp: 6"
+  },
+  "MBPP/85": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/86": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(centered_hexagonal_number(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 191, exp: 271"
+  },
+  "MBPP/87": {
+   "base_passed": false,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/88": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/89": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/90": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/91": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/92": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 43\n    if n < 1000000000\n                     ^\nSyntaxError: expected ':'"
+  },
+  "MBPP/93": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "    ^^^^^^^^^^^\n  File \"prog.py\", line 12, in power\n    return a * power(a, b - 1)\n               ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12, in power\n    return a * power(a, b - 1)\n               ^^^^^^^^^^^^^^^\n  File \"prog.py\", line 12, in power\n    return a * power(a, b - 1)\n               ^^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/94": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/95": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/96": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/97": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/98": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/99": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(decimal_to_binary(*inp), exp, 0)\n  File \"prog.py\", line 82, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: , exp: -101"
+  },
+  "MBPP/100": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 85, in <module>\n    assertion(next_smallest_palindrome(*inp), exp, 0)\n  File \"prog.py\", line 79, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: None, exp: 101"
+  },
+  "MBPP/101": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/102": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/103": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/104": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/105": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/106": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/108": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/109": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(odd_Equivalent(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 6, exp: 3"
+  },
+  "MBPP/111": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/113": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 87, in <module>\n    assertion(check_integer(*inp), exp, 0)\n  File \"prog.py\", line 81, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: None"
+  },
+  "MBPP/116": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/118": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/119": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 90, in <module>\n    assertion(search(*inp), exp, 0)\n              ^^^^^^^^^^^^\n  File \"prog.py\", line 9, in search\n    if arr[0] != arr[1]:\n       ~~~^^^\nIndexError: list index out of range"
+  },
+  "MBPP/120": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/123": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/124": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 84, in <module>\n    assertion(angle_complex(*inp), exp, 0.0001)\n  File \"prog.py\", line 76, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/125": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 96, in <module>\n    assertion(find_length(*inp), exp, 0)\n  File \"prog.py\", line 90, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 0, exp: 6"
+  },
+  "MBPP/126": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 87, in <module>\n    assertion(sum(*inp), exp, 0)\n              ^^^^^^^^^\n  File \"prog.py\", line 11, in sum\n    return sum(common_divisors)\n           ^^^^^^^^^^^^^^^^^^^^\nTypeError: sum() missing 1 required positional argument: 'b'"
+  },
+  "MBPP/127": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/128": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/129": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/130": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/131": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/132": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/133": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/135": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/137": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(zero_count(*inp), exp, 0.0001)\n  File \"prog.py\", line 80, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/138": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(is_Sum_Of_Powers_Of_Two(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True"
+  },
+  "MBPP/139": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/140": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/141": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 87, in <module>\n    assertion(pancake_sort(*inp), exp, 0)\n  File \"prog.py\", line 81, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: [25, 15, 79, 69, 38], exp: [15, 25, 38, 69, 79]"
+  },
+  "MBPP/142": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 86, in <module>\n    assertion(count_samepair(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 9, in count_samepair\n    if list1[i] == list2[i] == list3[i]:\n                   ~~~~~^^^\nIndexError: list index out of range"
+  },
+  "MBPP/145": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/160": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/161": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/162": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/165": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(count_char_position(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 0, exp: 2"
+  },
+  "MBPP/166": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/167": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/168": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/170": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/171": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/172": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/222": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/223": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 90, in <module>\n    assertion(is_majority(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in is_majority\n    if arr[i] == x:\n       ~~~^^^\nIndexError: list index out of range"
+  },
+  "MBPP/224": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/226": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/227": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(min_of_three(*inp), exp, 0)\n  File \"prog.py\", line 80, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/230": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/232": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/233": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/234": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/235": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(even_bit_set_number(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 15, exp: 10"
+  },
+  "MBPP/237": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(check_occurences(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: {3: 1, 1: 1, 2: 1, 5: 1, 6: 1}, exp: {(1, 3): 2, (2, 5): 2, (3, 6): 1}"
+  },
+  "MBPP/238": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/239": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "rojects\\depth-for-free\\lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 60\n    class _PlusNP:\nIndentationError: expected an indented block after 'if' statement on line 55"
+  },
+  "MBPP/240": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/242": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/244": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "t recent call last):\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 201, in <module>\n    _main()\n  File \"lab\\eval\\_sandbox_bootstrap.py\", line 168, in _main\n    code = compile(source, \"prog.py\", \"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 61\n    if N ==\n           ^\nSyntaxError: invalid syntax"
+  },
+  "MBPP/245": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 93, in <module>\n    assertion(max_sum(*inp), exp, 0)\n  File \"prog.py\", line 87, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 100, exp: 194"
+  },
+  "MBPP/247": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/250": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/251": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/252": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(convert(*inp), exp, 0)\n              ^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in convert\n    return (abs(numbers), cmath.phase(numbers))\n                          ^^^^^\nNameError: name 'cmath' is not defined. Did you forget to import 'cmath'"
+  },
+  "MBPP/253": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/256": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/257": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/259": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 97, in <module>\n    assertion(maximize_elements(*inp), exp, 0)\n  File \"prog.py\", line 91, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: ((1, 3), (7, 5), (6, 9), (3, 10)), exp: ((6, 7), (4, 9), (2, 9), (7, 10))"
+  },
+  "MBPP/260": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 92, in <module>\n    assertion(newman_prime(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 14, in newman_prime\n    if is_prime(i):\n       ^^^^^^^^\nNameError: name 'is_prime' is not defined"
+  },
+  "MBPP/261": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/262": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/264": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/265": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/266": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/267": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 86, in <module>\n    assertion(square_Sum(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8, in square_Sum\n    for i in range(1, n+1):\n             ^^^^^^^^^^^^^\nTypeError: 'float' object cannot be interpreted as an integer"
+  },
+  "MBPP/268": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(find_star_num(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 10, exp: 37"
+  },
+  "MBPP/269": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/270": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/271": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/272": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/273": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/274": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/276": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/277": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/278": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(count_first_elements(*inp), exp, 0)\n  File \"prog.py\", line 82, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 6, exp: 5"
+  },
+  "MBPP/279": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(is_num_decagonal(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 7, exp: 27"
+  },
+  "MBPP/280": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(sequential_search(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: (False, 0), exp: (False, -1)"
+  },
+  "MBPP/281": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/282": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/283": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(validate(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: True, exp: False"
+  },
+  "MBPP/284": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/285": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(text_match_two_three(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in text_match_two_three\n    return re.search(r'a(b{2}|b{3})?', text) is not None\n           ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/286": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 90, in <module>\n    assertion(max_sub_array_sum_repeated(*inp), exp, 0)\n  File \"prog.py\", line 84, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 30, exp: 59"
+  },
+  "MBPP/287": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(square_Sum(*inp), exp, 0)\n  File \"prog.py\", line 75, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/290": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/292": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/293": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(otherside_rightangle(*inp), exp, 0.0001)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in otherside_rightangle\n    return math.sqrt(w**2 + h**2)\n           ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'"
+  },
+  "MBPP/294": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 91, in <module>\n    assertion(max_val(*inp), exp, 0)\n              ^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in max_val\n    raise ValueError(\"List must contain only integers and floats\")\nValueError: List must contain only integers and floats"
+  },
+  "MBPP/296": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/297": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/299": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(max_aggregate(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: ('Juan Whelan', 122), exp: ('Juan Whelan', 212)"
+  },
+  "MBPP/300": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(count_binary_seq(*inp), exp, 0.0001)\n  File \"prog.py\", line 80, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/301": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 85, in <module>\n    assertion(dict_depth(*inp), exp, 0)\n  File \"prog.py\", line 79, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 3, exp: 4"
+  },
+  "MBPP/305": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 87, in <module>\n    assertion(start_withp(*inp), exp, 0)\n  File \"prog.py\", line 81, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: ('Python PHP', 'Java JavaScript'), exp: ('Python', 'PHP')"
+  },
+  "MBPP/306": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 87, in <module>\n    assertion(max_sum_increasing_subseq(*inp), exp, 0)\n  File \"prog.py\", line 81, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 0, exp: 11"
+  },
+  "MBPP/308": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 108, in <module>\n    assertion(large_product(*inp), exp, 0)\n  File \"prog.py\", line 102, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: None, exp: [60, 54, 50]"
+  },
+  "MBPP/309": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/310": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(string_to_tuple(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: ('p', 'y', 't', 'h', 'o', 'n', ' ', '3', '.', '0'), exp: ('p', 'y', 't', 'h', 'o', 'n', '3', '.', '0')"
+  },
+  "MBPP/311": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(set_left_most_unset_bit(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 11, exp: 14"
+  },
+  "MBPP/312": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/388": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/389": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/390": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/391": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "*inp), exp, 0)\n  File \"prog.py\", line 80, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: {'S001': {'Adina Park': 85}, 'S002': {'Leyton Marsh': 98}, 'S003': {'Duncan Boyle': 89}, 'S004': {'Saim Richards': 92}}, exp: [{'S001': {'Adina Park': 85}}, {'S002': {'Leyton Marsh': 98}}, {'S003': {'Duncan Boyle': 89}}, {'S004': {'Saim Richards': 92}}]"
+  },
+  "MBPP/392": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "line 10, in get_max_sum\n    return max(get_max_sum(n/2), get_max_sum(n/3), get_max_sum(n/4), get_max_sum(n/5), n)\n               ^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 10, in get_max_sum\n    return max(get_max_sum(n/2), get_max_sum(n/3), get_max_sum(n/4), get_max_sum(n/5), n)\n               ^^^^^^^^^^^^^^^^\n  [Previous line repeated 994 more times]\nRecursionError: maximum recursion depth exceeded"
+  },
+  "MBPP/394": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/395": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/397": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 23, in <module>\n    assert median_numbers(25,55,65)==55.0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/398": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 84, in <module>\n    assertion(sum_of_digits(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 8, in sum_of_digits\n    return sum([int(i) for i in str(nums)])\n                ^^^^^^\nValueError: invalid literal for int() with base 10: '['"
+  },
+  "MBPP/404": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/405": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/406": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/409": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/410": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(min_val(*inp), exp, 0)\n              ^^^^^^^^^^^^^\n  File \"prog.py\", line 11, in min_val\n    if val < min_val:\n       ^^^^^^^^^^^^^\nTypeError: '<' not supported between instances of 'int' and 'str'"
+  },
+  "MBPP/412": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/413": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/414": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/415": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(max_Product(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: (4000000, 4000000), exp: (3000000, 4000000)"
+  },
+  "MBPP/418": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/419": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/420": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(cube_Sum(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 8, exp: 72"
+  },
+  "MBPP/421": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/422": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/424": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/425": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/426": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/427": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(change_date_format(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 26-1--2021, exp: 02-1-20216"
+  },
+  "MBPP/428": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/429": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 89, in <module>\n    assertion(and_tuples(*inp), exp, 0)\n  File \"prog.py\", line 83, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: (5, 2, 3, 3), exp: (0, 0, 2, 1)"
+  },
+  "MBPP/430": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(parabola_directrix(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 0.25, exp: -198"
+  },
+  "MBPP/432": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(median_trapezium(*inp), exp, 0)\n  File \"prog.py\", line 75, in assertion\n    assert np.allclose(out, exp, rtol=1e-07, atol=atol)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "MBPP/433": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 86, in <module>\n    assertion(check_greater(*inp), exp, 0)\n  File \"prog.py\", line 80, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: True, exp: False"
+  },
+  "MBPP/435": {
+   "base_passed": true,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 82, in <module>\n    assertion(last_Digit(*inp), exp, 0)\n  File \"prog.py\", line 76, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 3, exp: 7"
+  },
+  "MBPP/436": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/437": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/439": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/440": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(find_adverb_position(*inp), exp, 0)\n  File \"prog.py\", line 82, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: [], exp: (0, 7, 'clearly')"
+  },
+  "MBPP/441": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/445": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/446": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/447": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/448": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 86, in <module>\n    assertion(cal_sum(*inp), exp, 0)\n  File \"prog.py\", line 80, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 351, exp: 49"
+  },
+  "MBPP/450": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/451": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/453": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/454": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(text_match_wordz(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 7, in text_match_wordz\n    return bool(re.search(r'\\w*z\\w*', text))\n                ^^\nNameError: name 're' is not defined. Did you forget to import 're'"
+  },
+  "MBPP/455": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/456": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/457": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/458": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/459": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/460": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/462": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "['red', 'green'], ['red', 'blue'], ['red'], ['green', 'blue'], ['green'], ['blue'], []], exp: [[], ['orange'], ['red'], ['red', 'orange'], ['green'], ['green', 'orange'], ['green', 'red'], ['green', 'red', 'orange'], ['blue'], ['blue', 'orange'], ['blue', 'red'], ['blue', 'red', 'orange'], ['blue', 'green'], ['blue', 'green', 'orange'], ['blue', 'green', 'red'], ['blue', 'green', 'red', 'orange']]"
+  },
+  "MBPP/463": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/465": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/468": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 95, in <module>\n    assertion(max_product(*inp), exp, 0)\n  File \"prog.py\", line 89, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 900, exp: 3000"
+  },
+  "MBPP/470": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/471": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/472": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/473": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 88, in <module>\n    assertion(tuple_intersection(*inp), exp, 0)\n  File \"prog.py\", line 82, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: {(3, 4)}, exp: {(4, 5), (5, 6), (3, 4)}"
+  },
+  "MBPP/474": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/475": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/476": {
+   "base_passed": false,
+   "plus_passed": false,
+   "timeout": false,
+   "error": "Traceback (most recent call last):\n  File \"prog.py\", line 83, in <module>\n    assertion(big_sum(*inp), exp, 0)\n  File \"prog.py\", line 77, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 3, exp: 4"
+  },
+  "MBPP/477": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/478": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  },
+  "MBPP/479": {
+   "base_passed": true,
+   "plus_passed": true,
+   "timeout": false,
+   "error": ""
+  }
+ },
+ "excluded": {
+  "MBPP/115": "not in evalplus/mbppplus",
+  "MBPP/117": "not in evalplus/mbppplus",
+  "MBPP/143": "not in evalplus/mbppplus",
+  "MBPP/163": "not in evalplus/mbppplus",
+  "MBPP/164": "not in evalplus/mbppplus",
+  "MBPP/228": "not in evalplus/mbppplus",
+  "MBPP/229": "not in evalplus/mbppplus",
+  "MBPP/246": "not in evalplus/mbppplus",
+  "MBPP/248": "not in evalplus/mbppplus",
+  "MBPP/249": "not in evalplus/mbppplus",
+  "MBPP/255": "canonical solution fails its own plus test in this harness: Traceback (most recent call last):\n  File \"prog.py\", line 84, in <module>\n    assertion(combinations_colors(*inp), ref_func(*inp), 0)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"prog.py\", line 4, in combinations_colors\n    return list(combinations_with_replacement(l, n))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError",
+  "MBPP/291": "not in evalplus/mbppplus",
+  "MBPP/295": "not in evalplus/mbppplus",
+  "MBPP/304": "not in evalplus/mbppplus",
+  "MBPP/307": "not in evalplus/mbppplus",
+  "MBPP/393": "not in evalplus/mbppplus",
+  "MBPP/396": "not in evalplus/mbppplus",
+  "MBPP/399": "not in evalplus/mbppplus",
+  "MBPP/400": "not in evalplus/mbppplus",
+  "MBPP/401": "not in evalplus/mbppplus",
+  "MBPP/407": "not in evalplus/mbppplus",
+  "MBPP/408": "not in evalplus/mbppplus",
+  "MBPP/411": "not in evalplus/mbppplus",
+  "MBPP/417": "not in evalplus/mbppplus",
+  "MBPP/431": "not in evalplus/mbppplus",
+  "MBPP/434": "not in evalplus/mbppplus",
+  "MBPP/438": "not in evalplus/mbppplus",
+  "MBPP/442": "not in evalplus/mbppplus",
+  "MBPP/443": "not in evalplus/mbppplus",
+  "MBPP/444": "not in evalplus/mbppplus",
+  "MBPP/452": "not in evalplus/mbppplus",
+  "MBPP/461": "not in evalplus/mbppplus",
+  "MBPP/464": "not in evalplus/mbppplus",
+  "MBPP/83": "not in evalplus/mbppplus"
+ }
+}
